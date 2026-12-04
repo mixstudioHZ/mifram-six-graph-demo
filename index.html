@@ -1,0 +1,3711 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>弥帧上课 · 六图逻辑框架</title><style>:root{--ink:#222;--muted:#707070;--line:#e6e6e6;--panel:#fafafa;--nav:#f6f6f6;--industry:#B45309;--job:#1D4ED8;--program:#6D28D9;--ability:#047857;--knowledge:#0E7490;--font:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box}html,body{margin:0;height:100%;font:13px/1.65 var(--font);color:var(--ink);background:#fff}button,a{font:inherit}button{cursor:pointer;color:inherit;background:#fff;border:1px solid var(--line);border-radius:7px;padding:7px 11px;line-height:1.4}button:hover{background:#f3f3f3;border-color:#ccc}button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid #555;outline-offset:3px}button:disabled{cursor:default;opacity:.4}button.primary{background:#242424;border-color:#242424;color:#fff}a{color:inherit;text-underline-offset:3px}h1,h2,h3,p{margin:0;overflow-wrap:anywhere}h1{font-size:25px;font-weight:600;letter-spacing:-.035em;line-height:1.4}h2{font-size:17px;font-weight:600}h3{font-size:13px;font-weight:600}p{color:var(--muted)}[hidden]{display:none!important}.icon{width:18px;height:18px;flex:none;display:inline-block;vertical-align:middle}
+.shell{display:grid;grid-template-columns:216px minmax(0,1fr);height:100dvh;overflow:hidden}.sidebar{background:var(--nav);border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0}.brand{height:58px;display:flex;align-items:center;gap:9px;padding:0 16px;flex:none}.brand strong{font-size:14px;font-weight:600}.brand-mark{width:27px;height:27px;border-radius:7px;color:#fff;background:#252525;display:grid;place-items:center;font-size:16px}.nav-scroll{padding:12px 10px;overflow:auto;flex:1}.nav-section{font-size:11px;color:#777;padding:15px 10px 8px;letter-spacing:.06em}.nav-item{display:flex;align-items:center;gap:10px;width:100%;border:0;background:transparent;padding:9px 10px;margin:3px 0;text-align:left;font-size:12px;color:#575757;min-height:37px}.nav-item.active{background:#e7e7e7;color:#222;font-weight:600}.nav-item:hover{background:#ececec}.nav-item .count{font-size:10px;color:#888;margin-left:auto}.sidebar-note{padding:16px 19px;border-top:1px solid var(--line);font-size:11px;color:#777}.sidebar-note strong{display:block;font-size:12px;color:#444;font-weight:500;margin-bottom:3px}.sidebar-note small{display:block;font-size:10px;margin-top:10px}.workspace{min-width:0;min-height:0;display:flex;flex-direction:column}.topbar{height:50px;min-height:50px;border-bottom:1px solid var(--line);padding:0 20px;display:flex;align-items:center;justify-content:space-between;gap:10px}.breadcrumb{color:#888;font-size:12px;display:flex;gap:9px;align-items:center;min-width:0}.breadcrumb strong{font-weight:500;color:#444}.toolbar{display:flex;gap:7px;align-items:center}.toolbar button{font-size:11px;white-space:nowrap;padding:6px 9px}.toolbar .icon{width:15px;height:15px;margin-right:4px}.mobile-menu{display:none}.workbody{display:grid;grid-template-columns:minmax(0,1fr) 280px;flex:1;min-height:0}.main{padding:27px 28px 40px;overflow:auto;min-width:0;scroll-behavior:smooth}.inspector{border-left:1px solid var(--line);background:#fcfcfc;padding:24px 20px;overflow:auto;min-width:0}.eyebrow{font-size:11px;color:#777;letter-spacing:.07em;margin-bottom:8px}.page-header{margin-bottom:22px}.page-header p{font-size:13px;margin-top:9px;max-width:820px;line-height:1.9}.tag{font-size:10px;padding:3px 6px;border:1px solid var(--line);border-radius:5px;color:#666;background:#f6f6f6;display:inline-block}.title-row{display:flex;align-items:center;justify-content:space-between;gap:14px}.intro-band{border-left:3px solid #343434;background:#f7f7f7;padding:12px 15px;margin:0 0 22px;line-height:1.9}.intro-band strong{font-weight:600}.intro-band p{font-size:12px;margin-top:3px}
+.figure-card{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}.figure-head{display:flex;justify-content:space-between;align-items:center;padding:12px 15px;border-bottom:1px solid var(--line);gap:12px}.figure-head strong{font-size:12px;font-weight:500}.legend{display:flex;gap:12px;font-size:10px;color:#777;flex-wrap:wrap}.legend span{display:flex;align-items:center;gap:5px}.legend i{height:6px;width:6px;border-radius:50%;background:var(--tone)}.diagram-scroll{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;background:radial-gradient(#dedede .7px,transparent .7px);background-size:18px 18px}.diagram{position:relative;margin:auto;isolation:isolate}.edges{position:absolute;inset:0;overflow:visible;z-index:0}.edge-line{fill:none;stroke:#a1a1a1;stroke-width:1.35;marker-end:url(#arrow)}.edge-line.active{stroke:#292929;stroke-width:2}.edge-label{font:11px var(--font);fill:#666;paint-order:stroke;stroke:#fff;stroke-width:5;stroke-linejoin:round;pointer-events:none}.edge-hit{fill:none;stroke:transparent;stroke-width:17;cursor:pointer}.graph-node{position:absolute;z-index:1;display:flex;align-items:flex-start;justify-content:center;flex-direction:column;text-align:left;width:176px;height:70px;padding:10px 12px;background:#fff;border:1px solid #dcdcdc;border-radius:7px;box-shadow:0 2px 5px #00000003}.graph-node:hover{border-color:#777;background:#fafafa}.graph-node.selected{border:1.5px solid #252525;background:#f5f5f5;box-shadow:0 0 0 2px #25252509}.graph-node .node-title{font-size:12px;font-weight:600;display:flex;gap:7px;align-items:center;line-height:1.4}.graph-node .node-title i{width:6px;height:6px;border-radius:50%;display:block;background:var(--tone,#777);flex:none}.graph-node small{font-size:10px;color:#777;line-height:1.5;margin-top:5px}.graph-node.dim{opacity:.26}.edge-line.dim,.edge-label.dim{opacity:.18}.figure-caption{border-top:1px solid var(--line);padding:10px 15px;color:#777;font-size:11px;background:#fcfcfc}.relation-list{padding:14px 15px;display:flex;gap:6px;flex-wrap:wrap;border-top:1px solid var(--line)}.relation-chip{font-size:11px;padding:5px 8px;display:flex;align-items:center;gap:5px;border-color:#e8e8e8;color:#555}.relation-chip.selected{border-color:#333;color:#222;background:#f3f3f3}.rel-number{color:#999;font-size:10px}.section-title{margin:24px 0 12px;display:flex;align-items:center;gap:9px;font-size:13px}.note-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.note-card{border:1px solid var(--line);padding:15px;border-radius:7px;background:#fff}.note-card h3{font-size:12px;margin-bottom:6px}.note-card p{font-size:12px;line-height:1.85}.note-card .no{font:10px ui-monospace,monospace;color:#999;margin-bottom:5px}
+.inspector .label{font-size:10px;color:#888;letter-spacing:.05em;margin-bottom:9px}.inspector h2{font-size:19px;line-height:1.5;margin:8px 0 9px}.inspector p{font-size:12px;line-height:1.9}.inspector-section{padding:19px 0;border-bottom:1px solid var(--line)}.inspector-section:last-child{border-bottom:0}.inspector-section h3{font-size:11px;margin-bottom:9px;color:#555}.inspector .example{background:#f3f3f3;border-radius:6px;padding:10px 11px;margin-top:8px;color:#555;line-height:1.8;font-size:12px}.inspector .warning{border-left:2px solid #aaa;padding-left:10px;font-size:11px}.inspector-link{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;border:0;background:transparent;text-align:left;padding:8px 0;font-size:11px;color:#666}.inspector-link:hover{background:#f0f0f0;padding-left:5px}.inspector-link strong{font-size:11px;font-weight:500;color:#333}.cardinality{display:inline-flex;background:#292929;color:#fff;border-radius:4px;padding:4px 7px;font:11px ui-monospace,monospace;margin:4px 0 10px}.inspector .meta{display:flex;gap:6px;flex-wrap:wrap}.bridge-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.bridge-card{display:block;text-align:left;padding:15px;line-height:1.7;border:1px solid var(--line);border-radius:8px}.bridge-card.selected{border-color:#333;background:#f8f8f8}.badge-row{display:flex;justify-content:space-between;margin-bottom:9px;color:#888;font-size:10px}.bridge-card strong{display:block;font-size:12px;font-weight:600}.bridge-card em{font-style:normal;color:#888;padding:0 4px}.bridge-card p{font-size:11px;margin-top:8px}.step-nav{display:flex;gap:7px;margin:0 0 15px;flex-wrap:wrap}.step-nav button{font-size:11px;background:#fafafa;display:flex;align-items:center;gap:6px;padding:8px 10px}.step-nav button.active{background:#292929;color:#fff;border-color:#292929}.step-nav b{font-size:10px;font-weight:400;opacity:.65}.step-explain{padding:16px 18px;border:1px solid var(--line);border-radius:7px;background:#fafafa;margin-bottom:17px;min-height:98px}.step-explain h2{font-size:15px;margin-bottom:7px}.step-explain p{font-size:12px;line-height:1.85}.step-footer{display:flex;align-items:center;justify-content:space-between;margin-top:13px;font-size:11px;color:#777}.step-footer button{font-size:11px}.construction{display:grid;gap:8px}.build-card{border:1px solid var(--line);border-radius:7px;overflow:hidden}.build-card summary{cursor:pointer;padding:15px 17px;display:flex;align-items:center;gap:12px;list-style:none}.build-card summary::-webkit-details-marker{display:none}.build-card summary .num{font:11px ui-monospace,monospace;color:#888;width:20px}.build-card summary strong{font-size:13px;font-weight:550;flex:1}.build-card summary .scope{font-size:10px;color:#777}.build-card summary .arrow{color:#999}.build-card[open] summary .arrow{transform:rotate(90deg)}.build-card[open] summary{background:#f7f7f7;border-bottom:1px solid var(--line)}.build-content{padding:16px 18px;display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px 13px;font-size:12px;line-height:1.85}.build-content dt{color:#888;margin:0}.build-content dd{margin:0;color:#555}.build-content dd strong{font-weight:550;color:#333}.build-note{padding:0 18px 15px 95px;font-size:11px;color:#777}.logic-article{line-height:1.95}.logic-article p{font-size:12px;margin:10px 0}.logic-article strong{font-weight:600;color:#333}.boundary-list{margin:0;padding:0;list-style:none;display:grid;gap:9px}.boundary-list li{font-size:12px;color:#666;padding:11px 13px;background:#f7f7f7;border-radius:6px}.boundary-list strong{font-weight:550;color:#333}.footnote{margin-top:26px;padding-top:14px;border-top:1px solid var(--line);font-size:10px;color:#888;line-height:1.8}.backdrop,.print-page{display:none}.main:focus{outline:0}
+@media(min-width:1450px){.workbody{grid-template-columns:minmax(0,1fr) 300px}.main{padding-left:36px;padding-right:36px}}
+@media(max-width:1150px){.shell{grid-template-columns:192px minmax(0,1fr)}.workbody{grid-template-columns:minmax(0,1fr) 250px}.main{padding:24px 20px}.inspector{padding:23px 16px}.title-row{align-items:flex-start}.title-row .tag{white-space:nowrap}}
+@media(max-width:980px){.workbody{display:block;overflow:auto}.main{overflow:visible;padding-bottom:24px}.inspector{border-left:0;border-top:1px solid var(--line);padding:22px 25px}.workspace{overflow:hidden}.shell{grid-template-columns:184px minmax(0,1fr)}}
+@media(max-width:700px){.shell{grid-template-columns:minmax(0,1fr)}.sidebar{position:fixed;left:0;top:0;bottom:0;width:216px;z-index:30;transform:translateX(-100%)}.shell.nav-open .sidebar{transform:translateX(0)}.shell.nav-open .backdrop{display:block;position:fixed;inset:0;background:#0003;z-index:25;border:0;border-radius:0}.mobile-menu{display:inline-flex;align-items:center;justify-content:center;border:0;padding:5px;background:transparent}.breadcrumb .crumb-root{display:none}.topbar{padding:0 13px;gap:5px}.toolbar .text-label{display:none}.toolbar button{padding:6px}.toolbar .icon{margin:0;width:17px;height:17px}.main{padding:22px 16px 24px}h1{font-size:23px}.title-row .tag{font-size:9px}.page-header p{font-size:12px}.note-grid,.bridge-grid{grid-template-columns:1fr}.diagram{margin:0}.figure-head{padding:11px 12px;align-items:flex-start;flex-wrap:wrap}.legend{gap:9px}.figure-caption{font-size:10px}.inspector{padding:22px 18px}.build-card summary{padding:12px;gap:7px}.build-card summary .scope{display:none}.build-content{grid-template-columns:48px minmax(0,1fr);padding:13px;gap:9px}.build-note{padding:0 13px 13px 70px}.step-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.step-nav button{text-align:left}.title-row{gap:8px}.intro-band{padding:11px 12px}.step-footer{gap:8px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+@media print{html,body{height:auto;overflow:visible}.shell{display:none}.print-page{display:block;padding:20px;max-width:900px;margin:auto}.print-page h1{font-size:24px}.print-page h2{font-size:16px;margin:22px 0 8px}.print-page p,.print-page li{font-size:12px;line-height:1.9;color:#333}.print-page table{border-collapse:collapse;width:100%;font-size:11px}.print-page th,.print-page td{border:1px solid #ccc;text-align:left;padding:8px}.print-page section{break-inside:avoid}.print-page .minor{font-size:10px;color:#666}}
+/* Research evidence uses the same quiet workspace surfaces. */
+.source-tags{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;margin:12px 0;color:#888;font-size:10px}.source-tags button{font:10px ui-monospace,monospace;padding:3px 6px;color:#555;background:#fafafa}.build-card>.source-tags{margin:0 18px 16px 95px}.research-summary{display:flex;flex-wrap:wrap;gap:10px 24px;padding:0 0 3px;color:#777;font-size:11px}.research-summary span{display:flex;gap:7px;align-items:baseline}.research-summary b{font-size:18px;font-weight:550;color:#333}.revision-list,.reference-list{display:grid;gap:12px}.revision-card,.reference-card{border:1px solid var(--line);border-radius:8px;padding:18px;background:#fff;scroll-margin-top:18px}.revision-title{display:flex;gap:11px;align-items:baseline}.revision-title>span,.reference-id{font:11px ui-monospace,monospace;color:#888}.revision-title h3{font-size:14px}.revision-card dl,.reference-detail{display:grid;grid-template-columns:76px minmax(0,1fr);gap:10px 14px;margin:14px 0 0;font-size:12px;line-height:1.85}.revision-card dt,.reference-detail dt{color:#888}.revision-card dd,.reference-detail dd{margin:0;color:#555;overflow-wrap:anywhere}.revision-card .source-tags{margin-bottom:0}.reference-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:12px}.reading-level{font-size:10px;color:#555;background:#f4f4f4;border:1px solid #e4e4e4;padding:3px 7px;border-radius:5px;line-height:1.5}.reference-card h3{font-size:15px;line-height:1.65}.reference-meta{font-size:11px;margin-top:7px;color:#888;line-height:1.85}.source-link{display:inline-block;font-size:11px;margin-top:15px;overflow-wrap:anywhere}.reference-card:focus{outline:2px solid #555;outline-offset:3px}.figure-head{flex-wrap:wrap}.figure-head .legend{margin-left:auto}
+@media(max-width:700px){.research-summary{gap:10px 16px}.revision-card,.reference-card{padding:14px}.revision-card dl,.reference-detail{grid-template-columns:1fr;gap:3px;margin-top:12px}.revision-card dd,.reference-detail dd{margin-bottom:8px}.revision-card dt,.reference-detail dt{font-size:10px}.reference-top{gap:8px}.reading-level{font-size:9px;max-width:78%}.build-card>.source-tags{margin:0 13px 13px 70px}.figure-head .legend{margin-left:0}.reference-card h3{font-size:14px}}
+@media print{.print-page .reference-card,.print-page .revision-card{border:0;border-bottom:1px solid #ddd;border-radius:0;padding:12px 0;break-inside:avoid}.print-page .reference-card h3,.print-page .revision-card h3{font-size:13px}.print-page .reference-meta{font-size:10px}.print-page .reading-level{color:#333}.print-page .reference-detail,.print-page .revision-card dl{font-size:11px;grid-template-columns:76px minmax(0,1fr)}.print-page .source-link{font-size:9px}.print-page .source-tags{display:none}}
+
+/* Six-graph relationship semantics and course-development comparison. */
+.relation-legend{display:flex;flex-wrap:wrap;align-items:center;gap:7px 16px;width:100%;font-size:10px;color:#666;line-height:1.7}.relation-legend>span{display:flex;align-items:center;gap:6px}.line-sample{width:24px;height:0;display:inline-block;border-top:1.5px solid #888;flex:none}.line-sample.feedback{border-top-style:dashed}.edge-line.feedback{stroke-dasharray:6 4}.relation-chip.feedback{border-style:dashed}.relation-chip{text-align:left;white-space:normal;overflow-wrap:anywhere}.rel-number{flex:none}.badge-row{gap:8px;flex-wrap:wrap}
+.course-comparison{margin-top:24px;padding:19px;border:1px solid var(--line);border-radius:8px;background:#fcfcfc}.course-comparison-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:15px}.course-comparison-card{border:1px solid #ddd;border-radius:7px;background:#fff;min-width:0;overflow:hidden}.course-comparison-card>header{padding:14px 15px;border-bottom:1px solid var(--line);background:#f7f6f9}.course-comparison-card h3{font-size:15px;margin-top:7px}.course-comparison-card dl{margin:0;padding:4px 15px 12px}.comparison-field{padding:12px 0;border-bottom:1px solid #ececec}.comparison-field:last-child{border-bottom:0;padding-bottom:3px}.comparison-field dt{font-size:10px;font-weight:600;color:var(--tone,#666);margin:0 0 5px;border-left:2px solid var(--tone,#666);padding-left:7px}.comparison-field dd{font-size:12px;line-height:1.85;color:#555;margin:0;overflow-wrap:anywhere}
+@media(max-width:1150px) and (min-width:981px){.course-comparison-grid{grid-template-columns:1fr}}
+@media(max-width:700px){.course-comparison{padding:14px}.course-comparison-grid{grid-template-columns:1fr;gap:10px}.course-comparison-card>header{padding:12px}.course-comparison-card dl{padding:2px 12px 10px}.course-comparison-card h3{font-size:14px}.comparison-field dd{font-size:11px}.relation-legend{font-size:9px;gap:6px 10px}}
+@media print{.print-page .course-comparison{background:#fff;border:1px solid #ccc;break-inside:auto;padding:12px}.print-page .course-comparison .eyebrow{display:none}.print-page .course-comparison .case-heading h2{font-size:14px;margin-top:0}.print-page .course-comparison-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.print-page .course-comparison-card{break-inside:avoid;border-radius:0;border-color:#bbb}.print-page .course-comparison-card>header{background:#fff;padding:10px}.print-page .course-comparison-card h3{font-size:13px}.print-page .course-comparison-card dl{padding:0 10px 9px}.print-page .comparison-field{padding:8px 0}.print-page .comparison-field dt{color:#333;border-color:#777}.print-page .comparison-field dd{font-size:10px;color:#333}.print-page .relation-legend{font-size:9px;color:#333}}
+/* Semantic category colors complement the existing Mifram workspace shell. */
+.nav-item{gap:8px}.nav-marker{width:3px;height:17px;border-radius:3px;flex:none;background:var(--tone,#777)}.nav-item>.icon{color:var(--tone,#777)}.nav-item.active{background:var(--tint,#e7e7e7);box-shadow:inset 0 0 0 1px #00000006}.nav-item.active .count{color:var(--tone,#666)}
+.figure-head .legend{margin-left:0;width:100%;gap:7px 13px}.legend>span{gap:5px;flex-wrap:wrap}.legend i{width:7px;height:7px;border-radius:2px}.legend b{font-weight:600;color:var(--tone,#555)}.legend em{font-style:normal;color:#707070;font-size:9px}.graph-node{border-color:var(--tone,#777);border-left-width:3px;background:var(--tint,#fff)}.graph-node:hover{border-color:var(--tone,#777);background:var(--tint,#fff);box-shadow:0 2px 8px #00000012}.graph-node.selected{border:2px solid var(--tone,#555);border-left-width:4px;background:var(--tint,#f5f5f5);outline:2px solid #272727;outline-offset:3px;box-shadow:none}.graph-node .node-title{max-width:100%}.graph-node small{color:#555}.graph-node .node-case-label{max-width:100%;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.color-explainer{display:block;margin-bottom:4px;color:#666}.group-badge{display:inline-flex;align-items:center;gap:5px;width:fit-content;border:1px solid var(--tone,#777);color:var(--tone,#555);background:var(--tint,#f6f6f6);border-radius:4px;padding:2px 6px;font-size:10px;line-height:1.5;white-space:nowrap}.group-badge i{width:5px;height:5px;border-radius:50%;background:var(--tone,#777);flex:none}.inspector .label{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.relation-endpoint-tags{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:10px}.inspector .example{background:var(--tint,#f3f3f3);border-left:3px solid var(--tone,#777);color:#444}.example-comparison{margin-top:10px;border-top:1px dashed #d6d6d6;padding-top:9px}.example-comparison summary{font-size:11px;color:#666;cursor:pointer}.example-comparison p{padding-top:8px;font-size:11px;color:#777}
+.case-intro{padding:17px 18px;border:1px solid #dedde2;border-radius:8px;background:#fbfafc;margin-bottom:20px}.case-context{display:flex;gap:9px;align-items:center;flex-wrap:wrap;font-size:10px;margin-bottom:9px}.case-context>span{color:#777;border:1px solid #dedde2;padding:1px 6px;border-radius:4px;background:#fff}.case-context strong{font-weight:500;color:#555}.case-context-arrow{display:inline-block;margin:0 9px;color:#888}.case-intro h2{font-size:16px;margin-bottom:6px}.case-intro>p{font-size:12px;line-height:1.85}.case-intro .case-boundary{font-size:10px;margin-top:9px;padding-top:8px;border-top:1px dashed #ddd;color:#777}.view-case{margin-top:22px;padding:19px;border:1px solid var(--line);border-radius:8px;background:#fcfcfc}.case-heading .eyebrow{display:block;margin-bottom:5px;font-size:9px}.case-heading h2{font-size:15px;line-height:1.6}.case-heading>p{margin-top:6px;font-size:12px;line-height:1.85}.case-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:13px}.case-item{display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:13px 14px;border-color:#ddd;border-left:3px solid var(--tone,#777);background:#fff;gap:7px;line-height:1.75;min-width:0}.case-item:hover{border-color:var(--tone,#777);background:var(--tint,#f6f6f6)}.case-item.selected{border-color:var(--tone,#777);background:var(--tint,#f6f6f6);outline:2px solid #272727;outline-offset:2px}.case-item>strong{font-size:12px;font-weight:600;color:#333;line-height:1.65}.case-item>p{font-size:11px;color:#666;line-height:1.85}.case-action{display:flex;justify-content:space-between;gap:8px;width:100%;font-size:10px;color:var(--tone,#555);margin-top:auto;padding-top:4px}.case-takeaway{font-size:11px;line-height:1.85;margin-top:12px;padding-top:11px;border-top:1px solid var(--line);color:#666}.case-takeaway strong{color:#444;font-weight:500}
+@media(max-width:1150px) and (min-width:981px){.case-grid{grid-template-columns:1fr}}
+@media(max-width:700px){.case-intro{padding:14px;margin-bottom:17px}.case-context{gap:6px}.case-context strong{font-size:10px}.view-case{padding:14px;margin-top:18px}.case-grid{grid-template-columns:1fr}.case-item{padding:12px}.figure-head .legend{gap:6px 10px}.legend em{font-size:9px}.legend>span{gap:4px}.case-heading h2{font-size:14px}}
+@media print{.print-page .case-intro{background:#fff;border:1px solid #ccc;margin:16px 0}.print-page .case-context{font-size:10px}.print-page .case-intro h2{margin:8px 0}.print-page .case-boundary{font-size:10px}.print-page .legend{margin:10px 0;gap:10px}.print-page .legend b,.print-page .legend em{color:#333}.print-page .view-case{padding:12px;margin-top:14px;background:#fff;break-inside:auto}.print-page .case-heading h2{font-size:14px;margin:0 0 5px}.print-page .case-heading .eyebrow{display:none}.print-page .case-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.print-page .case-item{border:1px solid #ccc;background:#fff;border-radius:0;break-inside:avoid;outline:0;padding:10px}.print-page .case-item>p,.print-page .case-takeaway{font-size:10px;color:#333}.print-page .group-badge{color:#333;background:#fff;border-color:#888}.print-page .group-badge i{background:#666}.print-page .case-action{display:none}}
+</style></head>
+<body>
+<div class="shell" id="shell">
+<aside class="sidebar" aria-label="框架导航"><div class="brand"><span class="brand-mark" aria-hidden="true">弥</span><strong>弥帧上课</strong></div><div class="nav-scroll"><div class="nav-section">逻辑演示</div><nav id="nav" aria-label="图谱视图"></nav></div><div class="sidebar-note"><strong>传播与策划 · 微电影编导</strong><p>课程开发依据与跨图关联。</p><small>逻辑修订 V0.4 · 2026.12.02</small></div></aside>
+<button class="backdrop" id="backdrop" aria-label="关闭导航"></button>
+<section class="workspace"><header class="topbar"><div class="breadcrumb"><button id="menu" class="mobile-menu" aria-label="展开导航" aria-expanded="false"></button><span class="crumb-root">知识工作区 /</span><strong id="crumb">六图总览</strong></div><div class="toolbar"><button id="logic-button" aria-label="查看图谱建立逻辑"></button><button id="print-button" aria-label="打印完整文字说明" title="打印完整文字说明"></button></div></header><div class="workbody" id="workbody"><main id="main" class="main" tabindex="-1"></main><aside id="inspector" class="inspector" aria-label="节点与关系说明" aria-live="polite"></aside></div></section>
+</div><article class="print-page" id="print-page"></article><script>'use strict';
+// 六图共享稳定对象ID；课程案例为教学设计示例，非学校正式培养方案。
+const GROUP = {
+  "job": {
+    "name": "岗位图谱",
+    "tone": "#1D4ED8",
+    "tint": "#EFF6FF",
+    "role": "工作与任务"
+  },
+  "program": {
+    "name": "专业图谱",
+    "tone": "#6D28D9",
+    "tint": "#F5F3FF",
+    "role": "培养与课程"
+  },
+  "ability": {
+    "name": "能力图谱",
+    "tone": "#047857",
+    "tint": "#ECFDF5",
+    "role": "能力与进阶"
+  },
+  "knowledge": {
+    "name": "知识图谱",
+    "tone": "#0E7490",
+    "tint": "#ECFEFF",
+    "role": "知识与内容"
+  },
+  "shared": {
+    "name": "共享支撑",
+    "tone": "#475569",
+    "tint": "#F1F5F9",
+    "role": "来源与证据"
+  },
+  "industry": {
+    "name": "行业图谱",
+    "tone": "#B45309",
+    "tint": "#FFF7ED",
+    "role": "情境与需求"
+  },
+  "ideology": {
+    "name": "课程思政图谱",
+    "tone": "#BE185D",
+    "tint": "#FDF2F8",
+    "role": "价值与育人"
+  }
+};
+
+const N = {
+  "jobs": {
+    "id": "jobs",
+    "title": "岗位图谱",
+    "sub": "真实工作：做什么",
+    "group": "job",
+    "definition": "在明确的业务、组织与资历情境中，分析岗位职责、代表性任务、工作流程和质量要求，并连接能力、技能与知识。",
+    "example": "AI短剧领域 → AIGC镜头制作岗位 → 生成镜头并迭代。",
+    "boundary": "行业图谱提供上游情境；岗位画像不是职业分类本身，同名岗位在不同情境中可有不同要求。",
+    "courseLabel": "内容编导／项目协同",
+    "courseExample": "在本案例的社区影像委托中，内容编导负责调研、故事策划、剧本分镜与现场叙事决策，和摄影、收音、剪辑协作；岗位分工为教学假设。"
+  },
+  "program": {
+    "id": "program",
+    "title": "专业图谱",
+    "sub": "培养目标—规格—指标—课程",
+    "group": "program",
+    "definition": "统筹专业培养目标、培养规格、指标点、课程体系及教学评价，综合知识基础、能力要求与育人要求，论证课程设置和课程衔接。",
+    "example": "AI短剧方向 → 可观察的制作指标 → 课程、项目及评价。",
+    "boundary": "知识、能力与课程思政分别提供课程开发依据，由人才培养目标统筹；并列支撑不代表功能相同，也不形成三个互不相交的培养体系。",
+    "courseLabel": "传播与策划专业",
+    "courseExample": "传播与策划专业以策划、表达、协同和评价等培养要求统筹课程；《微电影编导》在这里支撑视听叙事和项目协同等部分指标。"
+  },
+  "ability": {
+    "id": "ability",
+    "title": "能力图谱",
+    "sub": "职业任务与能力发展逻辑",
+    "group": "ability",
+    "definition": "以职业任务与能力发展为主线，描述综合职业能力、技能、职业素养、表现标准及培养进阶，关联相应知识、课程与评价要求。",
+    "example": "可控镜头生成能力整合参考配置、生成指令与对照修订技能。",
+    "boundary": "课程能力图谱可引用知识和育人要求；能力标准、课程目标水平及学生实际达成结果分别管理，不将全部课程简化为岗位操作训练。",
+    "courseLabel": "受众导向的视听叙事",
+    "courseExample": "把“让社区青年理解书屋的公共价值”转为人物、冲突和视听表达，并根据反馈修订；需要知识、技能、判断和协作共同作用。"
+  },
+  "knowledge": {
+    "id": "knowledge",
+    "title": "知识图谱",
+    "sub": "学科知识结构与概念关系",
+    "group": "knowledge",
+    "definition": "以学科知识结构为重要主干，兼顾实践知识与经验知识，组织知识领域、知识单元、知识点及其组成、先修、关联与应用关系，为培养规格和课程设置提供知识基础。",
+    "example": "视听语言 → 画面组织 → 构图与视觉注意。",
+    "boundary": "学科结构不等同于教学顺序。知识点可被课程、能力和课程思政复用；统一知识库覆盖六图与资源证据，知识图谱是其中的知识内容视图。",
+    "courseLabel": "传播 · 叙事 · 视听",
+    "courseExample": "传播学、影视叙事与视听语言构成相关专业知识基础。构图、轴线与蒙太奇既支持《视听语言》的系统学习，也支持《微电影编导》的综合运用。"
+  },
+  "industry": {
+    "id": "industry",
+    "title": "行业分类",
+    "sub": "经济活动与分类版本",
+    "group": "industry",
+    "definition": "用正式行业分类界定统计口径，记录分类代码与版本；具体业务领域可跨多个经济活动类别。",
+    "example": "影视内容制作、分发和技术服务分别核对适用分类，本示意不擅自指定单一代码。",
+    "boundary": "行业分类、产品形态、技术方式、业务领域是不同维度；不构造“电影→短剧→AI”的上下位链。",
+    "courseLabel": "文化传播相关经济活动",
+    "courseExample": "本案例围绕社区公共文化传播和影像内容服务研究行业情境；正式分类代码另据适用标准核验，不把“传播与策划专业”当行业名称。"
+  },
+  "domain": {
+    "id": "domain",
+    "title": "业务／工作领域",
+    "sub": "产品＋活动＋情境边界",
+    "group": "industry",
+    "definition": "本项目按服务对象、产品形态、业务活动与制作条件划定的研究范围，连接产业与岗位。",
+    "example": "AI叙事短剧制作：围绕微短剧产品、AIGC辅助方式、内容制作及协作交付。",
+    "boundary": "这里的业务领域不等于职教“行动领域”或“学习领域”，也不是固定的国家行业分类层级。",
+    "courseLabel": "公共文化主题影像",
+    "courseExample": "围绕社区阅读空间的叙事影像服务划定业务范围：服务对象为委托方与社区受众，产品为微电影，情境为小型协作制作。"
+  },
+  "role": {
+    "id": "role",
+    "title": "岗位画像",
+    "sub": "职责＋情境＋资历",
+    "group": "job",
+    "definition": "描述确定领域、组织分工与工作条件中的岗位需求组合。",
+    "example": "AIGC镜头制作，与导演、资产设计及后期协同。",
+    "boundary": "岗位概念可以跨领域；岗位画像按情境区分。一个画像可参与多项任务，一项任务可由多个岗位协作。",
+    "courseLabel": "内容编导岗位画像",
+    "courseExample": "假设小型内容团队中的编导负责理解委托、调研受众、编写故事、设计分镜并组织创作沟通；不等于一个人独立完成所有制作工种。"
+  },
+  "task": {
+    "id": "task",
+    "title": "典型工作任务",
+    "sub": "有目的、有成果的工作",
+    "group": "job",
+    "definition": "从行业证据提取具有代表性、能说明对象、成果与质量要求的工作任务。",
+    "example": "依据分镜和参考包制作候选镜头并迭代。",
+    "boundary": "不是每条招聘短语，也不是每一次工具点击。",
+    "courseLabel": "完成主题微电影创作交付",
+    "courseExample": "将社区阅读空间的传播需求转化为可执行故事与视听方案，组织协作完成作品和交接说明。这是有成果与质量要求的典型任务候选。"
+  },
+  "workflow": {
+    "id": "workflow",
+    "title": "工作流程",
+    "sub": "顺序、分支与返工",
+    "group": "job",
+    "definition": "表达某任务在特定情境中的环节、依赖、协作和迭代。",
+    "example": "配置输入 → 制作候选 → 比较问题 → 修订生成。",
+    "boundary": "岗位通常参与多条任务流程，不只有一条固定工作流。",
+    "courseLabel": "调研→策划→摄制→修订",
+    "courseExample": "理解委托与受众→策划故事→剧本和分镜→筹备摄制→审片修订→成片交接与复盘；审片发现叙事不清可返回剧本或补拍。"
+  },
+  "step": {
+    "id": "step",
+    "title": "工作环节",
+    "sub": "工作中有意义的活动",
+    "group": "job",
+    "definition": "工作流程中可辨认的活动，关联所需技能、产出和质量。",
+    "example": "分镜设计、镜头检查、剪辑二次构图。",
+    "boundary": "一个环节需要多种技能，同一技能也可跨环节出现。",
+    "courseLabel": "分镜／拍摄检查／剪辑",
+    "courseExample": "在分镜设计、现场画面检查、剪辑二次构图等不同环节，都可能需要分析与调整构图；环节顺序和协作另行记录。"
+  },
+  "capacity": {
+    "id": "capacity",
+    "title": "综合能力",
+    "sub": "在情境中完成工作",
+    "group": "ability",
+    "definition": "综合运用知识、技能、判断和素养，按质量要求完成工作。",
+    "example": "在约定参考和交付条件下完成可控生成，并解释选择。",
+    "boundary": "以条件、行动、产出、质量和独立程度描述，不以软件名代替。",
+    "courseLabel": "把传播意图转为视听叙事",
+    "courseExample": "在给定受众、主题和制作条件下，设计人物行动与镜头表达，协同完成可理解的叙事，并解释关键创作选择。"
+  },
+  "skill": {
+    "id": "skill",
+    "title": "技能点",
+    "sub": "可练习的行动或方法",
+    "group": "ability",
+    "definition": "能具体描述、练习和评价的行动单元，供多个工作和教学任务引用。",
+    "example": "分析与调整构图；编写可复现生成指令。",
+    "boundary": "“构图原理”是知识，“分析与调整构图”是技能。",
+    "courseLabel": "设计镜头并调整构图",
+    "courseExample": "将一段人物行动拆成镜头，选择景别、机位和主体位置；检查画面是否突出叙事信息，并能根据反馈调整。"
+  },
+  "disposition": {
+    "id": "disposition",
+    "title": "职业素养",
+    "sub": "责任、态度与协作",
+    "group": "ability",
+    "definition": "在工作情境中体现的职业责任、态度、判断与协作品质。",
+    "example": "说明来源、保留协作记录、主动核对交付。",
+    "boundary": "从持续的情境表现取证，不能仅凭一次答题或点击判断。",
+    "courseLabel": "负责沟通与协作交接",
+    "courseExample": "尊重参与者意愿；说明素材来源；分工变动及时沟通；按约定交接脚本、素材和版本；用个人记录说明贡献。"
+  },
+  "performance": {
+    "id": "performance",
+    "title": "表现要求",
+    "sub": "条件＋质量＋独立程度",
+    "group": "ability",
+    "definition": "针对某任务情境下能力或技能的要求作出可观察描述。",
+    "example": "在给定素材与规格下独立完成，并提交选择依据。",
+    "boundary": "水平属于情境化要求，不能把技能固定成全行业唯一等级。",
+    "courseLabel": "条件＋表现＋判断依据",
+    "courseExample": "在教师给定的场景和拍摄条件下，独立说明一段分镜的镜头意图；画面应突出关键行动，空间关系可理解，修改理由与故事目标一致。"
+  },
+  "goal": {
+    "id": "goal",
+    "title": "培养目标",
+    "sub": "专业总体人才定位",
+    "group": "program",
+    "definition": "综合教育要求、职业需求和发展需要，说明专业培养什么样的人。",
+    "example": "具备创作制作、负责任协作与持续学习能力的人才。",
+    "boundary": "与领域、岗位建立面向关系，不是同类或严格同层节点。",
+    "courseLabel": "策划、表达、协同与发展",
+    "courseExample": "专业培养能理解传播需求、完成内容策划与表达、组织协作并持续学习的人才。此句仅为示意，实际目标须由学校人才培养方案确定。"
+  },
+  "spec": {
+    "id": "spec",
+    "title": "培养规格",
+    "sub": "知识、能力与素质要求",
+    "group": "program",
+    "definition": "依据专业培养目标，将人才培养要求展开为知识、能力和素质要求，并通过指标点与课程落实。",
+    "example": "掌握视听基础，能完成制作，具备职业责任。",
+    "boundary": "“素质”按适用专业标准使用，职业素养是其相关内容；课程思政关联相应育人要求，不替代全部素质培养。",
+    "courseLabel": "知识／能力／素养要求",
+    "courseExample": "知识：传播与视听基础；能力：受众分析、内容策划、视听表达与项目协作；素养：职业责任、尊重参与者、反思与持续学习。"
+  },
+  "indicator": {
+    "id": "indicator",
+    "title": "培养指标点",
+    "sub": "可观察、可评价的表现",
+    "group": "program",
+    "definition": "把培养要求细化成可通过作品、过程和解释判断的表现。",
+    "example": "能提交符合叙事意图的镜头，并说明修订依据。",
+    "boundary": "指标、合格标准、量规与学生实际结果是不同对象。",
+    "courseLabel": "说明并实现叙事意图",
+    "courseExample": "示例指标：能依据受众与传播目标提出故事方案，用镜头表达关键情节，并以作品和创作说明解释选择、用反馈完成修订。"
+  },
+  "course": {
+    "id": "course",
+    "title": "课程",
+    "sub": "课程设置、目标与支撑关系",
+    "group": "program",
+    "definition": "围绕培养要求组织学习；一课支撑多指标，一指标由多课共同培养。",
+    "example": "视听语言、可控生成与制作实验、AI短剧综合实训。",
+    "boundary": "公共基础课程与专业基础课程分别论证；课程类别、核心地位与实践教学形式分开记录。课程设置综合知识、能力和育人依据。",
+    "courseLabel": "微电影编导",
+    "courseExample": "本案例把《微电影编导》放在专业课程视角讨论，与传播学基础、视听语言及项目实训等候选课程共同支撑相关指标；不声称这些是某校已审定课表。"
+  },
+  "module": {
+    "id": "module",
+    "title": "学习模块",
+    "sub": "内容组织路径",
+    "group": "program",
+    "definition": "按学习内容或能力目标组织可管理单元，模块可供多门课程复用。",
+    "example": "视听模块在视听语言、分镜和剪辑课程中使用。",
+    "boundary": "模块不等于项目。章节是内容呈现方式，可与模块、项目配合，三者不强制一一对应。",
+    "courseLabel": "受众—故事—视听表达",
+    "courseExample": "本课程可组织受众与主题、人物与冲突、分镜与场面调度、作品评议等模块；同一视听知识也可在其他课程中引入或深化。"
+  },
+  "project": {
+    "id": "project",
+    "title": "教学项目",
+    "sub": "实际工作经过教学转化",
+    "group": "program",
+    "definition": "以典型工作任务为来源，按学情、资源、时间和评价需要设计的综合学习载体。",
+    "example": "制作AI短剧样片，组合分镜、资产、生成和剪辑任务。",
+    "boundary": "可组合多个工作任务，也可把同一任务转为不同难度项目。",
+    "courseLabel": "3–5分钟《转角书屋》",
+    "courseExample": "教学假设：为社区公共阅读空间创作3–5分钟叙事微电影《转角书屋》。教师提供委托情境和受众材料，学生分阶段提交策划、剧本分镜、作品与复盘。"
+  },
+  "learningtask": {
+    "id": "learningtask",
+    "title": "教学任务",
+    "sub": "项目内的学习实践活动",
+    "group": "program",
+    "definition": "为完成教学项目安排的活动，可拆为子任务并直接关联技能与知识。",
+    "example": "优化样片的画面表达，提交修改与说明。",
+    "boundary": "与企业典型工作任务分别建模，不当作同一种节点。",
+    "courseLabel": "设计“走进书屋”段落",
+    "courseExample": "把主人公从门外犹豫到主动进入书屋的行动写清并转成分镜，比较不同画面安排如何让观众理解人物变化。"
+  },
+  "subtask": {
+    "id": "subtask",
+    "title": "教学子任务",
+    "sub": "可执行的小步活动",
+    "group": "program",
+    "definition": "进一步拆解教学任务，明确做什么、交什么和如何判断。",
+    "example": "调整主体位置，对比前后画面并解释构图依据。",
+    "boundary": "任务和子任务两级均可关联技能、知识，不只最底层能关联。",
+    "courseLabel": "调整门口镜头主体位置",
+    "courseExample": "为书屋门口的同一行动设计两种主体位置与景别，比较视觉重心，选择更清楚的一版并写出理由；不把构图口诀当唯一正确答案。"
+  },
+  "outcome": {
+    "id": "outcome",
+    "title": "预期学习成果",
+    "sub": "学生将能展示什么",
+    "group": "program",
+    "definition": "描述学习后应能理解和完成什么，通过适当证据判断。",
+    "example": "学生能够调整构图并说明其叙事作用。",
+    "boundary": "预期成果不等于学生已经取得的实际结果。",
+    "courseLabel": "能表达行动并说明选择",
+    "courseExample": "学生能够用一组镜头呈现人物从犹豫到进入的行动变化，解释构图、光线或剪接的叙事作用，并据反馈修订。"
+  },
+  "assessment": {
+    "id": "assessment",
+    "title": "评价任务／量规",
+    "sub": "评价取证与达成判定",
+    "group": "program",
+    "definition": "针对预期成果和指标设置评价任务、维度与达标要求。",
+    "example": "对比画面、选择说明和个人记录，判断构图运用是否成立。",
+    "boundary": "图中合并展示，正式记录中评价任务与量规仍分别管理。",
+    "courseLabel": "叙事／表达／协作量规",
+    "courseExample": "示例量规关注：是否回应传播目标，人物行动是否清楚，镜头空间与视听表达是否成立，能否解释修订及个人贡献。播放量不作为能力达标的替代。"
+  },
+  "evidence": {
+    "id": "evidence",
+    "title": "学习证据",
+    "sub": "作品＋过程＋解释",
+    "group": "shared",
+    "definition": "采集用于判断的作品版本、过程记录与个人解释。",
+    "example": "修改前后镜头、参数记录、创作说明与反馈修订。",
+    "boundary": "团队成片不能自动证明每个学生均已达标。",
+    "courseLabel": "分镜＋成片＋个人修订",
+    "courseExample": "保留策划与分镜版本、前后镜头、素材交接记录、个人创作说明与口头答辩。团队成片结合个人证据，不能仅按交作品判定能力。"
+  },
+  "field": {
+    "id": "field",
+    "title": "知识领域",
+    "sub": "学科结构",
+    "group": "knowledge",
+    "definition": "根据学科与专业知识体系组织概念范围。",
+    "example": "视听语言、叙事、数字影像、生成方法。",
+    "boundary": "保留基础和发展性知识，不只收集岗位眼前需求。",
+    "courseLabel": "传播学／叙事／视听语言",
+    "courseExample": "受众分析、影视叙事与视听语言从不同学科视角提供支撑；课程项目选择运用其中部分知识，不把一门课程当作全部知识体系。"
+  },
+  "theme": {
+    "id": "theme",
+    "title": "知识主题",
+    "sub": "有组织的内容集合",
+    "group": "knowledge",
+    "definition": "在知识领域中组织概念、原理、规则与方法。",
+    "example": "画面组织：构图、光线、色彩和空间。",
+    "boundary": "分类、组成、先修、相关关系需分别表达。",
+    "courseLabel": "画面组织与叙事空间",
+    "courseExample": "在画面组织主题下整理构图、景别、光线和色彩，在叙事空间主题下整理轴线与视线关系，并关联故事表达的应用情境。"
+  },
+  "concept": {
+    "id": "concept",
+    "title": "知识点",
+    "sub": "概念、原理、方法与经验",
+    "group": "knowledge",
+    "definition": "以适用粒度管理学科及工作过程中的知识，保留概念、方法、实践经验等类型与情境；不同课程和任务共用稳定ID。",
+    "example": "K05构图与视觉注意；K08光线色彩与视觉风格。",
+    "boundary": "最小单位相对本库用途；同一知识不按岗位或课程复制。",
+    "courseLabel": "构图／光线／轴线等",
+    "courseExample": "构图与视觉注意说明观众先看见什么；光线与色彩影响视觉重心；轴线与视线关系帮助判断空间是否可理解。知识点按实际粒度分别保存。"
+  },
+  "resource": {
+    "id": "resource",
+    "title": "素材与来源",
+    "sub": "原件、解释与依据",
+    "group": "shared",
+    "definition": "素材支持讲解或练习；来源用于追溯依据，两种角色需区分。",
+    "example": "分镜案例、镜头片段、MD笔记、招聘原文与教材定位。",
+    "boundary": "有来源不等于获授权；普通双链也不自动成为正式语义关系。",
+    "courseLabel": "片段／分镜／MD笔记",
+    "courseExample": "教师将获准使用的微电影片段按时间码标注，关联构图与叙事知识；学生分镜和修订对比另作学习证据，资源用途与事实依据分开。"
+  },
+  "foundation": {
+    "id": "foundation",
+    "title": "统一知识库",
+    "sub": "共享ID、关系、证据和版本",
+    "group": "shared",
+    "definition": "以稳定对象ID和有类型、有方向的关系组织行业、岗位、专业、能力、知识与课程思政六类视图；资源、来源、评价证据和版本共享管理。",
+    "example": "一条构图知识同时出现在岗位追溯、课程和能力视图。",
+    "boundary": "六图是本项目建模方案，并非国家统一图谱分类；Obsidian双链只承担导航，不能替代关系语义、审核和版本。",
+    "courseLabel": "共享节点，多图复用",
+    "courseExample": "同一构图知识节点，被《视听语言》《微电影编导》、镜头设计能力及影像表达责任教学活动共同引用，不复制成多份知识。"
+  },
+  "k05": {
+    "id": "k05",
+    "title": "构图与视觉注意",
+    "sub": "AID-K05 · 共用知识",
+    "group": "knowledge",
+    "definition": "以适用粒度管理知识，使用稳定ID供不同课程和任务共同引用。",
+    "example": "同一知识同时支撑构图调整和视觉资产设计。",
+    "boundary": "复用保留一个ID，具体应用情境由关系说明。",
+    "courseLabel": "门口镜头的视觉重心",
+    "courseExample": "用主体位置、前景与画面留白解释观众如何注意主人公和书屋入口；该知识同时支撑构图调整、场景视觉设计。"
+  },
+  "k08": {
+    "id": "k08",
+    "title": "光线色彩与视觉风格",
+    "sub": "AID-K08 · 共用知识",
+    "group": "knowledge",
+    "definition": "以适用粒度管理知识，使用稳定ID供不同课程和任务共同引用。",
+    "example": "既影响画面注意力，也支持视觉资产设计。",
+    "boundary": "本节点属于学科知识，也可在工作过程中复用；统一知识库包含六类图谱视图、资源与证据。",
+    "courseLabel": "门内外的光线与色彩",
+    "courseExample": "比较书屋门内外的亮度与色彩对视觉重心和情绪的作用；既支撑构图检查，也支撑场景和服装的视觉参考设计。"
+  },
+  "s05": {
+    "id": "s05",
+    "title": "分析与调整构图",
+    "sub": "AID-S05 · 可复用技能",
+    "group": "ability",
+    "definition": "能具体描述、练习和评价的行动单元，供多个工作和教学任务引用。",
+    "example": "在分镜设计、候选镜头检查和二次构图中复用。",
+    "boundary": "“构图原理”是知识，“分析与调整构图”是技能。",
+    "courseLabel": "检查并调整门口构图",
+    "courseExample": "同一技能在分镜草图、拍摄素材检查、剪辑二次构图中反复使用；每次调整需说明人物行动与视觉信息的取舍。"
+  },
+  "s07": {
+    "id": "s07",
+    "title": "设计统一视觉资产",
+    "sub": "AID-S07 · 可复用技能",
+    "group": "ability",
+    "definition": "能具体描述、练习和评价的行动单元，供多个工作和教学任务引用。",
+    "example": "结合构图和光线设计角色与场景参考。",
+    "boundary": "是另一项行动技能，但与构图调整共享部分知识支撑。",
+    "courseLabel": "设计书屋视觉参考",
+    "courseExample": "为场景、服装和道具制作统一的视觉参考，综合构图、光线与色彩；与构图调整共享知识，但有不同产出和评价条件。"
+  },
+  "storyboard": {
+    "id": "storyboard",
+    "title": "分镜设计环节",
+    "sub": "工作情境示意",
+    "group": "job",
+    "definition": "工作流程中可辨认的活动，关联所需技能、产出和质量。",
+    "example": "安排主体、景别和视觉重心。",
+    "boundary": "仅演示关系，未新增行业核验。",
+    "courseLabel": "分镜中安排人物与门",
+    "courseExample": "在分镜里确定主人公、入口与书架的位置，选择景别和视觉重心，以支持人物行动。"
+  },
+  "inspect": {
+    "id": "inspect",
+    "title": "镜头素材检查",
+    "sub": "工作情境示意",
+    "group": "job",
+    "definition": "在给定叙事意图和质量条件下检查镜头素材，包括实拍回放或生成候选，并提出修订判断。",
+    "example": "检查画面是否符合叙事意图。",
+    "boundary": "仅演示关系，未新增行业核验。",
+    "courseLabel": "检查现场拍摄画面",
+    "courseExample": "查看拍摄回放或样片，判断主人公动作与关键道具是否清楚，再决定调整机位、布置或补拍。"
+  },
+  "reframe": {
+    "id": "reframe",
+    "title": "剪辑二次构图",
+    "sub": "工作情境示意",
+    "group": "job",
+    "definition": "工作流程中可辨认的活动，关联所需技能、产出和质量。",
+    "example": "在已有画面基础上调整取景。",
+    "boundary": "仅演示关系，未新增行业核验。",
+    "courseLabel": "后期调整裁切与重心",
+    "courseExample": "在素材允许的范围内调整裁切，兼顾人物信息、画幅和画质；无法靠后期解决的问题应回到拍摄反馈。"
+  },
+  "sector": {
+    "id": "sector",
+    "title": "行业图谱",
+    "sub": "产业生态：价值从哪里来",
+    "group": "industry",
+    "definition": "描述业务领域、产品服务、价值链活动、参与组织、技术与标准，提供岗位研究的业务情境和专业定位依据。",
+    "example": "微短剧产品 × AIGC生产方式 × 内容制作环节 → 分析特定组织中的岗位需求。",
+    "boundary": "本项目采用产业生态与价值链视角，不将“AI短剧”当作未经核准的独立国家行业分类。",
+    "courseLabel": "社区公共文化传播情境",
+    "courseExample": "从社区阅读空间的传播需要，连接公共文化服务组织、内容制作团队、影像产品、制作与交付活动，再确定岗位研究范围。"
+  },
+  "product": {
+    "id": "product",
+    "title": "产品／服务形态",
+    "sub": "交付什么价值",
+    "group": "industry",
+    "definition": "行业面向的产品、服务及交付对象，保留产品和服务的区别。",
+    "example": "微短剧成片是产品形态；镜头制作、后期与发行支持可作为服务。",
+    "boundary": "微短剧是产品/业态维度；AIGC是技术或生产方式，不能作为同一分类轴的下一层。",
+    "courseLabel": "微电影＋配套传播说明",
+    "courseExample": "主要产品是《转角书屋》叙事微电影；配套交付可包括海报、剧情梗概和使用建议。成片与配套材料作用不同。"
+  },
+  "valuechain": {
+    "id": "valuechain",
+    "title": "价值链环节",
+    "sub": "跨组织的价值活动",
+    "group": "industry",
+    "definition": "描述内容开发、制作服务、分发运营等价值创造与交付活动，可有多条路径、协作与反馈。",
+    "example": "从内容开发到制作交付、分发运营；用于确定重点研究哪一段工作。",
+    "boundary": "宏观价值链不等于岗位内部“配置—生成—检查—修订”的工作流程。行业不只是一条线性链。",
+    "courseLabel": "需求→创作→制作→交付",
+    "courseExample": "委托与需求理解、内容创意、制作服务、作品交付与传播反馈形成业务联系；这是宏观价值活动，非某岗位所有操作步骤。"
+  },
+  "organization": {
+    "id": "organization",
+    "title": "企业／组织类型",
+    "sub": "谁参与与怎样分工",
+    "group": "industry",
+    "definition": "描述参与价值活动的组织类型及其合作关系，具体企业实例需要独立来源。",
+    "example": "内容制作机构、技术服务方、发行/运营方；本页只列示意类型。",
+    "boundary": "组织类型不是经过核验的企业名录；同名岗位在不同组织内可具有不同职责与权限。",
+    "courseLabel": "委托方＋内容制作团队",
+    "courseExample": "案例设定社区公共阅读空间为委托情境，小型内容团队承接制作；编导、摄影、声音和剪辑通过职责协作，组织类型不是岗位。"
+  },
+  "technology": {
+    "id": "technology",
+    "title": "技术／生产方式",
+    "sub": "怎样支持价值活动",
+    "group": "industry",
+    "definition": "记录影响生产活动的技术、工艺与工具体系，区分长期方法和具体工具版本。",
+    "example": "生成式AI、参考图驱动生成、合成与剪辑等生产方式。",
+    "boundary": "技术更新可能改变任务要求，但不能把软件名称直接当作能力或课程名称。",
+    "courseLabel": "实拍、剪辑与辅助工具",
+    "courseExample": "手机或摄影机实拍、收音与后期剪辑支撑制作；AI可辅助构思、预演等，但工具选项不改变传播目标和创作判断的要求。"
+  },
+  "rule": {
+    "id": "rule",
+    "title": "标准／质量要求",
+    "sub": "交付与协作的依据",
+    "group": "industry",
+    "definition": "连接行业规范、质量要求、客户交付约定等外部约束，并记录适用范围、有效时间和来源。",
+    "example": "画幅与交付规格、镜头连续性要求、素材来源记录；具体依据待逐项核验。",
+    "boundary": "法律、推荐标准、企业规范与项目约定须区分；存在一条规则记录不表示已通过合规审核。",
+    "courseLabel": "创作简报与交付要求",
+    "courseExample": "本教学假设约定3–5分钟、故事可理解、对白清楚、交接版本明确，并记录素材来源与参与者授权。具体要求在项目简报中确定，不称国家统一标准。"
+  },
+  "workknowledge": {
+    "id": "workknowledge",
+    "title": "工作过程知识",
+    "sub": "对象、工具、方法与判断",
+    "group": "knowledge",
+    "definition": "组织有关工作对象、工作结果、工具、方法、组织和分析判断的知识，包含实践与经验性知识的可解释部分。",
+    "example": "如何比较候选镜头、识别连续性问题、记录修改依据与交接条件。",
+    "boundary": "“知道如何做”的方法知识不等于实际执行技能；经验须记录适用情境、来源和限度，不能全部化约为操作按钮。",
+    "courseLabel": "现场取舍与审片方法",
+    "courseExample": "如何把创作简报变成分镜、判断一次回放是否需要补拍、安排版本交接与解释修订理由；经验记录适用条件，不等同执行技能。"
+  },
+  "ideology": {
+    "id": "ideology",
+    "title": "课程思政图谱",
+    "sub": "育人目标与专业教育融合",
+    "group": "ideology",
+    "definition": "组织课程育人目标、内容主题、专业教学融入点及其教学实现与评价关系，促进价值塑造、知识传授和能力培养相统一。",
+    "boundary": "课程思政与思想政治理论课并非同一概念；不将其设为六图末端或脱离专业教学的标签目录，也不以单次作品推断学生思想。",
+    "courseLabel": "负责任的影像表达",
+    "courseExample": "在视听语言案例辨析与微电影创作中，将文化表达、媒介责任、职业精神和审美判断融入专业学习。",
+    "example": "在AI短剧创作中，围绕内容表达、素材来源、人物呈现和团队责任组织课程育人。"
+  },
+  "valuegoal": {
+    "id": "valuegoal",
+    "title": "课程育人目标",
+    "sub": "由人才培养目标统筹",
+    "group": "ideology",
+    "definition": "结合立德树人要求、专业培养目标与课程特点确定价值塑造和相关素质发展的目标。",
+    "boundary": "育人目标不能完全由招聘信息推导，也不能用口号出现次数衡量。",
+    "courseLabel": "媒介责任与文化表达",
+    "courseExample": "在社区影像创作中，形成尊重参与者、审慎表达和服务公共文化传播的专业责任要求。",
+    "example": "在AI生成叙事内容中辨析表达责任并说明创作决策。"
+  },
+  "valuetheme": {
+    "id": "valuetheme",
+    "title": "课程思政内容主题",
+    "sub": "结合专业特点选择主题",
+    "group": "ideology",
+    "definition": "将课程育人目标落实为与专业学习相关的职业精神、文化理解、社会责任、审美素养等内容主题。",
+    "boundary": "主题是教学组织依据，不对每个知识点机械分配思政标签。",
+    "courseLabel": "文化理解与影像表达责任",
+    "courseExample": "围绕社区文化理解、影像呈现责任及协作履职确定主题。",
+    "example": "围绕负责任的生成内容表达确定主题。"
+  },
+  "integration": {
+    "id": "integration",
+    "title": "专业教学融入点",
+    "sub": "知识内涵与职业情境结合",
+    "group": "ideology",
+    "definition": "识别知识教学、能力训练与职业任务中可自然承载育人目标的概念辨析、专业判断或决策情境。",
+    "boundary": "融入点应有具体专业内容与教学活动，不能只挂抽象主题。",
+    "courseLabel": "镜头选择与人物呈现",
+    "courseExample": "比较镜头取舍如何影响书屋人物形象，分析表达效果及其专业责任。",
+    "example": "比较AI镜头方案对人物和社会情境的呈现差异。"
+  },
+  "valueperformance": {
+    "id": "valueperformance",
+    "title": "育人表现指标",
+    "sub": "可观察的专业判断与行为",
+    "group": "ideology",
+    "definition": "结合教学情境描述学生识别专业伦理问题、说明判断依据、履行协作职责等可观察表现，供发展性评价使用。",
+    "boundary": "证据须持续、多源并结合情境；不自动生成学生思想评分或价值认同结论。",
+    "courseLabel": "能说明影像表达决策",
+    "courseExample": "能够辨析剪辑取舍的表达后果、说明素材使用依据，并依据反馈修订。",
+    "example": "说明AI素材选择和修改依据，记录个人职责与协作交接。"
+  },
+  "activity": {
+    "id": "activity",
+    "title": "教学活动",
+    "sub": "目标、活动与评价对齐",
+    "group": "program",
+    "definition": "为达成课程知识目标、能力目标与育人目标，设计案例辨析、练习、项目实践、讨论和反思等活动。",
+    "boundary": "教学活动不必全部项目化；知识学习、能力训练与价值辨析可以在同一活动中协同。",
+    "courseLabel": "剪辑对照与创作反思",
+    "courseExample": "《视听语言》比较同组素材的两种剪辑；《微电影编导》结合成片与个人说明开展审片修订。",
+    "example": "比较不同生成镜头的叙事与责任表现，形成选择依据。"
+  },
+  "attainment": {
+    "id": "attainment",
+    "title": "学习成果达成评价",
+    "sub": "依据标准解释学习证据",
+    "group": "shared",
+    "definition": "依据预期学习成果、能力表现标准和评价量规，综合作品、过程与个人表现证据判断达成情况，形成教学改进建议。",
+    "boundary": "标准不等于实际结果；团队成片不自动证明个人达标；本演示仅说明评价机制，不含真实学生评价数据。",
+    "courseLabel": "识别知识运用与能力差距",
+    "courseExample": "若学生能解释轴线原理却不能维持镜头连续性，需结合分镜、成片和个人解释分析困难，再调整教学支持。",
+    "example": "依据版本对照和个人操作说明识别AI镜头制作中的实际困难。"
+  },
+  "knowledgeReq": {
+    "id": "knowledgeReq",
+    "title": "专业知识要求",
+    "sub": "培养规格中的知识维度",
+    "group": "program",
+    "definition": "依据专业知识基础与人才培养目标，界定应掌握的知识范围、结构与深度，为课程设置和衔接提供依据。",
+    "boundary": "不是教材目录的照搬，也不要求所有知识均先转成岗位技能。",
+    "courseLabel": "传播、叙事与视听基础",
+    "courseExample": "将视听表达原理与相关专业知识纳入培养规格，再论证《视听语言》等课程。",
+    "example": "将叙事、视觉表达及生成制作方法纳入相关专业知识要求。"
+  },
+  "avcourse": {
+    "id": "avcourse",
+    "title": "视听语言",
+    "sub": "专业基础课程·设计示例",
+    "group": "program",
+    "definition": "以视听表达原理和专业共同知识基础为重要设置依据，结合影像分析与基础表达练习组织学习。",
+    "boundary": "本项目为专业基础课程设置建议，不等于校级正式课标，也不归为公共基础课程；仍需知识、能力和育人目标协同。",
+    "courseLabel": "专业基础课程设置论证",
+    "courseExample": "按画面造型、镜头关系、声画关系和时空组织安排知识单元，同时培养影像分析、基础表达及媒介责任。",
+    "example": "为AI短剧镜头设计和后期制作提供共通视听知识与表达基础。"
+  },
+  "axis": {
+    "id": "axis",
+    "title": "轴线原理",
+    "sub": "连续性表达的知识节点",
+    "group": "knowledge",
+    "definition": "解释镜头位置、运动方向与空间关系组织之间的原理及适用条件，是视听语言知识结构中的一个节点。",
+    "boundary": "这里仅为共享节点示例，不宣称固定先修顺序；理论解释与实际镜头设计能力分别评价。",
+    "courseLabel": "同一知识点跨课程复用",
+    "courseExample": "《视听语言》中分析轴线与空间连续性；《微电影编导》中在书屋段落分镜、拍摄和剪辑中综合运用。",
+    "example": "在AI短剧生成镜头与剪辑中分析人物方向和空间关系。"
+  }
+};
+
+const E = {
+  "o1": {
+    "id": "o1",
+    "from": "jobs",
+    "to": "ability",
+    "label": "提炼能力要求",
+    "card": "多对多",
+    "explain": "从典型工作任务、工作流程与质量标准提炼情境化能力要求，经过行业核验后进入能力标准。",
+    "example": "制作任务需要生成、判断与质控等能力。",
+    "courseExample": "社区主题微电影的创作任务提出受众分析、叙事设计、镜头表达与项目协同要求。",
+    "kind": "basis"
+  },
+  "o2": {
+    "id": "o2",
+    "from": "program",
+    "to": "ability",
+    "label": "课程支撑与培养进阶",
+    "card": "多对多",
+    "explain": "专业培养指标与能力要求对齐；课程、项目和任务分别承担能力培养责任，并确定目标水平与培养进阶。",
+    "example": "可控生成指标与生成、研究判断能力相连。",
+    "courseExample": "专业中的视听表达指标，对应“把传播意图转为视听叙事”的能力；课程只承担其中部分培养责任。",
+    "kind": "mapping"
+  },
+  "o3": {
+    "id": "o3",
+    "from": "knowledge",
+    "to": "ability",
+    "label": "提供知识支撑",
+    "card": "多对多",
+    "explain": "知识支持行动与判断，不直接证明能力达成。",
+    "example": "构图知识支撑构图调整和资产设计。",
+    "courseExample": "受众分析、人物动机、构图和轴线知识，为叙事设计与镜头判断提供依据。",
+    "kind": "support"
+  },
+  "o4": {
+    "id": "o4",
+    "from": "jobs",
+    "to": "program",
+    "label": "岗位需求经教学转化",
+    "card": "多对多",
+    "explain": "岗位需求经教育选择、任务整合及学情分析，支撑专业培养设计；基础、育人和持续发展要求同时纳入。",
+    "example": "把企业生产任务转为带模板、反馈与评价的样片项目。",
+    "courseExample": "将真实委托中完整的创作交付任务，转为有简报、阶段反馈、个人记录和评价量规的《转角书屋》项目。",
+    "kind": "basis"
+  },
+  "o5": {
+    "id": "o5",
+    "from": "program",
+    "to": "knowledge",
+    "label": "课程内容配置与教学要求",
+    "card": "多对多",
+    "explain": "依据课程定位，将知识点配置为课程内容并确定教学范围、深度和学习要求；知识节点身份和学科结构保持独立。",
+    "example": "视听语言与分镜课程共享构图知识。",
+    "courseExample": "《视听语言》系统学习轴线、景别和声画关系；《微电影编导》在分镜与摄制任务中综合运用同一知识节点。",
+    "kind": "mapping"
+  },
+  "j1": {
+    "id": "j1",
+    "from": "industry",
+    "to": "domain",
+    "label": "提供分类参照",
+    "card": "多对多映射",
+    "explain": "业务领域可涉及多个经济活动类别；依据正式分类和版本核对，不把业务切片误作法定行业类别。",
+    "example": "AI短剧涉及内容制作、分发和技术服务，分别核对分类。",
+    "courseExample": "公共文化传播情境涉及不同经济活动，需要分别核对分类；专业名称不作为行业分类。",
+    "kind": "support"
+  },
+  "j2": {
+    "id": "j2",
+    "from": "domain",
+    "to": "role",
+    "label": "情境化岗位",
+    "card": "一对多（本次画像定义）",
+    "explain": "一个领域可包含多个岗位画像；每个画像绑定确定领域和组织情境。岗位概念可以跨领域，画像按情境区分。",
+    "example": "短剧与纪录片剪辑可同名，但分别建立职责画像。",
+    "courseExample": "以公共文化影像、小型团队和相应资历条件定义内容编导画像；与新闻编导等情境区分。",
+    "kind": "support"
+  },
+  "j3": {
+    "id": "j3",
+    "from": "role",
+    "to": "task",
+    "label": "承担／参与",
+    "card": "多对多",
+    "explain": "区分牵头、协作、审核等责任。",
+    "example": "导演、生成制作和后期可共同参与修订。",
+    "courseExample": "编导主责故事与视听方案，摄影、声音和剪辑协作完成；主责与参与要分别标注。",
+    "kind": "support"
+  },
+  "j4": {
+    "id": "j4",
+    "from": "task",
+    "to": "workflow",
+    "label": "采用",
+    "card": "按情境一对多",
+    "explain": "一个任务可采用不同工具链、分工和版本的流程。",
+    "example": "参考图驱动与其他制作路线可能流程不同。",
+    "courseExample": "完成主题微电影任务采用调研、策划、分镜、摄制、审片修订和交接流程。",
+    "kind": "support"
+  },
+  "j5": {
+    "id": "j5",
+    "from": "workflow",
+    "to": "step",
+    "label": "包含环节",
+    "card": "一对多",
+    "explain": "具体流程包含步骤及其顺序、分支和返工关系。",
+    "example": "比较候选后可返回输入配置。",
+    "courseExample": "审片发现关键行动不清，可以返回分镜修订或补拍；流程包含反馈而非一次走完。",
+    "kind": "support"
+  },
+  "j6": {
+    "id": "j6",
+    "from": "task",
+    "to": "capacity",
+    "label": "要求",
+    "card": "多对多",
+    "explain": "把情境、水平与来源记录在要求关系上。",
+    "example": "镜头生成要求可控生成与信息判断能力。",
+    "courseExample": "把社区阅读目标转成可理解的故事，需要受众导向的叙事设计、表达与协作能力。",
+    "kind": "support"
+  },
+  "j7": {
+    "id": "j7",
+    "from": "step",
+    "to": "skill",
+    "label": "需要",
+    "card": "多对多",
+    "explain": "一环节用多技能，同一技能跨多个环节。",
+    "example": "分镜和二次构图都需要构图调整。",
+    "courseExample": "分镜、拍摄回放检查、后期二次构图都会使用构图分析；同一环节还可能需要声音或空间判断。",
+    "kind": "support"
+  },
+  "p1": {
+    "id": "p1",
+    "from": "goal",
+    "to": "spec",
+    "label": "展开",
+    "card": "多对多",
+    "explain": "多项规格共同支持目标，保留交叉支撑。",
+    "example": "制作目标展开为知识、能力和职业素养。",
+    "courseExample": "专业目标展开为传播与视听知识、策划表达能力、职业责任和持续学习要求。",
+    "kind": "support"
+  },
+  "p2": {
+    "id": "p2",
+    "from": "spec",
+    "to": "indicator",
+    "label": "细化",
+    "card": "一对多为主",
+    "explain": "用表现、产出和质量描述要求细点。",
+    "example": "制作要求细化为生成、后期与交付等指标。",
+    "courseExample": "视听表达规格细化为：依据受众与目标提出故事、表达关键行动、解释选择并修订。",
+    "kind": "support"
+  },
+  "p3": {
+    "id": "p3",
+    "from": "course",
+    "to": "indicator",
+    "label": "支撑",
+    "card": "多对多",
+    "explain": "说明课程贡献：引入、练习、综合应用或评价。",
+    "example": "基础课引入构图，综合实训检验应用。",
+    "courseExample": "微电影编导组织叙事与镜头实践，视听语言引入原理，综合实训可考查迁移；课程组合为示意。",
+    "kind": "support"
+  },
+  "p4": {
+    "id": "p4",
+    "from": "course",
+    "to": "module",
+    "label": "组织内容",
+    "card": "多对多",
+    "explain": "模块可跨课程复用，并记录难度与学习顺序。",
+    "example": "多个课程使用视听模块。",
+    "courseExample": "微电影编导按受众与主题、人物冲突、分镜与调度等内容模块组织学习。",
+    "kind": "support"
+  },
+  "p5": {
+    "id": "p5",
+    "from": "course",
+    "to": "project",
+    "label": "安排实践",
+    "card": "多对多",
+    "explain": "一课可有多个项目，一个综合项目可跨课程。",
+    "example": "综合实训组合资产、生成和后期。",
+    "courseExample": "在微电影编导课程内安排3–5分钟《转角书屋》项目，实际学时和课程属性另由学校确认。",
+    "kind": "support"
+  },
+  "p6": {
+    "id": "p6",
+    "from": "project",
+    "to": "learningtask",
+    "label": "拆为",
+    "card": "一对多为主",
+    "explain": "项目中的教学活动组织结构。",
+    "example": "样片项目拆为剧本、分镜与镜头制作。",
+    "courseExample": "项目拆为调研策划、剧本分镜、摄制组织、审片修订等教学任务，此图聚焦“走进书屋”段落。",
+    "kind": "support"
+  },
+  "p7": {
+    "id": "p7",
+    "from": "learningtask",
+    "to": "subtask",
+    "label": "细分",
+    "card": "一对多为主",
+    "explain": "拆成可执行和可评价的学习活动。",
+    "example": "画面优化细分为调整主体与说明依据。",
+    "courseExample": "将“设计走进书屋段落”细分为人物行动梳理、门口镜头构图对比等可执行子任务。",
+    "kind": "support"
+  },
+  "p8": {
+    "id": "p8",
+    "from": "learningtask",
+    "to": "outcome",
+    "label": "预期达成",
+    "card": "多对多",
+    "explain": "学习活动对齐预期成果，完成活动不自动等于达标。",
+    "example": "调整后还应能够解释选择。",
+    "courseExample": "学生设计完分镜后，还应能解释人物行动和视觉选择，并根据反馈改进。",
+    "kind": "support"
+  },
+  "p9": {
+    "id": "p9",
+    "from": "assessment",
+    "to": "outcome",
+    "label": "评价",
+    "card": "多对多",
+    "explain": "使用作品与过程证据，依据量规判定。",
+    "example": "通过前后画面和个人解释判断构图运用。",
+    "courseExample": "用前后分镜、片段和个人解释，判断是否能清楚表达行动并说明叙事作用。",
+    "kind": "support"
+  },
+  "p10": {
+    "id": "p10",
+    "from": "assessment",
+    "to": "indicator",
+    "label": "对应",
+    "card": "多对多",
+    "explain": "评价连接培养指标，供汇总达成证据。",
+    "example": "一个项目评价可对应制作与协作指标。",
+    "courseExample": "量规条目对应视听表达、创作解释和项目协同等指标；不以播放量代替学习表现。",
+    "kind": "support"
+  },
+  "p11": {
+    "id": "p11",
+    "from": "assessment",
+    "to": "evidence",
+    "label": "采集与判定",
+    "card": "多对多",
+    "explain": "证据是判定材料，与标准及结果分别保存。",
+    "example": "作品版本、个人操作和选择说明。",
+    "courseExample": "评价采集分镜版本、片段、个人修订说明和答辩，并按条目判断，保留不同证据作用。",
+    "kind": "support"
+  },
+  "p12": {
+    "id": "p12",
+    "from": "subtask",
+    "to": "evidence",
+    "label": "产生",
+    "card": "多对多",
+    "explain": "活动留下可判断的作品与过程。",
+    "example": "调整主体位置产生前后镜头与说明。",
+    "courseExample": "对比两种主体位置产生分镜草图或镜头截图及个人选择理由。",
+    "kind": "support"
+  },
+  "a1": {
+    "id": "a1",
+    "from": "capacity",
+    "to": "skill",
+    "label": "整合运用",
+    "card": "多对多",
+    "explain": "能力体现情境中的整合表现；技能、知识、判断和素养需协同，不能按技能数量加总认定达成。",
+    "example": "生成能力整合参考配置和构图调整。",
+    "courseExample": "完整叙事表达整合访谈、提炼人物行动、设计镜头、构图调整和交流反馈等技能。",
+    "kind": "support"
+  },
+  "a2": {
+    "id": "a2",
+    "from": "concept",
+    "to": "skill",
+    "label": "支撑",
+    "card": "多对多",
+    "explain": "知识为行动与判断提供依据。",
+    "example": "构图、光线共同支撑画面调整。",
+    "courseExample": "构图与光线知识共同支撑门口画面调整；轴线知识还帮助检查空间连续性。",
+    "kind": "support"
+  },
+  "a3": {
+    "id": "a3",
+    "from": "capacity",
+    "to": "disposition",
+    "label": "体现",
+    "card": "多对多",
+    "explain": "综合表现也体现责任、协作与态度。",
+    "example": "按约定交接并说明素材来源。",
+    "courseExample": "编导需尊重参与者、说明素材来源、及时沟通拍摄调整并完成协作交接。",
+    "kind": "support"
+  },
+  "a4": {
+    "id": "a4",
+    "from": "performance",
+    "to": "capacity",
+    "label": "界定表现",
+    "card": "按情境",
+    "explain": "针对特定任务情境中的能力应用要求。",
+    "example": "入门练习与完整项目的独立程度不同。",
+    "courseExample": "给定场景、人物行动和素材条件，要求画面信息清楚、理由可解释、修订有依据；练习与综合项目可设不同独立程度。",
+    "kind": "support"
+  },
+  "a5": {
+    "id": "a5",
+    "from": "indicator",
+    "to": "capacity",
+    "label": "对应",
+    "card": "多对多",
+    "explain": "把职业要求转译为可观察的培养表现。",
+    "example": "生成指标可关联生成和判断能力。",
+    "courseExample": "“依据目标组织视听叙事并解释修订”指标对应该综合能力，也可关联沟通与判断能力。",
+    "kind": "support"
+  },
+  "k1": {
+    "id": "k1",
+    "from": "field",
+    "to": "theme",
+    "label": "组织主题",
+    "card": "一对多为主",
+    "explain": "学科知识结构的一条组织路径，与工作过程知识并存，不等于工作步骤。",
+    "example": "视听语言下组织画面、空间和声音主题。",
+    "courseExample": "视听语言知识领域下组织画面、空间和声音等主题。",
+    "kind": "support"
+  },
+  "k2": {
+    "id": "k2",
+    "from": "theme",
+    "to": "concept",
+    "label": "组织知识",
+    "card": "多对多可用",
+    "explain": "知识可关联多个主题，保留唯一ID。",
+    "example": "构图关联画面组织与视觉叙事。",
+    "courseExample": "画面组织主题下关联构图、光线、色彩；同一知识可出现在多个相关主题中。",
+    "kind": "support"
+  },
+  "k3": {
+    "id": "k3",
+    "from": "module",
+    "to": "concept",
+    "label": "选取与组织",
+    "card": "多对多",
+    "explain": "模块从知识结构选择学习内容。",
+    "example": "视听模块选择构图、轴线和光线知识。",
+    "courseExample": "分镜模块选择构图、景别、轴线等知识，课程不复制这些知识节点。",
+    "kind": "support"
+  },
+  "k4": {
+    "id": "k4",
+    "from": "resource",
+    "to": "concept",
+    "label": "解释／举例",
+    "card": "多对多",
+    "explain": "资源链接知识，同时记录来源、用途与使用范围。",
+    "example": "分镜图与片段解释同一构图原理。",
+    "courseExample": "同一门口片段可用不同时间码与注释，解释构图、光线及空间关系。",
+    "kind": "support"
+  },
+  "b1": {
+    "id": "b1",
+    "from": "goal",
+    "to": "role",
+    "label": "面向",
+    "card": "多对多",
+    "explain": "面向岗位群与发展需要，岗位能力只是目标依据之一。",
+    "example": "AI短剧方向面向策划、制作和后期等岗位。",
+    "courseExample": "专业面向内容策划、编导、项目协同等岗位群；微电影编导课程只展示其中一个支撑路径。",
+    "kind": "support"
+  },
+  "b2": {
+    "id": "b2",
+    "from": "task",
+    "to": "project",
+    "label": "教学化为",
+    "card": "多对多",
+    "explain": "从典型工作任务分析，经教育选择和教学整合，设计项目或学习情境；记录学情、资源、支持与难度变化，非一对一复制。",
+    "example": "完整工作任务可以组合为样片项目，也可分层形成练习；行动领域与学习领域属于课程开发语境。",
+    "courseExample": "将委托方的创作交付任务改造为阶段可反馈、条件可控制、个人贡献可评价的课堂项目。",
+    "kind": "support"
+  },
+  "b3": {
+    "id": "b3",
+    "from": "learningtask",
+    "to": "skill",
+    "label": "训练",
+    "card": "多对多",
+    "explain": "教学任务与子任务两级都可以关联技能。",
+    "example": "画面优化训练构图调整和比较修订。",
+    "courseExample": "设计走进书屋段落训练镜头设计、构图分析与反馈修订等技能。",
+    "kind": "support"
+  },
+  "b4": {
+    "id": "b4",
+    "from": "subtask",
+    "to": "concept",
+    "label": "学习运用",
+    "card": "多对多",
+    "explain": "行动中运用知识，也允许安排理论学习。",
+    "example": "主体调整运用构图与视觉注意原理。",
+    "courseExample": "门口主体位置对比直接运用构图与视觉注意知识。",
+    "kind": "support"
+  },
+  "b5": {
+    "id": "b5",
+    "from": "subtask",
+    "to": "skill",
+    "label": "训练",
+    "card": "多对多",
+    "explain": "子任务练习具体行动，需评价证据判断。",
+    "example": "调整主体位置训练构图调整。",
+    "courseExample": "两版构图的比较和修改训练同一“分析与调整构图”技能。",
+    "kind": "support"
+  },
+  "b6": {
+    "id": "b6",
+    "from": "learningtask",
+    "to": "concept",
+    "label": "学习运用",
+    "card": "多对多",
+    "explain": "教学任务和子任务两级均可直接关联知识点，不必只能经由技能或最底层子任务连接。",
+    "example": "画面优化任务直接运用构图、光线和视觉注意知识。",
+    "courseExample": "完整分镜任务直接运用人物动机、构图、光线与空间关系知识，不必全部经由技能节点间接链接。",
+    "kind": "support"
+  },
+  "r1": {
+    "id": "r1",
+    "from": "storyboard",
+    "to": "s05",
+    "label": "需要",
+    "card": "多对多",
+    "explain": "多个工作环节共同引用同一技能节点。",
+    "example": "分镜、检查和剪辑都可调用构图调整。",
+    "courseExample": "分镜草图中安排人物、门和书架，需要构图分析与调整。",
+    "kind": "support"
+  },
+  "r2": {
+    "id": "r2",
+    "from": "inspect",
+    "to": "s05",
+    "label": "需要",
+    "card": "多对多",
+    "explain": "多个工作环节共同引用同一技能节点。",
+    "example": "分镜、检查和剪辑都可调用构图调整。",
+    "courseExample": "现场回放发现视觉重心偏移时，需要相同的构图分析技能来判断是否调整或补拍。",
+    "kind": "support"
+  },
+  "r3": {
+    "id": "r3",
+    "from": "reframe",
+    "to": "s05",
+    "label": "需要",
+    "card": "多对多",
+    "explain": "多个工作环节共同引用同一技能节点。",
+    "example": "分镜、检查和剪辑都可调用构图调整。",
+    "courseExample": "剪辑裁切时再次运用构图分析，权衡人物信息和画幅。",
+    "kind": "support"
+  },
+  "r4": {
+    "id": "r4",
+    "from": "k05",
+    "to": "s05",
+    "label": "支撑",
+    "card": "多对多",
+    "explain": "同一知识支撑多技能，同一技能需要多知识。",
+    "example": "构图与光线知识支持构图调整及资产设计。",
+    "courseExample": "构图与视觉注意支撑门口镜头的主体位置判断。",
+    "kind": "support"
+  },
+  "r5": {
+    "id": "r5",
+    "from": "k08",
+    "to": "s05",
+    "label": "支撑",
+    "card": "多对多",
+    "explain": "同一知识支撑多技能，同一技能需要多知识。",
+    "example": "构图与光线知识支持构图调整及资产设计。",
+    "courseExample": "门内外光线与色彩共同影响注意力，因此也支撑构图调整。",
+    "kind": "support"
+  },
+  "r6": {
+    "id": "r6",
+    "from": "k05",
+    "to": "s07",
+    "label": "支撑",
+    "card": "多对多",
+    "explain": "同一知识支撑多技能，同一技能需要多知识。",
+    "example": "构图与光线知识支持构图调整及资产设计。",
+    "courseExample": "构图知识同时支撑场景和服装参考板的整体视觉设计。",
+    "kind": "support"
+  },
+  "r7": {
+    "id": "r7",
+    "from": "k08",
+    "to": "s07",
+    "label": "支撑",
+    "card": "多对多",
+    "explain": "同一知识支撑多技能，同一技能需要多知识。",
+    "example": "构图与光线知识支持构图调整及资产设计。",
+    "courseExample": "光线与色彩知识同时用于书屋场景、服装和道具的视觉协调。",
+    "kind": "support"
+  },
+  "i1": {
+    "id": "i1",
+    "from": "domain",
+    "to": "product",
+    "label": "面向",
+    "card": "多对多",
+    "explain": "业务范围以产品、服务和对象界定。",
+    "example": "AI短剧制作面向微短剧作品及镜头制作服务。",
+    "courseExample": "公共文化主题影像领域面向微电影产品及配套内容服务。",
+    "kind": "support"
+  },
+  "i2": {
+    "id": "i2",
+    "from": "domain",
+    "to": "valuechain",
+    "label": "涉及",
+    "card": "多对多",
+    "explain": "一个领域涉及多种价值活动，同一活动可服务不同业务领域。",
+    "example": "制作与分发均涉及短剧，但各有对象和质量要求。",
+    "courseExample": "该业务范围涉及需求理解、内容创意、制作服务、作品交付与传播反馈。",
+    "kind": "support"
+  },
+  "i3": {
+    "id": "i3",
+    "from": "organization",
+    "to": "valuechain",
+    "label": "参与",
+    "card": "多对多",
+    "explain": "不同组织按主责、协作、供应或交付关系参与价值活动。",
+    "example": "制作机构和技术服务方可共同参与制作交付。",
+    "courseExample": "委托组织和内容制作团队在不同环节参与；案例组织和合作方式为教学设定。",
+    "kind": "support"
+  },
+  "i4": {
+    "id": "i4",
+    "from": "technology",
+    "to": "valuechain",
+    "label": "支持／改变",
+    "card": "多对多",
+    "explain": "技术为活动提供手段，也可能改变工作分工；变化需重新核验。",
+    "example": "生成技术影响资产准备和镜头制作方式。",
+    "courseExample": "实拍、收音和剪辑工具支持影像制作，AI可辅助构思，但不代替叙事与受众判断。",
+    "kind": "support"
+  },
+  "i5": {
+    "id": "i5",
+    "from": "rule",
+    "to": "valuechain",
+    "label": "约束",
+    "card": "多对多",
+    "explain": "不同性质的标准或约定约束相关活动和交付，记录适用范围和时间。",
+    "example": "交付规格约束成片输出和交接。",
+    "courseExample": "案例简报的时长、对白清晰与版本要求约束制作和交接；不是正式国家标准声明。",
+    "kind": "support"
+  },
+  "i6": {
+    "id": "i6",
+    "from": "valuechain",
+    "to": "role",
+    "label": "关联岗位需求",
+    "card": "多对多",
+    "explain": "价值活动定位岗位研究入口，不能据此跳过真实职责与任务分析。",
+    "example": "制作服务关联镜头制作、资产设计与后期岗位画像。",
+    "courseExample": "内容创意和制作服务引出编导、摄影、剪辑等岗位研究入口；仍需核实具体职责。",
+    "kind": "support"
+  },
+  "i7": {
+    "id": "i7",
+    "from": "organization",
+    "to": "role",
+    "label": "提供组织情境",
+    "card": "多对多关联",
+    "explain": "组织类型可用于比较多个画像；正式画像仍绑定确定的领域、组织分工与资历情境。",
+    "example": "小团队复合岗位与分工细的制作机构职责不同。",
+    "courseExample": "小型团队的编导可能承担策划和创作沟通，而更大组织分工可不同，画像应注明组织情境。",
+    "kind": "support"
+  },
+  "i8": {
+    "id": "i8",
+    "from": "goal",
+    "to": "domain",
+    "label": "面向",
+    "card": "多对多",
+    "explain": "培养定位面向业务领域与岗位群，仍需综合教育、基础与发展要求。",
+    "example": "短剧方向服务内容制作相关领域，同时保留迁移发展要求。",
+    "courseExample": "专业可服务公共文化传播和内容策划等领域，同时保留迁移、素养与持续发展目标。",
+    "kind": "support"
+  },
+  "o6": {
+    "id": "o6",
+    "from": "sector",
+    "to": "jobs",
+    "label": "提供工作领域与情境",
+    "card": "多对多",
+    "explain": "行业图先定位价值活动与组织情境，岗位图再分析任务和具体工作要求。",
+    "example": "选定AI短剧制作环节，再研究镜头制作岗位。",
+    "courseExample": "先界定公共文化影像的产品、组织和价值活动，再研究编导在其中承担的任务。",
+    "kind": "basis"
+  },
+  "o7": {
+    "id": "o7",
+    "from": "sector",
+    "to": "program",
+    "label": "支撑定位与培养方向",
+    "card": "多对多",
+    "explain": "产业需求是专业定位的依据之一，不能直接决定全部教育目标。",
+    "example": "区域内容制作需求与学校特色共同影响培养方向。",
+    "courseExample": "行业情境为专业定位提供依据；学校特色、教育要求和学生发展共同决定培养范围。",
+    "kind": "basis"
+  },
+  "k5": {
+    "id": "k5",
+    "from": "workknowledge",
+    "to": "concept",
+    "label": "组织情境知识",
+    "card": "多对多",
+    "explain": "从工作对象、结果、方法和判断组织知识，并与学科结构共用节点，避免建两套同义知识。",
+    "example": "构图知识既处于视听学科体系，也用于候选镜头判断。",
+    "courseExample": "“构图与视觉注意”既在视听学科结构中，也用于分镜选择和现场回放判断，复用同一知识。",
+    "kind": "support"
+  },
+  "o8": {
+    "id": "o8",
+    "from": "knowledge",
+    "to": "program",
+    "label": "知识基础与课程设置依据",
+    "card": "多对多（按情境记录）",
+    "explain": "专业共同知识基础、知识结构及先修关系参与培养规格、课程设置和衔接论证；不必先将全部知识转成岗位技能。",
+    "courseExample": "根据视听知识结构，论证《视听语言》专业基础课程及其与《微电影编导》的衔接。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "basis"
+  },
+  "o9": {
+    "id": "o9",
+    "from": "ability",
+    "to": "program",
+    "label": "能力规格与课程结构依据",
+    "card": "多对多（按情境记录）",
+    "explain": "职业能力要求、发展序列和表现标准参与课程组合、项目设置与评价设计；不是岗位名称与课程名称一一对应。",
+    "courseExample": "视听叙事、创作协同和反思修订等能力由多门课程分层培养。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "basis"
+  },
+  "o10": {
+    "id": "o10",
+    "from": "ideology",
+    "to": "program",
+    "label": "育人要求与课程融合依据",
+    "card": "多对多（按情境记录）",
+    "explain": "课程育人目标及其专业融合路径参与培养规格和课程体系建构，并由专业培养目标统筹。",
+    "courseExample": "文化理解与影像表达责任同时进入专业基础学习和微电影项目实践。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "basis"
+  },
+  "o11": {
+    "id": "o11",
+    "from": "program",
+    "to": "ideology",
+    "label": "育人目标分解与实施",
+    "card": "多对多（按情境记录）",
+    "explain": "将专业培养中的相应育人要求分解到课程目标，配置专业教学融入点、活动与评价。",
+    "courseExample": "在《视听语言》中开展镜头取舍辨析，在《微电影编导》中落实负责任的创作决策。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "mapping"
+  },
+  "o12": {
+    "id": "o12",
+    "from": "knowledge",
+    "to": "ideology",
+    "label": "挖掘知识育人内涵",
+    "card": "多对多（按情境记录）",
+    "explain": "从学科知识与专业方法中识别育人内涵，不要求每个知识点强配思政标签。",
+    "courseExample": "以蒙太奇和镜头选择为内容，讨论影像重组对意义呈现的影响。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "support"
+  },
+  "o13": {
+    "id": "o13",
+    "from": "ideology",
+    "to": "ability",
+    "label": "融入职业精神与价值要求",
+    "card": "多对多（按情境记录）",
+    "explain": "将专业责任、协作履职和价值判断融入能力表现标准，同时保留技术质量与伦理判断的区别。",
+    "courseExample": "在视听叙事能力评价中结合专业判断说明和团队履职记录。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "support"
+  },
+  "f1": {
+    "id": "f1",
+    "from": "evidence",
+    "to": "attainment",
+    "label": "提供达成判断证据",
+    "card": "多对多（按情境记录）",
+    "explain": "作品、学习过程及个人解释为达成判断提供证据；必须与目标、标准和评价情境关联。",
+    "courseExample": "分镜、成片片段、个人修订说明与答辩共同构成证据。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "support"
+  },
+  "f2": {
+    "id": "f2",
+    "from": "assessment",
+    "to": "attainment",
+    "label": "提供评价标准与量规",
+    "card": "多对多（按情境记录）",
+    "explain": "依据评价任务、量规及预期学习成果解释证据，形成达成判断。",
+    "courseExample": "用叙事目标、空间连续性、选择依据和个人履职等条目开展评价。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "support"
+  },
+  "f3": {
+    "id": "f3",
+    "from": "attainment",
+    "to": "program",
+    "label": "评价反馈与课程改进",
+    "card": "多对多（按情境记录）",
+    "explain": "学习成果达成评价识别内容、活动或支持条件的改进需求，经教师和专业组审议后调整课程与培养方案。",
+    "courseExample": "能解释轴线但不能应用的差距，反馈至镜头练习、学习支持和课程衔接设计；不直接自动改写培养目标。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "feedback"
+  },
+  "f4": {
+    "id": "f4",
+    "from": "activity",
+    "to": "evidence",
+    "label": "形成学习证据",
+    "card": "多对多（按情境记录）",
+    "explain": "教学活动产生可定位的作品、过程记录与个人表现说明。",
+    "courseExample": "对照剪辑、分镜修改、个人创作说明形成课程评价证据。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "support"
+  },
+  "f5": {
+    "id": "f5",
+    "from": "performance",
+    "to": "attainment",
+    "label": "界定能力达成标准",
+    "card": "多对多（按情境记录）",
+    "explain": "能力表现标准规定判定要求，学生实际达成由证据评价，不是标准节点本身。",
+    "courseExample": "依据情境、质量及独立程度判断镜头设计与修改表现。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "support"
+  },
+  "k6": {
+    "id": "k6",
+    "from": "field",
+    "to": "knowledgeReq",
+    "label": "支撑专业知识要求",
+    "card": "多对多（按情境记录）",
+    "explain": "分析专业所需知识领域与共同知识基础，支撑培养规格中的知识要求。",
+    "courseExample": "传播、影视叙事与视听表达共同支撑传播与策划专业的相关知识要求。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "basis"
+  },
+  "k7": {
+    "id": "k7",
+    "from": "knowledgeReq",
+    "to": "avcourse",
+    "label": "论证基础课程设置",
+    "card": "多对多（按情境记录）",
+    "explain": "按专业共同知识基础、课程功能和学生学习需要论证专业基础课程，不照搬学科目录。",
+    "courseExample": "视听表达基础的系统学习需求支持《视听语言》课程设置。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "basis"
+  },
+  "k8": {
+    "id": "k8",
+    "from": "avcourse",
+    "to": "axis",
+    "label": "配置知识教学要求",
+    "card": "多对多（按情境记录）",
+    "explain": "课程规定共享知识节点的学习深度、活动和评价要求。",
+    "courseExample": "在《视听语言》中分析轴线原理及镜头连续性。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "mapping"
+  },
+  "k9": {
+    "id": "k9",
+    "from": "course",
+    "to": "axis",
+    "label": "配置综合运用要求",
+    "card": "多对多（按情境记录）",
+    "explain": "课程项目按任务情境规定同一知识节点的综合应用要求。",
+    "courseExample": "在《微电影编导》中用轴线原理完成书屋段落分镜和镜头检查。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "mapping"
+  },
+  "k10": {
+    "id": "k10",
+    "from": "axis",
+    "to": "skill",
+    "label": "支撑镜头设计技能",
+    "card": "多对多（按情境记录）",
+    "explain": "轴线原理为镜头设计中的空间连续性判断提供知识依据，运用水平需通过表现取证。",
+    "courseExample": "利用共享轴线知识设计和修改人物进入书屋的镜头。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "support"
+  },
+  "k11": {
+    "id": "k11",
+    "from": "theme",
+    "to": "axis",
+    "label": "组织知识",
+    "card": "多对多（知识主题可交叉组织）",
+    "explain": "在叙事空间与镜头连续性主题中组织轴线原理，使知识点保持学科结构关联；课程引用不改变其知识归属。",
+    "courseExample": "轴线原理归入叙事空间与连续性表达主题，同时供《视听语言》分析和《微电影编导》创作运用。",
+    "example": "AI短剧的空间连续性主题同样组织轴线原理，供分镜设计、镜头生成检查与剪辑复核共同引用。",
+    "kind": "support"
+  },
+  "z1": {
+    "id": "z1",
+    "from": "valuegoal",
+    "to": "valuetheme",
+    "label": "确定育人内容主题",
+    "card": "多对多（按情境记录）",
+    "explain": "结合专业特点将课程育人目标落实为相关内容主题。",
+    "courseExample": "从影像表达责任确定文化理解、媒介责任与团队协作等主题。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "mapping"
+  },
+  "z2": {
+    "id": "z2",
+    "from": "valuetheme",
+    "to": "integration",
+    "label": "识别专业融入点",
+    "card": "多对多（按情境记录）",
+    "explain": "在专业知识、任务和决策中定位适切的教学融入点。",
+    "courseExample": "将媒介责任主题落实到镜头选择对人物形象的影响分析。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "mapping"
+  },
+  "z3": {
+    "id": "z3",
+    "from": "concept",
+    "to": "integration",
+    "label": "提供知识内涵",
+    "card": "多对多（按情境记录）",
+    "explain": "知识概念、原理与方法可直接承载课程育人，无需强制通过技能中转。",
+    "courseExample": "蒙太奇知识支持分析剪辑对意义表达的影响。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "support"
+  },
+  "z4": {
+    "id": "z4",
+    "from": "task",
+    "to": "integration",
+    "label": "提供职业伦理情境",
+    "card": "多对多（按情境记录）",
+    "explain": "典型工作任务提供专业判断、职业伦理和责任履行的情境。",
+    "courseExample": "社区题材微电影中的人物呈现与素材使用形成融入情境。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "support"
+  },
+  "z5": {
+    "id": "z5",
+    "from": "integration",
+    "to": "activity",
+    "label": "设计融合教学活动",
+    "card": "多对多（按情境记录）",
+    "explain": "将专业融入点转化为与课程目标一致的案例、讨论、练习或实践。",
+    "courseExample": "比较两种剪辑方案，并在创作说明中解释表达决策。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "mapping"
+  },
+  "z6": {
+    "id": "z6",
+    "from": "valuegoal",
+    "to": "valueperformance",
+    "label": "细化可观察表现",
+    "card": "多对多（按情境记录）",
+    "explain": "在相应教学情境中细化目标的可观察表现，不将价值认同简化为单次测验得分。",
+    "courseExample": "学生能够识别表达问题、说明选择依据并按反馈修订。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "mapping"
+  },
+  "z7": {
+    "id": "z7",
+    "from": "valueperformance",
+    "to": "assessment",
+    "label": "配置发展性评价要求",
+    "card": "多对多（按情境记录）",
+    "explain": "将可观察表现纳入相应评价标准，结合持续、多源、情境化证据开展评价。",
+    "courseExample": "结合创作说明、过程记录和讨论辨析表现，评价专业判断与责任履行。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "mapping"
+  },
+  "z8": {
+    "id": "z8",
+    "from": "goal",
+    "to": "valuegoal",
+    "label": "统筹课程育人目标",
+    "card": "多对多（按情境记录）",
+    "explain": "专业培养目标统筹课程思政目标，课程思政落实其中相关育人要求。",
+    "courseExample": "传播与策划专业的相关素质要求落实为影像课程育人目标。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "mapping"
+  },
+  "z9": {
+    "id": "z9",
+    "from": "disposition",
+    "to": "integration",
+    "label": "关联职业素养表现",
+    "card": "多对多（按情境记录）",
+    "explain": "职业责任与协作要求为专业教学融入点提供表现依据。",
+    "courseExample": "通过素材来源说明与分工交接开展专业责任教育。",
+    "example": "AI短剧课程按同一关系语义关联相应培养目标、制作任务、知识及评价证据。",
+    "kind": "support"
+  }
+};
+
+const BRIDGES = [
+  "o8",
+  "o5",
+  "o9",
+  "o2",
+  "o10",
+  "o11",
+  "o12",
+  "o13",
+  "o3",
+  "i6",
+  "i7",
+  "i8",
+  "j2",
+  "j6",
+  "j7",
+  "a2",
+  "k5",
+  "b1",
+  "a5",
+  "b2",
+  "b3",
+  "b6",
+  "b5",
+  "b4",
+  "p3",
+  "p9",
+  "p10",
+  "k3",
+  "k6",
+  "k7",
+  "k8",
+  "k9",
+  "z3",
+  "z4",
+  "z5",
+  "z6",
+  "z7",
+  "f4",
+  "f1",
+  "f2",
+  "f3"
+];
+
+const NAV = [
+  [
+    "overview",
+    "六图总览"
+  ],
+  [
+    "industry",
+    "行业图谱"
+  ],
+  [
+    "jobs",
+    "岗位图谱"
+  ],
+  [
+    "program",
+    "专业图谱"
+  ],
+  [
+    "ability",
+    "能力图谱"
+  ],
+  [
+    "knowledge",
+    "知识图谱"
+  ],
+  [
+    "ideology",
+    "课程思政图谱"
+  ],
+  [
+    "bridges",
+    "跨图关系"
+  ],
+  [
+    "build",
+    "建立逻辑"
+  ],
+  [
+    "example",
+    "微电影课程案例"
+  ],
+  [
+    "research",
+    "文献与修订"
+  ]
+];
+
+const VIEWS = {
+  "overview": {
+    "title": "六图协同：课程开发依据与教学实施",
+    "eyebrow": "00 / 体系总览",
+    "desc": "行业与岗位提供职业情境；知识、能力和课程思政分别支撑课程开发；专业图谱统筹人才培养，并通过学习成果达成评价持续改进。",
+    "figure": "课程开发依据 → 专业统筹 → 教学映射 → 评价反馈",
+    "size": [
+      1100,
+      1040
+    ],
+    "nodes": [
+      [
+        "sector",
+        40,
+        30,
+        240,
+        90
+      ],
+      [
+        "jobs",
+        760,
+        30,
+        240,
+        90
+      ],
+      [
+        "program",
+        400,
+        270,
+        240,
+        90
+      ],
+      [
+        "ability",
+        40,
+        570,
+        240,
+        90
+      ],
+      [
+        "knowledge",
+        400,
+        570,
+        240,
+        90
+      ],
+      [
+        "ideology",
+        760,
+        570,
+        240,
+        90
+      ],
+      [
+        "evidence",
+        400,
+        850,
+        240,
+        90
+      ],
+      [
+        "attainment",
+        760,
+        850,
+        240,
+        90
+      ]
+    ],
+    "edges": [
+      [
+        "o6",
+        "M280 75 H752",
+        520,
+        60
+      ],
+      [
+        "o7",
+        "M160 120 V210 H470 V262",
+        310,
+        196
+      ],
+      [
+        "o4",
+        "M880 120 V210 H570 V262",
+        734,
+        196
+      ],
+      [
+        "o1",
+        "M760 100 H720 V185 H15 V615 H32",
+        162,
+        148
+      ],
+      [
+        "o9",
+        "M140 570 V405 H425 V368",
+        241,
+        391
+      ],
+      [
+        "o2",
+        "M455 360 V460 H180 V562",
+        279,
+        446
+      ],
+      [
+        "o8",
+        "M495 570 V368",
+        396,
+        510
+      ],
+      [
+        "o5",
+        "M545 360 V562",
+        654,
+        534
+      ],
+      [
+        "o10",
+        "M900 570 V405 H615 V368",
+        817,
+        391
+      ],
+      [
+        "o11",
+        "M585 360 V460 H860 V562",
+        774,
+        446
+      ],
+      [
+        "o3",
+        "M400 615 H288",
+        340,
+        602
+      ],
+      [
+        "o12",
+        "M640 615 H752",
+        700,
+        602
+      ],
+      [
+        "o13",
+        "M880 660 V745 H160 V668",
+        520,
+        731
+      ],
+      [
+        "f1",
+        "M640 895 H752",
+        700,
+        882
+      ],
+      [
+        "f3",
+        "M1000 895 H1060 V315 H648",
+        944,
+        301
+      ]
+    ],
+    "defaultNode": "foundation",
+    "takeaway": "三类课程开发依据具有不同功能：知识奠定内容基础，能力界定行动要求，课程思政组织育人融合；专业图谱统筹课程体系。",
+    "notes": [
+      [
+        "两类方向，分别命名",
+        "知识／能力／课程思政→专业表示课程开发依据；专业→三图表示课程内容配置、能力培养与育人实施。不是同义双箭头。"
+      ],
+      [
+        "标准与结果分离",
+        "能力图谱描述要求；学习证据经评价标准解释后形成达成判断，反馈至课程改进。虚线表示评价反馈。"
+      ],
+      [
+        "视图关系与实体关系",
+        "总览仅概括六类视角的职责，不代表建设顺序或包含层级。具体关系通过共享课程、任务、知识及证据ID关联。"
+      ]
+    ],
+    "caption": "六图为本项目建模方案。节点颜色区分类别，虚线区分评价反馈；数量关系、适用情境与来源见关系说明。",
+    "sources": [
+      "R05",
+      "R07",
+      "R10",
+      "R11",
+      "R12"
+    ],
+    "caseRef": "overview"
+  },
+  "jobs": {
+    "title": "岗位图谱：在明确情境中分析工作",
+    "eyebrow": "02 / 岗位图谱",
+    "desc": "行业图谱给出业务与组织情境；岗位图谱进一步回答谁承担什么典型任务，流程如何运行，需要什么能力与技能。",
+    "figure": "情境—岗位—任务—流程—能力要求",
+    "size": [
+      740,
+      485
+    ],
+    "nodes": [
+      [
+        "domain",
+        20,
+        30
+      ],
+      [
+        "role",
+        272,
+        30
+      ],
+      [
+        "task",
+        524,
+        30
+      ],
+      [
+        "skill",
+        20,
+        210
+      ],
+      [
+        "step",
+        272,
+        210
+      ],
+      [
+        "workflow",
+        524,
+        210
+      ],
+      [
+        "capacity",
+        524,
+        390
+      ]
+    ],
+    "edges": [
+      [
+        "j2",
+        "M196 65 H264",
+        232,
+        52
+      ],
+      [
+        "j3",
+        "M448 65 H516",
+        486,
+        52
+      ],
+      [
+        "j4",
+        "M612 100 V202",
+        644,
+        155
+      ],
+      [
+        "j5",
+        "M524 245 H456",
+        489,
+        232
+      ],
+      [
+        "j7",
+        "M272 245 H204",
+        237,
+        232
+      ],
+      [
+        "j6",
+        "M700 65 H720 V425 H708",
+        696,
+        342
+      ]
+    ],
+    "defaultNode": "jobs",
+    "takeaway": "岗位画像绑定领域、组织分工与资历情境；先核实工作对象、成果、质量与责任，再归纳能力。",
+    "notes": [
+      [
+        "招聘提供线索，不代表总体",
+        "按时间、地区、企业、产品与资历分层采样，去除重复/转载；职责短语需访谈、观察和真实交付共同核验。不能把职位频次直接当课程权重。"
+      ],
+      [
+        "三种“领域”分别使用",
+        "业务领域界定产业研究范围；行动领域是职业任务的综合归纳；学习领域是经教学整合形成的课程组织概念。不能用一个领域节点同时代替三者。"
+      ]
+    ],
+    "caption": "上游业务领域复用行业图谱的同一节点。宏观价值链与此处的微观任务流程分别管理。",
+    "sources": [
+      "R01",
+      "R04"
+    ],
+    "caseRef": "jobs"
+  },
+  "program": {
+    "title": "专业图谱：统筹培养规格与课程体系",
+    "eyebrow": "03 / 专业图谱",
+    "desc": "培养目标统筹知识、能力和素质要求；知识基础、能力发展与课程育人共同参与课程设置、课程内容组织和课程衔接论证。",
+    "figure": "要求、教学活动与评价相互对齐",
+    "size": [
+      780,
+      555
+    ],
+    "nodes": [
+      [
+        "goal",
+        20,
+        30
+      ],
+      [
+        "spec",
+        296,
+        30
+      ],
+      [
+        "indicator",
+        580,
+        30
+      ],
+      [
+        "module",
+        20,
+        176
+      ],
+      [
+        "course",
+        296,
+        176
+      ],
+      [
+        "assessment",
+        580,
+        176
+      ],
+      [
+        "project",
+        296,
+        310
+      ],
+      [
+        "subtask",
+        20,
+        455
+      ],
+      [
+        "learningtask",
+        296,
+        455
+      ],
+      [
+        "outcome",
+        580,
+        455
+      ]
+    ],
+    "edges": [
+      [
+        "p1",
+        "M196 65 H288",
+        243,
+        53
+      ],
+      [
+        "p2",
+        "M472 65 H572",
+        526,
+        53
+      ],
+      [
+        "p3",
+        "M472 211 H531 V126 H668 V108",
+        522,
+        199
+      ],
+      [
+        "p4",
+        "M296 211 H204",
+        250,
+        199
+      ],
+      [
+        "p5",
+        "M384 246 V302",
+        421,
+        280
+      ],
+      [
+        "p6",
+        "M384 380 V447",
+        421,
+        420
+      ],
+      [
+        "p7",
+        "M296 490 H204",
+        250,
+        477
+      ],
+      [
+        "p8",
+        "M472 490 H572",
+        522,
+        477
+      ],
+      [
+        "p9",
+        "M668 246 V447",
+        695,
+        350
+      ],
+      [
+        "p10",
+        "M668 176 V108",
+        704,
+        145
+      ]
+    ],
+    "defaultNode": "program",
+    "takeaway": "课程设置综合三类依据；课程目标、教学活动、评价任务与证据相互对齐。专业图谱统筹课程组织，能力图谱表征能力培养进阶。",
+    "notes": [
+      [
+        "课程设置依据与实施映射",
+        "知识、能力和育人要求参与培养方案论证；课程确定后，再建立内容配置、能力支撑与育人实施关系。"
+      ],
+      [
+        "课程类别与组织主线",
+        "《视听语言》按专业基础课程论证，以知识结构为重要主线；《微电影编导》以典型任务的教学转化组织项目。两者均设置知识、能力与育人目标。"
+      ]
+    ],
+    "caption": "为简明省略部分交叉支撑与证据节点。不代表课程、模块或项目只能单一归属。",
+    "sources": [
+      "R04",
+      "R05",
+      "R07",
+      "R10",
+      "R11",
+      "R12"
+    ],
+    "caseRef": "program"
+  },
+  "ability": {
+    "title": "能力图谱：职业能力要求与培养进阶",
+    "eyebrow": "04 / 能力图谱",
+    "desc": "依据职业任务分析，描述综合能力、技能、职业素养及表现标准，关联课程培养进阶和所需知识。",
+    "figure": "能力是综合表现，技能和知识各有含义",
+    "size": [
+      720,
+      440
+    ],
+    "nodes": [
+      [
+        "task",
+        20,
+        30
+      ],
+      [
+        "capacity",
+        272,
+        30
+      ],
+      [
+        "indicator",
+        524,
+        30
+      ],
+      [
+        "concept",
+        20,
+        187
+      ],
+      [
+        "performance",
+        272,
+        187
+      ],
+      [
+        "skill",
+        20,
+        347
+      ],
+      [
+        "disposition",
+        524,
+        347
+      ]
+    ],
+    "edges": [
+      [
+        "j6",
+        "M196 65 H264",
+        233,
+        53
+      ],
+      [
+        "a5",
+        "M524 65 H456",
+        488,
+        53
+      ],
+      [
+        "a4",
+        "M360 187 V108",
+        406,
+        153
+      ],
+      [
+        "a1",
+        "M272 65 H228 V382 H204",
+        237,
+        291
+      ],
+      [
+        "a2",
+        "M108 257 V339",
+        137,
+        303
+      ],
+      [
+        "a3",
+        "M448 65 H494 V382 H516",
+        495,
+        290
+      ]
+    ],
+    "defaultNode": "ability",
+    "takeaway": "构图原理是知识，分析与调整构图是技能；在约束下完成有叙事表达的镜头，是综合工作表现。",
+    "notes": [
+      [
+        "技能如何去重",
+        "按行动、对象与适用边界识别同义技能，岗位差异记录在情境与要求关系中。"
+      ],
+      [
+        "水平如何表达",
+        "用条件、质量与独立程度描述要求；招聘资历、教学表现与职业资格等级分开。"
+      ],
+      [
+        "能力要求与达成结果",
+        "岗位要求水平、课程培养目标水平与学生实际达成结果分别记录。能力图谱可引用知识，不能代替知识的学科结构。"
+      ]
+    ],
+    "caption": "知识也可直接支撑综合能力；经由技能的路径是本页的主要示意。",
+    "sources": [
+      "R05",
+      "R07",
+      "R10"
+    ],
+    "caseRef": "ability"
+  },
+  "knowledge": {
+    "title": "知识图谱：专业知识结构与课程设置依据",
+    "eyebrow": "05 / 知识图谱",
+    "desc": "以学科知识结构为重要主干，兼顾实践知识与经验知识。专业共同知识基础直接参与培养规格和课程设置论证，同一知识点跨课程、能力和育人活动复用。",
+    "figure": "专业共同知识基础 → 课程设置 → 共享知识的分层教学",
+    "size": [
+      1040,
+      730
+    ],
+    "nodes": [
+      [
+        "field",
+        20,
+        30
+      ],
+      [
+        "knowledgeReq",
+        420,
+        30
+      ],
+      [
+        "avcourse",
+        820,
+        30
+      ],
+      [
+        "theme",
+        20,
+        230
+      ],
+      [
+        "concept",
+        420,
+        230
+      ],
+      [
+        "axis",
+        820,
+        230
+      ],
+      [
+        "workknowledge",
+        20,
+        430
+      ],
+      [
+        "module",
+        420,
+        430
+      ],
+      [
+        "course",
+        820,
+        430
+      ],
+      [
+        "skill",
+        820,
+        630
+      ]
+    ],
+    "edges": [
+      [
+        "k6",
+        "M196 65 H412",
+        310,
+        50
+      ],
+      [
+        "k7",
+        "M596 65 H812",
+        710,
+        50
+      ],
+      [
+        "k1",
+        "M108 100 V222",
+        166,
+        170
+      ],
+      [
+        "k2",
+        "M196 265 H412",
+        310,
+        250
+      ],
+      [
+        "k5",
+        "M108 430 V365 H508 V308",
+        310,
+        351
+      ],
+      [
+        "k3",
+        "M508 430 V308",
+        568,
+        389
+      ],
+      [
+        "k8",
+        "M908 100 V222",
+        974,
+        169
+      ],
+      [
+        "k9",
+        "M908 430 V308",
+        974,
+        389
+      ],
+      [
+        "k10",
+        "M996 265 H1020 V665 H1004",
+        960,
+        606
+      ],
+      [
+        "k11",
+        "M196 245 H225 V190 H850 V222",
+        550,
+        180
+      ]
+    ],
+    "defaultNode": "knowledge",
+    "takeaway": "知识图谱不仅是课程内容索引，也是专业知识要求与基础课程设置的论证依据；课程实施不必照搬学科目录。",
+    "notes": [
+      [
+        "知识结构与教学顺序",
+        "学科结构表达概念关系；课程根据目标、学情与先修条件确定教学顺序。示例不替代专业组对先修关系的审议。"
+      ],
+      [
+        "一个知识节点，多种教学要求",
+        "轴线原理在《视听语言》中侧重原理理解与影像分析，在《微电影编导》中进入分镜和摄制实践；两门课程引用同一ID。"
+      ],
+      [
+        "知识类别与组织视角",
+        "理论、实践及经验知识可交叉关联；工作过程知识为另一组织入口，不复制成独立同名知识库。"
+      ]
+    ],
+    "caption": "专业基础课程与公共基础课程分别管理。视听语言及课程衔接均为本项目教学设计示例，非学校正式人才培养方案。",
+    "sources": [
+      "R05",
+      "R06",
+      "R10",
+      "R11"
+    ],
+    "caseRef": "knowledge"
+  },
+  "industry": {
+    "title": "行业图谱：先看价值怎样创造与交付",
+    "eyebrow": "01 / 行业图谱",
+    "desc": "回答：面向哪些产品与服务，经过哪些价值活动，由谁参与，采用什么技术，遵循哪些规则；据此选定岗位研究范围与专业培养方向。",
+    "figure": "产业生态与价值链：从业务情境连接岗位",
+    "size": [
+      800,
+      550
+    ],
+    "nodes": [
+      [
+        "industry",
+        20,
+        30
+      ],
+      [
+        "domain",
+        300,
+        30
+      ],
+      [
+        "product",
+        580,
+        30
+      ],
+      [
+        "technology",
+        20,
+        210
+      ],
+      [
+        "valuechain",
+        300,
+        210
+      ],
+      [
+        "organization",
+        580,
+        210
+      ],
+      [
+        "rule",
+        20,
+        430
+      ],
+      [
+        "role",
+        300,
+        430
+      ],
+      [
+        "goal",
+        580,
+        430
+      ]
+    ],
+    "edges": [
+      [
+        "j1",
+        "M196 65 H292",
+        246,
+        52
+      ],
+      [
+        "i1",
+        "M476 65 H572",
+        524,
+        52
+      ],
+      [
+        "i2",
+        "M388 100 V202",
+        435,
+        156
+      ],
+      [
+        "i3",
+        "M580 245 H484",
+        533,
+        232
+      ],
+      [
+        "i4",
+        "M196 245 H292",
+        244,
+        232
+      ],
+      [
+        "i5",
+        "M196 465 H232 V265 H292",
+        249,
+        373
+      ],
+      [
+        "i6",
+        "M388 280 V422",
+        443,
+        359
+      ],
+      [
+        "i7",
+        "M668 280 V367 H462 V422",
+        580,
+        353
+      ],
+      [
+        "i8",
+        "M756 465 H780 V135 H430 V108",
+        716,
+        335
+      ]
+    ],
+    "defaultNode": "sector",
+    "takeaway": "以《转角书屋》为例：微电影是产品形态，社区阅读传播是业务情境，内容开发与制作是价值活动，编导是其中的岗位。",
+    "notes": [
+      [
+        "怎样建立这张图",
+        "用行业分类定统计口径，用研究、企业公开业务、项目交付与访谈识别产品/活动/组织/标准；招聘补充岗位需求，不能替代整个行业研究。"
+      ],
+      [
+        "微电影案例怎样落点",
+        "需求理解 → 内容创意 → 制作服务 → 交付与反馈是价值活动示意。编导、摄影、声音与剪辑共同参与；具体的分镜设计、现场检查和补拍属于任务流程。"
+      ]
+    ],
+    "caption": "行业图为本项目概念模型；《转角书屋》是教学假设，AI短剧另作对照，均不构成完整行业事实库。正式关系需记录来源、情境、时间和核验状态。",
+    "sources": [
+      "R01",
+      "R02",
+      "R03",
+      "R08",
+      "R09"
+    ],
+    "caseRef": "industry"
+  },
+  "ideology": {
+    "title": "课程思政图谱：价值塑造与专业教育融合",
+    "eyebrow": "06 / 课程思政图谱",
+    "desc": "专业培养目标统筹课程育人要求，结合知识内涵、职业任务与专业判断设置融入点，通过教学活动和持续证据开展发展性评价。",
+    "figure": "育人目标—内容主题—专业融入点—教学活动—评价证据",
+    "size": [
+      1040,
+      740
+    ],
+    "nodes": [
+      [
+        "goal",
+        20,
+        30
+      ],
+      [
+        "valuegoal",
+        420,
+        30
+      ],
+      [
+        "valuetheme",
+        820,
+        30
+      ],
+      [
+        "concept",
+        20,
+        230
+      ],
+      [
+        "integration",
+        420,
+        230
+      ],
+      [
+        "valueperformance",
+        820,
+        230
+      ],
+      [
+        "task",
+        20,
+        430
+      ],
+      [
+        "activity",
+        420,
+        430
+      ],
+      [
+        "assessment",
+        820,
+        430
+      ],
+      [
+        "evidence",
+        420,
+        630
+      ],
+      [
+        "attainment",
+        820,
+        630
+      ]
+    ],
+    "edges": [
+      [
+        "z8",
+        "M196 65 H412",
+        309,
+        50
+      ],
+      [
+        "z1",
+        "M596 65 H812",
+        709,
+        50
+      ],
+      [
+        "z2",
+        "M908 100 V170 H508 V222",
+        708,
+        155
+      ],
+      [
+        "z3",
+        "M196 265 H412",
+        310,
+        250
+      ],
+      [
+        "z4",
+        "M108 430 V360 H460 V308",
+        285,
+        346
+      ],
+      [
+        "z5",
+        "M508 300 V422",
+        583,
+        370
+      ],
+      [
+        "z6",
+        "M560 100 V135 H1016 V207 H908 V222",
+        917,
+        194
+      ],
+      [
+        "z7",
+        "M908 300 V422",
+        972,
+        370
+      ],
+      [
+        "f4",
+        "M508 500 V622",
+        575,
+        570
+      ],
+      [
+        "f1",
+        "M596 665 H812",
+        709,
+        650
+      ],
+      [
+        "f2",
+        "M908 500 V622",
+        973,
+        570
+      ]
+    ],
+    "defaultNode": "ideology",
+    "takeaway": "课程思政贯穿六图关联，不是末端标签；通过专业教学内容与活动实现价值塑造、知识传授和能力培养相统一。",
+    "notes": [
+      [
+        "目标来源与专业融合",
+        "立德树人要求、专业培养目标和课程特点共同确定育人目标；招聘与岗位任务只能提供部分职业情境。"
+      ],
+      [
+        "育人评价的证据边界",
+        "评价专业判断、依据说明和责任履行等可观察表现，结合过程与结果、质性与量化证据；不根据单次作品自动推断思想或价值认同。"
+      ],
+      [
+        "对象共享，职责明确",
+        "课程、活动和评价任务仍属专业教学组织；学习证据与达成评价属共享支撑。课程思政视图引用这些对象，不另建重复档案。"
+      ]
+    ],
+    "caption": "课程思政与思想政治理论课分别界定；玫红表示育人关系类别，不表示思想评价结果。",
+    "sources": [
+      "R12",
+      "R13",
+      "R14"
+    ],
+    "caseRef": "ideology"
+  }
+};
+
+const BUILD = [
+  {
+    "title": "划定范围与共同语言",
+    "scope": "先定边界",
+    "input": "专业定位、行业领域、学段、目标岗位群及已有方案。",
+    "action": "界定专业、学段、地区、时间窗与业务情境；本例选传播与策划专业中的微电影创作教学路径。统一六图的节点类型、关系语义、命名与稳定ID，区分业务/行动/学习领域。",
+    "output": "范围说明、节点类型、关系词表与命名规则。",
+    "guard": "专业方向切片不代表整个专业培养方案。",
+    "sources": [
+      "R04",
+      "R08"
+    ]
+  },
+  {
+    "title": "分析产业生态，建立行业图谱",
+    "scope": "行业图谱",
+    "input": "正式分类、行业论文、企业公开业务、产品与交付资料、技术及标准文件、行业访谈。",
+    "action": "区分产品服务、价值活动、组织、技术和规则；记录协作与需求关系，选出与专业定位相关的业务范围。AI抽取只生成候选事实，需来源定位、规则校验及人工复核。",
+    "output": "行业/业务范围、产品—活动—组织—技术—标准关系，以及岗位调研与专业定位入口。",
+    "guard": "招聘不是行业图谱的唯一数据；产业链和岗位内部流程分开，微电影或AI短剧案例中的行业关系均需实证核验。",
+    "sources": [
+      "R01",
+      "R02",
+      "R03",
+      "R08",
+      "R09"
+    ]
+  },
+  {
+    "title": "采集行业证据，建立岗位图谱",
+    "scope": "岗位图谱",
+    "input": "岗位招聘、行业规范、企业访谈、跟岗观察、实际作品与交付要求。",
+    "action": "按地区、组织、产品、资历和时间采样，对招聘去重并保留原文定位；通过访谈、观察及作品交付核验职责，归纳有对象、成果、质量和协作边界的典型任务。",
+    "output": "行业／领域、岗位画像、典型任务、流程环节及可追溯证据。",
+    "guard": "招聘发现线索；未经充分核验的结论保留“候选”状态。",
+    "sources": [
+      "R01",
+      "R04"
+    ]
+  },
+  {
+    "title": "提炼能力、技能与表现要求",
+    "scope": "能力图谱",
+    "input": "描述清楚的任务、流程环节、产出与质量要求。",
+    "action": "先归纳综合能力，再拆出可练习技能和职业素养；合并同义技能，以条件、行动、产出、质量、独立程度描述表现。",
+    "output": "能力与技能节点，以及“任务要求能力”“环节需要技能”的情境化关系。",
+    "guard": "技能可跨环节；招聘资历不能直接变成学生能力等级。",
+    "sources": [
+      "R04",
+      "R05"
+    ]
+  },
+  {
+    "title": "兼顾学科与过程，组织知识支撑",
+    "scope": "知识图谱",
+    "input": "学科框架、教材、技能与任务分析、工作过程资料及可核验的实践经验。",
+    "action": "自上而下整理学科主题，自下而上整理工作对象、工具、方法、结果与判断知识；合并同义内容，保留知识类型与情境，建立知识对技能/能力的支撑关系。 同时识别专业共同知识基础及知识先修关系，直接支撑专业知识要求与基础课程设置论证。",
+    "output": "知识点内部结构，以及“知识支撑技能／能力”的多对多关系。 专业共同知识基础、知识要求及课程设置论证关系。",
+    "guard": "岗位与学科双向校验，不必等所有知识穷尽才设计课程。",
+    "sources": [
+      "R05",
+      "R06"
+    ]
+  },
+  {
+    "title": "统筹课程育人目标与专业融入点",
+    "scope": "课程思政图谱",
+    "input": "国家育人要求、专业培养目标、课程特点、知识内涵及职业伦理情境。",
+    "action": "确定课程育人目标与内容主题，识别知识教学和任务决策中的专业融入点，设计融合教学活动、可观察表现和发展性评价依据。",
+    "output": "育人目标—内容主题—专业融入点，以及与知识、能力、课程、活动和评价的关联。",
+    "guard": "不机械附加标签，不将课程思政等同于思想政治理论课；不由单次作品推定价值认同。",
+    "sources": [
+      "R12",
+      "R13",
+      "R14"
+    ]
+  },
+  {
+    "title": "形成培养要求，设计专业图谱",
+    "scope": "专业图谱",
+    "input": "教育要求、学校定位、行业岗位证据、知识结构、能力发展要求、课程育人目标与学生基础。",
+    "action": "由专业培养目标统筹，分别论证知识、能力与素质要求；将知识基础、能力规格和育人要求作为课程开发依据，确定课程类别、内容主线及衔接，再配置课程内容、能力培养和育人实施映射。",
+    "output": "目标—规格—指标、课程支撑矩阵、教学活动与预期学习成果。",
+    "guard": "任务要教学化；目标不等于岗位清单，教学不机械复制工作流程。",
+    "sources": [
+      "R04",
+      "R05",
+      "R07",
+      "R10",
+      "R11",
+      "R12"
+    ]
+  },
+  {
+    "title": "设计评价，检验整条关系链",
+    "scope": "六图核验",
+    "input": "培养指标、预期成果、学习活动、作品与过程证据。",
+    "action": "依据预期学习成果与表现标准配置评价任务和量规，采集作品、过程及个人表现证据，形成达成评价与课程改进建议；检查三类课程开发依据及实施映射的覆盖缺口。",
+    "output": "可评价的证据链、覆盖缺口与修订清单。",
+    "guard": "完成活动不等于达标；团队作品需补充个人表现证据。",
+    "sources": [
+      "R07",
+      "R12",
+      "R14"
+    ]
+  },
+  {
+    "title": "审核发布，按变化维护",
+    "scope": "持续迭代",
+    "input": "新行业证据、工具变化、试教反馈、内容修订与历史版本。",
+    "action": "保留稳定ID、原文定位、有效时间、证据状态、审核人与关系版本；对行业/技术变化先列影响清单，再经行业与教学审核形成新快照，保留旧课程与课堂版本。",
+    "output": "审核记录、影响清单、发布版本和后续采集任务。",
+    "guard": "联动是可追溯影响，不是自动改写所有课程和历史课堂。",
+    "sources": [
+      "R03",
+      "R06"
+    ]
+  }
+];
+
+const CASESTEPS = [
+  {
+    "title": "典型工作任务分析",
+    "desc": "在《转角书屋》中，分镜设计、拍摄素材检查与剪辑二次构图都需要“分析与调整构图”。本例复用同一技能；这只是工作环节—技能多对多网络的一部分。",
+    "nodes": [
+      "storyboard",
+      "inspect",
+      "reframe",
+      "s05"
+    ],
+    "edges": [
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "focus": "s05"
+  },
+  {
+    "title": "知识与技能的多对多支撑",
+    "desc": "构图与视觉注意、光线色彩两类知识，共同支撑门口镜头的构图调整，也共同支撑书屋场景的视觉参考设计。这是两类知识与两类技能的多对多关系。",
+    "nodes": [
+      "k05",
+      "k08",
+      "s05",
+      "s07"
+    ],
+    "edges": [
+      "r4",
+      "r5",
+      "r6",
+      "r7"
+    ],
+    "focus": "k05"
+  },
+  {
+    "title": "课程组织与教学转化",
+    "desc": "传播与策划专业的视听表达指标，由微电影编导等课程共同支撑。本课程安排《转角书屋》项目→设计“走进书屋”段落→对比门口主体位置；任务与子任务均可直接关联技能和知识。 专业基础课程《视听语言》提供共同知识基础，专业课程组织综合运用；课程育人要求融入专业任务。",
+    "focus": "subtask"
+  },
+  {
+    "title": "学习成果达成评价",
+    "desc": "基于叙事质量、空间连续性、选择依据与责任履行等评价要求，综合作品、过程记录与个人解释，判断学习成果达成情况，再形成课程改进建议。标准本身不产生培养成效；不凭团队成片或播放量认定个人达标。",
+    "focus": "attainment"
+  }
+];
+
+const CASEGRAPHS = [
+  {
+    "figure": "技能跨环节复用，知识与技能多对多",
+    "size": [
+      780,
+      470
+    ],
+    "nodes": [
+      [
+        "storyboard",
+        20,
+        30
+      ],
+      [
+        "inspect",
+        20,
+        195
+      ],
+      [
+        "reframe",
+        20,
+        360
+      ],
+      [
+        "s05",
+        300,
+        110
+      ],
+      [
+        "s07",
+        300,
+        320
+      ],
+      [
+        "k05",
+        580,
+        110
+      ],
+      [
+        "k08",
+        580,
+        320
+      ]
+    ],
+    "edges": [
+      [
+        "r1",
+        "M196 65 H240 V145 H292",
+        240,
+        98
+      ],
+      [
+        "r2",
+        "M196 230 H261 V160 H292",
+        239,
+        216
+      ],
+      [
+        "r3",
+        "M196 395 H281 V174 H292",
+        240,
+        383
+      ],
+      [
+        "r4",
+        "M580 145 H484",
+        534,
+        132
+      ],
+      [
+        "r5",
+        "M580 355 H520 V169 H484",
+        548,
+        270
+      ],
+      [
+        "r6",
+        "M580 145 H552 V339 H484",
+        516,
+        223
+      ],
+      [
+        "r7",
+        "M580 355 H484",
+        534,
+        382
+      ]
+    ],
+    "caption": "工作环节在左，技能居中，知识在右。同色表示同类对象；支撑箭头从知识指向技能。通用知识技能沿用既有试点ID，跨案例复用。"
+  },
+  {
+    "figure": "典型工作任务经过教学化，再连接技能与知识",
+    "size": [
+      780,
+      400
+    ],
+    "nodes": [
+      [
+        "task",
+        20,
+        30
+      ],
+      [
+        "project",
+        300,
+        30
+      ],
+      [
+        "learningtask",
+        580,
+        30
+      ],
+      [
+        "skill",
+        20,
+        300
+      ],
+      [
+        "subtask",
+        300,
+        300
+      ],
+      [
+        "concept",
+        580,
+        300
+      ]
+    ],
+    "edges": [
+      [
+        "b2",
+        "M196 65 H292",
+        246,
+        53
+      ],
+      [
+        "p6",
+        "M476 65 H572",
+        527,
+        53
+      ],
+      [
+        "p7",
+        "M668 100 V200 H388 V292",
+        528,
+        188
+      ],
+      [
+        "b3",
+        "M580 85 H552 V240 H108 V292",
+        350,
+        228
+      ],
+      [
+        "b6",
+        "M756 65 H772 V335 H764",
+        711,
+        265
+      ],
+      [
+        "b5",
+        "M300 335 H204",
+        251,
+        322
+      ],
+      [
+        "b4",
+        "M476 335 H572",
+        525,
+        322
+      ]
+    ],
+    "caption": "《微电影编导》课程：转角书屋项目→走进书屋段落→门口镜头构图对比。任务与子任务均直接关联技能和知识；这是一条课程培养路径。"
+  },
+  {
+    "figure": "教学活动形成证据，依据标准评价，再反馈课程改进",
+    "size": [
+      1020,
+      530
+    ],
+    "nodes": [
+      [
+        "activity",
+        20,
+        30
+      ],
+      [
+        "evidence",
+        420,
+        30
+      ],
+      [
+        "attainment",
+        820,
+        30
+      ],
+      [
+        "assessment",
+        420,
+        230
+      ],
+      [
+        "performance",
+        820,
+        230
+      ],
+      [
+        "program",
+        820,
+        430
+      ]
+    ],
+    "edges": [
+      [
+        "f4",
+        "M196 65 H412",
+        310,
+        52
+      ],
+      [
+        "f1",
+        "M596 65 H812",
+        710,
+        52
+      ],
+      [
+        "f2",
+        "M596 265 H710 V120 H860 V108",
+        714,
+        251
+      ],
+      [
+        "f5",
+        "M908 230 V108",
+        972,
+        173
+      ],
+      [
+        "f3",
+        "M996 65 H1010 V465 H1004",
+        929,
+        388
+      ]
+    ],
+    "caption": "知识、能力和育人目标共同进入评价设计；反馈需结合情境、个人表现与专业组审议。"
+  }
+];
+
+const REFERENCES = [
+  {
+    "id": "R01",
+    "title": "标准转译与类型生成——职业教育支撑产业集群发展的机制研究",
+    "authors": "温贻芳、吴尘、沈中彦",
+    "publication": "中国职业技术教育，2026(17)：41–47",
+    "url": "https://zone.cbpt.cnki.net/portal/journal/portal/client/paper/44f58e6658ff41bb92fc85bbdea2678d",
+    "level": "知网期刊公开题录、中英文摘要；未取得全文",
+    "finding": "以苏州机器人产业集群为例，提出产业图谱识别需求，经岗位任务、能力矩阵与跟岗取证，转译为教学项目与评价的路径。",
+    "use": "支持增加上游行业图谱，并保留需求到课程之间的工作分析和教学转化。",
+    "limit": "研究场景是机器人产业集群；不能据此认定AI短剧岗位关系已被实证，也不是本文既有“五图标准”。"
+  },
+  {
+    "id": "R02",
+    "title": "基于图论的产业网络知识图谱挖掘与构建",
+    "authors": "李振军、刘祖军、王鹏、杨斌、李大中、郭钰、赵华",
+    "publication": "大数据，2023，9(6)：174–183；DOI 10.11959/j.issn.2096-0271.2023078",
+    "url": "https://www.j-bigdataresearch.com.cn/zh/article/doi/10.11959/j.issn.2096-0271.2023078/",
+    "level": "期刊原站题录、摘要及参考文献；未取得正文",
+    "finding": "从数据底座、核心图谱挖掘、兼容传统产业链知识等方面构建产业网络，以集成电路产业为例。",
+    "use": "行业图允许多主体、多路径与网络关系，不强制为唯一线性链或分类树。",
+    "limit": "摘要不能验证本项目的具体AI短剧节点与关系；工程方案由本项目自行设计与验证。"
+  },
+  {
+    "id": "R03",
+    "title": "基于大模型验证增强的产业链知识图谱构建研究",
+    "authors": "郑傲泽、张坤丽、李云龙、王影、袁颂瑞、吴鹏程、贾玉祥、昝红英",
+    "publication": "计算机科学与探索，2025，19(12)：3328–3339；DOI 10.3778/j.issn.1673-9418.2505073",
+    "url": "https://lib.zjsru.edu.cn/26-1.8-3.pdf",
+    "level": "公开论文PDF重点段落：3328–3333、3337页；题录另行核对",
+    "finding": "采用产业与企业双视角，多源数据经清洗、抽取、融合与关系规则验证；讨论模型幻觉、关系模糊和一致性问题。",
+    "use": "先定义实体/关系词表；AI提取结果进入候选层，经原文定位、规则校验和人工审核后发布。",
+    "limit": "阅读相关段落，并非全篇精读；不照搬训练方法，不把模型输出当作已核验事实。"
+  },
+  {
+    "id": "R04",
+    "title": "德国职业教育学习领域的课程方案研究",
+    "authors": "姜大源、吴全全",
+    "publication": "中国职业技术教育，2007(02)：47–54",
+    "url": "https://zone.cbpt.cnki.net/portal/journal/portal/client/paper/d82b32f0a6a66ab16daf48aaa7afa854",
+    "level": "知网期刊公开题录、摘要和参考文献；未取得全文",
+    "finding": "工作过程导出行动领域，经教学整合形成学习领域，再由具体学习情境实施。",
+    "use": "增加教育选择与教学整合；区分业务领域、行动领域和学习领域，不机械复制生产步骤。",
+    "limit": "学习领域属于特定课程开发理论；不代表每任务一课程，也不要求所有学校采用相同节点名称。"
+  },
+  {
+    "id": "R05",
+    "title": "职业教育教材设计的三维理论",
+    "authors": "徐国庆",
+    "publication": "华东师范大学学报（教育科学版），2015，33(2)：41–48；DOI 10.16382/j.cnki.1000-5560.2015.02.006",
+    "url": "https://xbjk.ecnu.edu.cn/CN/html/201502006.htm",
+    "level": "期刊HTML正文：重点核读第一节、第二节三个维度、第三节五种模式及结语",
+    "finding": "教材设计兼顾职业、知识、学习三个维度；知识包含理论、实践与经验，不应仅讲理论或降为操作步骤汇编，课程设计不宜一律项目化。",
+    "use": "知识图谱兼顾学科和工作过程组织视角，显式记录方法、判断、对象与结果知识；保留基础/理论课程的内容逻辑。",
+    "limit": "教材设计理论不是数据库本体；学科与工作过程是交叉组织视角，不是互斥且穷尽的知识分类。"
+  },
+  {
+    "id": "R06",
+    "title": "德国职业教育数字化教学资源的特点及其启示",
+    "authors": "赵志群、黄方慧",
+    "publication": "中国电化教育，2020(10)：73–79",
+    "url": "https://zdjy.cbpt.cnki.net/portal/journal/portal/client/paper/52d8ddb390a25fbe09746d8e26d82665",
+    "level": "知网期刊公开题录、中英文摘要及参考文献；未取得全文",
+    "finding": "数字化资源按多种逻辑体系组织，兼顾学习支持、教学设计与知识管理，并强调情境、开放交互及师生参与更新。",
+    "use": "统一知识库支持行业、工作、能力、知识、教学等不同入口；相同资源复用并持续审核更新。",
+    "limit": "原文没有指定五图、Obsidian、图数据库或自动同步；这些是本项目的设计选择。"
+  },
+  {
+    "id": "R07",
+    "title": "Enhancing teaching through constructive alignment",
+    "authors": "John Biggs",
+    "publication": "Higher Education，1996，32：347–364；DOI 10.1007/BF00138871",
+    "url": "https://link.springer.com/article/10.1007/BF00138871",
+    "level": "Springer出版社题录及作者摘要；未取得订阅全文",
+    "finding": "将课程目标中的预期表现、引发该表现的教与学活动，以及学生表现评价系统性对齐。",
+    "use": "建立指标/成果—活动—评价—证据对应；提交作品和完成项目不能直接证明能力达成。",
+    "limit": "不能据此要求所有目标由岗位倒推，也不能声称论文证明本项目具体关系基数或软件有效性。"
+  },
+  {
+    "id": "R08",
+    "title": "国民经济行业分类（GB/T 4754—2017）",
+    "authors": "国家统计局公开标准资料",
+    "publication": "官方分类文件；本轮核对行业定义与分类口径，不作行业代码认定",
+    "url": "https://www.stats.gov.cn/sj/tjbz/gmjjhyfl/202501/P020250116506795831658.pdf",
+    "level": "官方PDF定义相关内容，重点“行业”按经济活动同质性划分",
+    "finding": "行业分类使用经济活动口径，不能与按产品、工艺、技术和业务需要划定的工作领域混为同一种分类。",
+    "use": "行业分类记录代码及版本；AI短剧标为本项目业务情境切片，产品、技术、活动和岗位分类型。",
+    "limit": "这是标准资料，非论文；未据此为AI短剧指定唯一行业代码，也未声称本标准是本轮核定的最新全套版本。"
+  },
+  {
+    "id": "R09",
+    "title": "颠覆与重塑：AIGC对微短剧行业的革变",
+    "authors": "郑晓君、刘若瑾、李毓瑄",
+    "publication": "中北大学学报（社会科学版），2025，41(4)：57–66；DOI 10.62756/xbsk.1673-1646.2025080",
+    "url": "https://cjournal.hep.com.cn/1673-1646/CN/1200838535848010688",
+    "level": "期刊HTML题录、摘要及第1.3节流程案例；非全篇精读",
+    "finding": "讨论AIGC对微短剧创作生产的影响，涉及剧本、视觉生成与后期等活动。",
+    "use": "为AI短剧示意提供背景，区分技术方式与具体制作活动；具体岗位需求仍需企业证据。",
+    "limit": "文章中的趋势判断和效率描述不是本项目已完成的实证；示意活动不等于官方岗位标准。"
+  },
+  {
+    "id": "R10",
+    "title": "教育部关于深化职业教育教学关键要素改革的意见",
+    "authors": "教育部",
+    "publication": "教职成〔2026〕1号，2026",
+    "url": "https://hudong.moe.gov.cn/srcsite/A07/zcs_zhgg/202602/t20260212_1428773.html",
+    "level": "官网正文相关部分；沿用前轮核验记录",
+    "finding": "通过典型生产任务分析梳理技能点、知识点并绘制课程能力图谱，同时强调基础教育与课程思政等教学要求。",
+    "use": "区分职业任务、能力与知识关系；课程能力图谱关联知识，但保留专业共同知识基础与育人目标。",
+    "limit": "六图分类、双向关系名称与页面结构为本项目设计，非文件规定的统一模式。"
+  },
+  {
+    "id": "R11",
+    "title": "关于职业院校专业人才培养方案制订与实施工作的指导意见",
+    "authors": "教育部",
+    "publication": "教职成〔2019〕13号，2019",
+    "url": "https://hudong.moe.gov.cn/srcsite/A07/moe_953/201906/t20190618_386287.html",
+    "level": "官网正文相关部分；沿用前轮核验记录",
+    "finding": "明确专业培养目标中的知识、能力和素质要求，统筹课程设置、教学实施和评价反馈。",
+    "use": "专业图谱统筹培养规格与课程体系；知识、能力、育人要求分别参与论证。",
+    "limit": "本项目课程名称、学时与指标示例不构成学校已审定培养方案。"
+  },
+  {
+    "id": "R12",
+    "title": "高等学校课程思政建设指导纲要",
+    "authors": "教育部",
+    "publication": "教高〔2020〕3号，2020",
+    "url": "https://hudong.moe.gov.cn/srcsite/A08/s7056/202006/t20200603_462437.html",
+    "level": "官网正文相关部分；沿用前轮核验记录",
+    "finding": "强调价值塑造、知识传授和能力培养相统一，挖掘专业知识体系的育人内涵，防止贴标签和两张皮。",
+    "use": "增加贯通式课程思政视图，直接关联知识内涵、职业情境、课程与教学活动。",
+    "limit": "未规定本项目图谱数据库结构；课程思政与思想政治理论课不等同。"
+  },
+  {
+    "id": "R13",
+    "title": "课程思政：有效发挥课堂育人主渠道作用的必然选择",
+    "authors": "高德毅、宗爱东",
+    "publication": "思想理论教育导刊，2017(1)：31–34；DOI 10.16580/j.sxlljydk.2017.01.008",
+    "url": "https://gxsj.cbpt.cnki.net/portal/journal/portal/client/paper/572f5e3f110b0420ed36f1e3a1cff9a0",
+    "level": "知网期刊题录与摘要；未取得全文，沿用前轮记录",
+    "finding": "强调将学科及学术资源转化为育人资源，结合知识教学与价值引领。",
+    "use": "知识点直接关联专业教学融入点，不强制经由技能节点。",
+    "limit": "摘要不能支持本项目所有关系基数或课程育人成效；未声称全文精读。"
+  },
+  {
+    "id": "R14",
+    "title": "论高校课程思政评价体系的构建",
+    "authors": "王岳喜",
+    "publication": "思想理论教育导刊，2020(10)：125–130；DOI 10.16580/j.sxlljydk.2020.10.025",
+    "url": "https://gxsj.cbpt.cnki.net/portal/journal/portal/client/paper/4750c14a59207162a7aab198287b2757",
+    "level": "知网期刊题录与摘要；未取得全文，沿用前轮记录",
+    "finding": "讨论定性与定量、过程与结果、诊断与发展相结合的课程思政评价。",
+    "use": "使用多源、持续、情境化的可观察证据；区分课程思政与思政课程的评价。",
+    "limit": "不自动推断个人思想或价值认同是本项目系统设计边界，不冒称论文原文结论。"
+  }
+];
+
+const REVISIONS = [
+  {
+    "title": "知识、能力与育人三类课程开发依据",
+    "before": "专业与知识仅以“课程组织与运用”关联，遗漏知识结构对课程设置的基础性作用。",
+    "after": "保留三类依据到专业的直接关系，并分别记录课程内容配置、能力培养进阶和育人实施的反向映射；并列支撑不等同。",
+    "evidence": [
+      "R05",
+      "R10",
+      "R11"
+    ]
+  },
+  {
+    "title": "增加贯通式课程思政图谱",
+    "before": "五图未显式组织课程育人目标及专业融合关系。",
+    "after": "增加育人目标、内容主题、专业融入点与可观察表现，复用课程、活动、量规和证据，不将思政作为末端标签。",
+    "evidence": [
+      "R12",
+      "R13",
+      "R14"
+    ]
+  },
+  {
+    "title": "以达成评价形成课程改进反馈",
+    "before": "能力标准到专业的反馈容易被误读为学生实际培养成效。",
+    "after": "分离能力要求与实际结果，学习证据经量规和标准解释后形成达成评价，再反馈课程与培养方案。",
+    "evidence": [
+      "R07",
+      "R11",
+      "R14"
+    ]
+  },
+  {
+    "title": "从四图补为五图",
+    "before": "行业只作为岗位图谱顶部的一个节点，无法表达产业生态。",
+    "after": "行业图谱独立呈现产品、价值活动、组织、技术与规则，向岗位提供情境，向专业提供定位依据。",
+    "evidence": [
+      "R01",
+      "R02",
+      "R03"
+    ]
+  },
+  {
+    "title": "区分行业、产品、技术与岗位",
+    "before": "电影、微短剧、AI短剧可能被误排成同一分类轴。",
+    "after": "以行业分类提供参照；微短剧是产品形态，AIGC是技术/生产方式，AI短剧制作是本项目业务切片。",
+    "evidence": [
+      "R08",
+      "R09"
+    ]
+  },
+  {
+    "title": "工作分析与课程之间保留教学转化",
+    "before": "领域、典型任务、项目与课程容易被理解成机械对应。",
+    "after": "业务领域≠行动领域≠学习领域。任务经过教育选择、教学整合和学情调整，形成项目、任务或学习情境。",
+    "evidence": [
+      "R01",
+      "R04",
+      "R05"
+    ]
+  },
+  {
+    "title": "知识图谱补充工作过程视角",
+    "before": "仅强调学科概念原理，方法、判断与经验知识容易遗漏。",
+    "after": "学科和工作过程是交叉组织视角；同一知识点可有理论/实践/经验等类型与情境。方法知识描述怎么做，技能检验能否做到。",
+    "evidence": [
+      "R05",
+      "R06"
+    ]
+  },
+  {
+    "title": "培养、活动与评价相互对齐",
+    "before": "完成项目或覆盖知识点容易被当作能力已经达成。",
+    "after": "重要指标明确学习活动、评价标准及个人证据，保留基础、素养与发展目标，不把所有课程强制项目化。",
+    "evidence": [
+      "R05",
+      "R07"
+    ]
+  },
+  {
+    "title": "候选事实与正式知识分层管理",
+    "before": "招聘和AI提取关系可能未经核验就直接进入正式图谱。",
+    "after": "记录来源定位、情境、时间与审核状态；AI抽取为候选，核验后发布，变更先分析影响再更新版本。",
+    "evidence": [
+      "R03",
+      "R06"
+    ]
+  }
+];
+
+const DEMO_CASE = {
+  "program": "传播与策划专业",
+  "course": "微电影编导",
+  "title": "《转角书屋》社区阅读主题微电影",
+  "brief": "教学假设：面向社区青年，为公共阅读空间创作3–5分钟叙事微电影。用一个人物从门外犹豫到走进书屋的故事，串起调研、策划、分镜、摄制、修订与评价。",
+  "boundary": "本案例用于说明图谱逻辑，时长、岗位分工、课程组合和指标均为教学设计建议；《微电影编导》只支撑该专业部分培养要求，不代表某校已审定的人才培养方案。",
+  "colorNote": "颜色表示对象类别：行业橙＝情境与需求，岗位蓝＝工作与任务，专业紫＝培养与课程，能力绿＝能力与进阶，知识青＝知识与内容，思政玫红＝价值与育人，共享灰＝来源、证据与评价反馈。跨图复用保持原色；颜色不表示达标、优先级或审核状态。"
+};
+
+const VIEW_CASES = {
+  "overview": {
+    "title": "六图协同中的传播与策划专业",
+    "lead": "以《视听语言》和《微电影编导》说明不同课程开发依据及共同的知识、能力和育人目标。",
+    "items": [
+      {
+        "node": "sector",
+        "label": "行业情境",
+        "text": "社区公共文化传播：谁需要怎样的影像服务？"
+      },
+      {
+        "node": "jobs",
+        "label": "岗位任务",
+        "text": "内容编导：把委托和受众需要转成故事与视听方案。"
+      },
+      {
+        "node": "program",
+        "label": "培养与课程",
+        "text": "传播与策划专业统筹培养，微电影编导承担部分指标。"
+      },
+      {
+        "node": "ability",
+        "label": "能力表现",
+        "text": "能设计、解释并修订受众导向的视听叙事。"
+      },
+      {
+        "node": "knowledge",
+        "label": "知识支撑",
+        "text": "受众、人物动机、构图、光线与轴线提供判断依据。"
+      },
+      {
+        "node": "ideology",
+        "label": "课程思政：专业育人融合",
+        "text": "以文化理解、影像表达责任和协作履职为示例，将育人要求融入专业知识教学与项目实践。"
+      },
+      {
+        "node": "attainment",
+        "label": "评价反馈：标准与结果分离",
+        "text": "依据评价标准解释作品、过程与个人表现证据，形成课程改进建议。"
+      }
+    ],
+    "takeaway": "三类课程开发依据共同参与专业培养，由专业目标统筹；学习成果达成评价形成反馈回路。"
+  },
+  "industry": {
+    "title": "行业图：为什么会出现这项影像需求？",
+    "lead": "先看组织、产品与价值活动，再进入岗位分工。",
+    "items": [
+      {
+        "node": "domain",
+        "label": "业务范围",
+        "text": "公共文化主题影像：以社区阅读空间为服务情境。"
+      },
+      {
+        "node": "product",
+        "label": "产品交付",
+        "text": "《转角书屋》微电影，以及剧情梗概和使用建议。"
+      },
+      {
+        "node": "organization",
+        "label": "参与组织",
+        "text": "委托组织与内容制作团队分别提供需求、创作与制作协作。"
+      },
+      {
+        "node": "valuechain",
+        "label": "价值活动",
+        "text": "需求理解→内容创意→制作服务→交付与反馈。"
+      },
+      {
+        "node": "technology",
+        "label": "技术条件",
+        "text": "实拍、收音、剪辑及可选辅助工具；技术为产品和表达服务。"
+      },
+      {
+        "node": "rule",
+        "label": "约束依据",
+        "text": "案例简报约定3–5分钟、故事可理解、对白清楚和可追溯交接。"
+      }
+    ],
+    "takeaway": "行业图说明需求怎样产生；它不等于一个编导的操作流程。"
+  },
+  "jobs": {
+    "title": "岗位图：编导具体完成什么工作？",
+    "lead": "将岗位名展开为有对象、有成果、有质量要求的工作任务。",
+    "items": [
+      {
+        "node": "role",
+        "label": "岗位画像",
+        "text": "小型内容团队的编导：主责故事与视听方案，协同摄影、声音和剪辑。"
+      },
+      {
+        "node": "task",
+        "label": "典型任务",
+        "text": "把社区阅读的传播需求转为可执行叙事方案，并协作交付作品。"
+      },
+      {
+        "node": "workflow",
+        "label": "工作流程",
+        "text": "调研→策划→剧本分镜→摄制→审片修订→交接，允许返工。"
+      },
+      {
+        "node": "step",
+        "label": "环节与技能",
+        "text": "分镜、回放检查、二次构图均使用构图分析；各环节还需要其他技能。"
+      }
+    ],
+    "takeaway": "同一技能可跨环节使用；岗位任务是课程开发依据，仍需教育选择与教学整合。"
+  },
+  "program": {
+    "title": "专业图：专业要求怎样落到一门课？",
+    "lead": "这里只展示传播与策划专业的一条培养路径，不能据此推定全专业课程。",
+    "items": [
+      {
+        "node": "goal",
+        "label": "培养目标",
+        "text": "能理解传播需求，完成内容策划与表达，负责协作并持续学习。"
+      },
+      {
+        "node": "spec",
+        "label": "培养规格",
+        "text": "传播与视听知识＋策划表达能力＋职业责任、反思和协作素养。"
+      },
+      {
+        "node": "indicator",
+        "label": "可观察指标",
+        "text": "依据受众和目标组织故事，用镜头表达关键行动，解释选择并修订。"
+      },
+      {
+        "node": "course",
+        "label": "课程支撑",
+        "text": "微电影编导练习故事与镜头表达；基础和实训课程分担引入与迁移。"
+      },
+      {
+        "node": "project",
+        "label": "教学项目",
+        "text": "3–5分钟《转角书屋》，阶段提交策划、剧本、分镜、作品和复盘。"
+      },
+      {
+        "node": "subtask",
+        "label": "任务与子任务",
+        "text": "设计“走进书屋”段落→对比门口主体位置，直接关联技能与知识。"
+      },
+      {
+        "node": "avcourse",
+        "label": "专业基础课程：视听语言",
+        "text": "以共同知识基础论证课程设置，系统组织视听原理，并配置影像分析、基础表达与育人目标。"
+      }
+    ],
+    "takeaway": "课程围绕指标配置活动；一次项目不承担全部专业目标，交作品也不直接等于达标。"
+  },
+  "ability": {
+    "title": "能力图：从“会做”到可观察表现",
+    "lead": "把综合能力、技能和条件说清楚，才知道应该练什么、如何评价。",
+    "items": [
+      {
+        "node": "capacity",
+        "label": "综合能力",
+        "text": "在给定受众、主题和制作条件下，把传播意图转成可理解的视听叙事。"
+      },
+      {
+        "node": "skill",
+        "label": "可练习技能",
+        "text": "提炼人物行动、设计镜头、分析构图、比较方案、解释修订。"
+      },
+      {
+        "node": "performance",
+        "label": "表现要求",
+        "text": "行动信息清楚、空间可理解、选择有依据；独立程度按学习阶段设置。"
+      },
+      {
+        "node": "disposition",
+        "label": "素养表现",
+        "text": "尊重参与者，说明来源，沟通变更，按约定交接并解释个人贡献。"
+      },
+      {
+        "node": "evidence",
+        "label": "学习证据",
+        "text": "分镜与片段＋版本变化＋个人说明／答辩；不以播放量替代能力评价。"
+      },
+      {
+        "node": "attainment",
+        "label": "达成评价与课程改进",
+        "text": "能力图谱提出标准，学生表现由证据评价；二者分别记录，避免将目标当作结果。"
+      }
+    ],
+    "takeaway": "能力绿表示表现与要求，不表示已经达标；达标需要具体评价记录。"
+  },
+  "knowledge": {
+    "title": "知识图：为什么这样设计镜头？",
+    "lead": "学科原理与工作方法共同支撑判断，同一知识在不同任务中复用。",
+    "items": [
+      {
+        "node": "field",
+        "label": "学科入口",
+        "text": "传播学、影视叙事、视听语言；分别提供受众、故事和表达的理解。"
+      },
+      {
+        "node": "theme",
+        "label": "主题组织",
+        "text": "画面组织与叙事空间，关联构图、景别、光线、色彩、轴线。"
+      },
+      {
+        "node": "concept",
+        "label": "具体知识点",
+        "text": "构图与视觉注意帮助判断重心；光线与色彩共同影响可见信息。"
+      },
+      {
+        "node": "workknowledge",
+        "label": "工作过程知识",
+        "text": "如何把简报转成分镜、判断回放问题、决定修订或补拍。"
+      },
+      {
+        "node": "resource",
+        "label": "材料定位",
+        "text": "片段时间码、分镜图和MD注释关联同一知识；学习证据另行标注。"
+      },
+      {
+        "node": "knowledgeReq",
+        "label": "知识基础直接参与课程论证",
+        "text": "专业共同知识结构支持知识要求与基础课程设置，不要求每个知识点先转为岗位操作技能。"
+      },
+      {
+        "node": "axis",
+        "label": "轴线原理：同一ID跨课复用",
+        "text": "《视听语言》侧重理解与分析，《微电影编导》侧重分镜和摄制中的综合运用。"
+      }
+    ],
+    "takeaway": "知识图谱保留学科结构与实践知识；既支撑课程设置，也关联课程内容配置、能力训练与育人融入。"
+  },
+  "ideology": {
+    "title": "课程思政：影像表达中的专业判断与责任",
+    "lead": "在专业学习中识别育人内涵，通过内容辨析、创作决策和履职实践形成可观察证据。",
+    "items": [
+      {
+        "node": "valuegoal",
+        "label": "课程育人目标",
+        "text": "结合传播与策划专业定位，落实文化理解与负责任的媒介表达等育人要求。"
+      },
+      {
+        "node": "integration",
+        "label": "知识内涵与专业融入点",
+        "text": "通过镜头选择与蒙太奇分析，辨析影像重组如何影响人物及事件的意义呈现。"
+      },
+      {
+        "node": "activity",
+        "label": "融合教学活动",
+        "text": "《视听语言》比较同组素材的不同剪辑；《微电影编导》在创作与审片中说明表达决策。"
+      },
+      {
+        "node": "valueperformance",
+        "label": "可观察的育人表现",
+        "text": "识别专业伦理问题、说明判断依据、履行协作责任并依据反馈修订。"
+      },
+      {
+        "node": "evidence",
+        "label": "过程与个人表现证据",
+        "text": "使用剪辑对照表、创作说明、个人履职和修订记录；不以口号数量或播放量推断育人成效。"
+      }
+    ],
+    "takeaway": "课程思政贯通知识、能力与专业课程，评价依据是多源、持续的专业行为证据。"
+  }
+};
+
+const COURSE_COMPARISON = [
+  {
+    "course": "视听语言",
+    "type": "专业基础课程 · 教学设计示例",
+    "basis": "专业共同知识基础、视听表达原理及后续课程衔接需要。",
+    "organization": "画面造型、镜头关系、声画关系、时空组织等知识单元，配合基础表达练习。",
+    "knowledge": "解释景别、轴线、蒙太奇及声画关系的表达机制。",
+    "ability": "分析镜头组合的表达效果，完成基础视听表达练习。",
+    "ideology": "结合镜头选择与剪辑重组，开展审美判断及影像表达责任辨析。"
+  },
+  {
+    "course": "微电影编导",
+    "type": "专业课程 · 项目化教学示例",
+    "basis": "典型创作任务、综合职业能力与相关知识基础，以及课程育人要求。",
+    "organization": "将选题策划、剧本创作、分镜设计、拍摄组织和审片修订进行教学转化。",
+    "knowledge": "综合运用传播、叙事、视听表达和制作方法知识。",
+    "ability": "依据传播目标形成创作方案，组织协作实施并根据反馈修订。",
+    "ideology": "在社区题材创作中落实文化表达、专业责任和团队协作要求。"
+  }
+];
+
+const ICONS={overview:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',jobs:'<rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 12h18M10 12v3h4v-3"/>',program:'<path d="m2 8 10-5 10 5-10 5L2 8Z"/><path d="M6 10v6c4 3 8 3 12 0v-6M22 8v8"/>',ability:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',knowledge:'<path d="M12 5C8 2 4 3 3 4v15c3-2 6-1 9 1 3-2 6-3 9-1V4c-3-2-6-1-9 1Zm0 0v15"/>',bridges:'<circle cx="5" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8 11 7-4M8 13l7 4"/>',build:'<path d="M8 5h13M8 12h13M8 19h13M3 5h1M3 12h1M3 19h1"/>',example:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="m10 8 6 4-6 4V8ZM3 7h4M3 17h4M17 3v4M7 3v4M7 17v4M17 17v4"/>',menu:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/>',print:'<path d="M6 8V3h12v5M6 17H3V9h18v8h-3M6 14h12v7H6zM17 11h1"/>'};
+function icon(n){return `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n]||ICONS.overview}</svg>`;}
+ICONS.industry='<path d="M3 21V9l6 3V6l6 3V3h6v18H3ZM6 16h1M11 16h1M17 8h1M17 12h1M17 16h1"/>';
+ICONS.ideology='<path d="M12 21s-8-4.7-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.3-8 11-8 11Z"/><path d="m8 12 2.5 2.5L16 9"/>';
+ICONS.research='<path d="M3 4h12v16H3zM6 8h6M6 12h4"/><circle cx="17" cy="15" r="4"/><path d="m20 18 3 3"/>';
+const state={view:'overview',selected:'foundation',edge:null,step:0};
+function viewEyebrow(view,label){const i=NAV.findIndex(n=>n[0]===view);return `${String(i).padStart(2,'0')} / ${label||NAV[i]?.[1]||''}`;}
+function header(eyebrow,title,desc){return `<div class="page-header"><div class="eyebrow">${eyebrow}</div><div class="title-row"><h1>${title}</h1><span class="tag">逻辑修订 V0.4</span></div><p>${desc}</p></div>`;}
+function escapeText(value){return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function references(){return typeof REFERENCES==='undefined'?[]:REFERENCES;}
+function revisions(){return typeof REVISIONS==='undefined'?[]:REVISIONS;}
+function sourceTags(ids){const items=(ids||[]).map(id=>references().find(r=>r.id===id)).filter(Boolean);return items.length?`<div class="source-tags"><span>理论依据</span>${items.map(r=>`<button data-source="${escapeText(r.id)}" title="查看${escapeText(r.title)}的阅读范围与采用方式">${escapeText(r.id)}</button>`).join('')}<span>具体关系为本项目建模建议</span></div>`:'';}
+function notes(items){return `<div class="note-grid">${items.map((n,i)=>`<section class="note-card"><div class="no">${String(i+1).padStart(2,'0')}</div><h3>${n[0]}</h3><p>${n[1]}</p></section>`).join('')}</div>`;}
+function demoCase(){return typeof DEMO_CASE==='undefined'?{program:'传播与策划专业',course:'微电影编导课程',title:'《转角书屋》',brief:'以社区阅读主题微电影为教学案例，观察行业、岗位、专业、能力、知识与课程思政的关联机制。',boundary:'本案例为教学设计示意；微电影编导课程仅支撑专业培养要求的一部分，不代表已审定的人才培养方案或正式课程标准。',colorNote:'颜色表示对象类别与职责，不表示掌握水平、达标结果或审核状态。'}:DEMO_CASE;}
+function groupStyle(key){const g=GROUP[key]||GROUP.shared;return `--tone:${g.tone};--tint:${g.tint||'#F6F6F6'}`;}
+function groupBadge(key){const g=GROUP[key]||GROUP.shared;return `<span class="group-badge" style="${groupStyle(key)}"><i aria-hidden="true"></i>${escapeText(g.name)}</span>`;}
+function caseIntro(){const c=demoCase();return `<section class="case-intro" aria-label="贯穿教学案例"><div class="case-context"><span>贯穿案例</span><strong>${escapeText(c.program)}<span class="case-context-arrow">→</span>${escapeText(c.course)}</strong></div><h2>${escapeText(c.title)}</h2><p>${escapeText(c.brief)}</p><p class="case-boundary">${escapeText(c.boundary)}</p></section>`;}
+function viewCase(key,print=false){const c=typeof VIEW_CASES==='undefined'?null:VIEW_CASES[key];if(!c)return '';return `<section class="view-case" data-case-view="${escapeText(key)}"><div class="case-heading"><span class="eyebrow">专业与课程案例</span><h2>${escapeText(c.title)}</h2><p>${escapeText(c.lead)}</p></div><div class="case-grid">${c.items.map(item=>{const n=N[item.node];if(!n)return '';const tag=print?'article':'button';const chosen=!print&&!state.edge&&state.selected===item.node;return `<${tag} class="case-item ${chosen?'selected':''}" ${print?'':`data-node="${escapeText(item.node)}" aria-pressed="${chosen}"`} style="${groupStyle(n.group)}">${groupBadge(n.group)}<strong>${escapeText(item.label)}</strong><p>${escapeText(item.text)}</p>${print?'':`<span class="case-action">查看「${escapeText(n.title)}」<span aria-hidden="true">↗</span></span>`}</${tag}>`;}).join('')}</div><p class="case-takeaway"><strong>图谱功能：</strong>${escapeText(c.takeaway)}</p></section>`;}
+function exampleBlock(item,group){const primary=item.courseExample;return `<section class="inspector-section"><h3>${primary?'专业与课程 · 教学示例':'应用示例'}</h3><div class="example" style="${groupStyle(group)}">${primary||item.example||'此节点的案例待补充。'}</div>${primary&&item.example?`<details class="example-comparison"><summary>AI短剧对照</summary><p>${item.example}</p></details>`:''}</section>`;}
+function footnote(){return `<footer class="footnote">${escapeText(demoCase().boundary)}<br>六图为本项目建模建议；文献阅读范围见“文献与修订”，行业实例仍需实证核验。六图共享对象标识，资源、证据和版本贯穿其间。页面无外部服务，所有演示切换仅影响当前页面。能力标准与实际达成分别记录，评价反馈以学习证据为依据。</footer>`;}
+
+function legend(){return `<div class="legend" aria-label="图谱颜色与职责">${['industry','job','program','ability','knowledge','ideology','shared'].filter(g=>GROUP[g]).map(g=>`<span style="${groupStyle(g)}"><i aria-hidden="true"></i><b>${escapeText(GROUP[g].name.replace('图谱',''))}</b><em>${escapeText(GROUP[g].role||'')}</em></span>`).join('')}</div>`;}
+function relationKind(edge){return ({basis:'课程开发依据',mapping:'教学实施映射',support:'支撑关系',feedback:'评价反馈'})[edge.kind]||'有方向的关系';}
+function relationLegend(){return '<div class="relation-legend" aria-label="关系线型说明"><span><i class="line-sample" aria-hidden="true"></i>实线：依据、映射或支撑</span><span><i class="line-sample feedback" aria-hidden="true"></i>虚线：基于评价证据的改进反馈</span><span>箭头表示关联方向，不表示建设顺序或包含层级。</span></div>';}
+function courseComparison(print=false){
+ const items=typeof COURSE_COMPARISON==='undefined'?[]:COURSE_COMPARISON;
+ if(!items.length)return '';
+ const fields=[['basis','课程设置依据','program'],['organization','课程内容组织','program'],['knowledge','知识目标示例','knowledge'],['ability','能力目标示例','ability'],['ideology','课程育人目标示例','ideology']];
+ return `<section class="course-comparison" data-course-comparison="${print?'print':'screen'}" aria-label="专业基础课程与专业课程对照"><div class="case-heading"><span class="eyebrow">课程开发依据与教学实施</span><h2>视听语言与微电影编导：课程功能与内容组织</h2><p>知识结构、能力规格与育人要求共同支撑课程开发；不同课程的功能定位和内容组织主线有所侧重。</p></div><div class="course-comparison-grid">${items.map(c=>`<article class="course-comparison-card"><header><span class="tag">${escapeText(c.type)}</span><h3>${escapeText(c.course)}</h3></header><dl>${fields.map(([field,label,group])=>`<div class="comparison-field" style="${groupStyle(group)}"><dt>${label}</dt><dd>${escapeText(c[field])}</dd></div>`).join('')}</dl></article>`).join('')}</div><p class="case-takeaway">本表为教学设计示例；课程分类、目标与衔接关系须经专业人才培养方案和课程标准论证。课程对象与知识节点共享标识，避免重复建库。</p></section>`;
+}
+function graph(v){
+ const nodes=v.nodes.map(([id,x,y,w=176,h=70])=>{const n=N[id],chosen=state.selected===id&&!state.edge;return `<button class="graph-node ${chosen?'selected':''}" data-node="${id}" data-group="${n.group}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${groupStyle(n.group)}" aria-label="查看${escapeText(n.title)}说明${n.courseLabel?'，案例：'+escapeText(n.courseLabel):''}" aria-pressed="${chosen}" title="${escapeText(n.sub)}${n.courseLabel?' · '+escapeText(n.courseLabel):''}"><span class="node-title"><i aria-hidden="true"></i>${n.title}</span><small ${n.courseLabel?'class="node-case-label"':''}>${n.courseLabel?'例：'+escapeText(n.courseLabel):n.sub}</small></button>`;}).join('');
+ const paths=v.edges.map(([id,d,x,y])=>`<path class="edge-line ${E[id].kind==='feedback'?'feedback':''} ${state.edge===id?'active':''}" data-edge-kind="${escapeText(E[id].kind||'support')}" data-edge-id="${id}" d="${d}"/><path class="edge-hit" data-edge="${id}" d="${d}"/><text class="edge-label" data-label-id="${id}" x="${x}" y="${y}" text-anchor="middle">${E[id].label}</text>`).join('');
+ return `<section class="figure-card"><div class="figure-head"><strong>${v.figure}</strong>${legend()}${relationLegend()}</div><div class="diagram-scroll" tabindex="0" role="region" aria-label="关系示意图，可横向滚动"><div class="diagram" style="width:${v.size[0]}px;height:${v.size[1]}px"><svg class="edges" width="${v.size[0]}" height="${v.size[1]}" aria-hidden="true"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#888"/></marker></defs>${paths}</svg>${nodes}</div></div><div class="figure-caption"><span class="color-explainer">${escapeText(demoCase().colorNote)} 粗框表示当前选中，箭头表示关系方向。</span>${v.caption||'点击节点或下方关系查看说明；窄屏可在图内横向滚动。'}</div><div class="relation-list" aria-label="可点击关系列表">${v.edges.map(([id],i)=>`<button class="relation-chip ${E[id].kind==='feedback'?'feedback':''} ${state.edge===id?'selected':''}" data-edge="${id}"><span class="rel-number">${i+1}</span>${N[E[id].from].title} → ${E[id].label} → ${N[E[id].to].title}</button>`).join('')}</div></section>`;
+}
+function renderView(){
+ document.getElementById('crumb').textContent=NAV.find(n=>n[0]===state.view)[1];
+ document.getElementById('nav').innerHTML=NAV.map(([key,label],i)=>`${key==='bridges'?'<div class="nav-section">连接与建设</div>':''}<button class="nav-item ${state.view===key?'active':''}" data-view="${key}" style="${groupStyle(key==='jobs'?'job':GROUP[key]?key:'shared')}" ${state.view===key?'aria-current="page"':''}><span class="nav-marker" aria-hidden="true"></span>${icon(key)}<span>${label}</span><span class="count">${String(i).padStart(2,'0')}</span></button>`).join('');
+ if(VIEWS[state.view]){const v=VIEWS[state.view];document.getElementById('main').innerHTML=header(viewEyebrow(state.view,v.eyebrow?.replace(/^\d+\s*\/\s*/,'')),v.title,v.desc)+`<div class="intro-band"><strong>${v.takeaway}</strong></div>`+(state.view==='overview'?caseIntro():'')+graph(v)+viewCase(state.view)+(state.view==='overview'||state.view==='program'?courseComparison():'')+sourceTags(v.sources)+'<h2 class="section-title">概念界定与适用边界</h2>'+notes(v.notes)+footnote();}
+ else if(state.view==='bridges')renderBridges();else if(state.view==='build')renderBuild();else if(state.view==='research')renderResearch();else if(state.view==='example')renderCase();
+ renderInspector();
+}
+function renderBridges(){
+ document.getElementById('main').innerHTML=header(viewEyebrow('bridges'),'六图的跨图关联与关系语义','每条关系明确源节点、目标节点、关系语义、基数与适用情境。课程开发依据与教学实施映射分别记录。')+'<div class="intro-band"><strong>一条正式关系 = 起点 ＋ 关系类型 ＋ 终点</strong><p>再补情境、要求水平、来源与版本；普通双链不自动代替这些信息。</p></div>'+`<div class="bridge-grid">${BRIDGES.map((id,i)=>{const e=E[id];return `<button class="bridge-card ${state.edge===id?'selected':''}" data-edge="${id}"><div class="badge-row"><span>关系 ${String(i+1).padStart(2,'0')} · ${escapeText(relationKind(e))}</span><span>${e.card}</span></div><strong>${N[e.from].title} <em>→ ${e.label} →</em> ${N[e.to].title}</strong><p>${e.explain}</p></button>`;}).join('')}</div>`+'<h2 class="section-title">跨图关联与对象复用</h2>'+notes([['共享节点与差异化组织','同一知识节点按知识结构组织，并关联能力培养、课程内容与育人融入点。课程对象共享稳定ID，不重复建库。'],['变更影响分析与审核发布','调整定义后分析相关任务、课程、评价与资源的影响范围，经审核后发布；保留既有版本及引用关系。']])+footnote();
+}
+const LOGIC_TEXT='以行业研究与岗位分析明确业务情境、典型工作任务及工作过程，形成职业能力要求与表现标准；以学科知识结构为重要主干，兼顾实践知识与经验知识，梳理专业共同知识基础和先修关系；依据立德树人要求、专业特点与职业规范，建立课程育人目标及专业教学融入点。专业图谱统筹培养目标、培养规格和指标点，综合知识基础、能力规格与育人要求论证课程设置、课程内容及课程衔接。课程分别关联知识内容配置、能力培养进阶和育人实施路径，三类支撑功能相互协同但不等同。教学活动产生学习证据，依据评价标准分析目标达成情况，再反馈课程与培养方案；能力要求本身不等于学生实际达成结果。六图共用稳定对象标识与关系记录，经过来源核验、教学论证、试教评价及版本审核持续完善。';
+function renderBuild(){
+ document.getElementById('main').innerHTML=header(viewEyebrow('build'),'六图建设方法与课程开发程序','行业与岗位研究、知识结构分析、课程育人设计和教学评价相互校验，形成迭代完善的课程开发过程。')+'<div class="intro-band"><strong>以人才培养目标统筹课程开发，以多源证据支持持续改进。</strong><p>各建设环节分别明确输入依据、分析方法、阶段产出与适用边界。</p></div>'+`<div class="construction">${BUILD.map((b,i)=>`<details class="build-card" ${i===0?'open':''}><summary><span class="num">${String(i+1).padStart(2,'0')}</span><strong>${b.title}</strong><span class="scope">${b.scope}</span><span class="arrow">›</span></summary><dl class="build-content"><dt>输入</dt><dd>${b.input}</dd><dt>建设方法</dt><dd>${b.action}</dd><dt>阶段产出</dt><dd><strong>${b.output}</strong></dd></dl><p class="build-note">注意：${b.guard}</p>${sourceTags(b.sources)}</details>`).join('')}</div>`+'<h2 class="section-title">图谱建设逻辑说明</h2>'+`<article class="logic-article"><p>${LOGIC_TEXT}</p><p>全系统共用稳定ID和关系记录。一个岗位不只对应一门课程，一个技能不只属于一个环节，一个知识点不只服务一个技能。六图让这些关系<strong>可解释、可追溯、可校验</strong>。</p></article>`+'<h2 class="section-title">建设质量审查要点</h2><ul class="boundary-list"><li><strong>职业依据是否充分：</strong>招聘线索与核验后的行业结论分开。</li><li><strong>教学转化是否成立：</strong>保留工作目的和质量，适应学情与资源。</li><li><strong>培养与评价是否对齐：</strong>重要指标有教学活动，也有证据与标准。</li><li><strong>关系是否可维护：</strong>ID、情境、来源与版本清楚，历史发布不被草稿覆盖。</li></ul>'+footnote();
+}
+function renderCase(){
+ const s=CASESTEPS[state.step];
+ document.getElementById('main').innerHTML=header(viewEyebrow('example'),'微电影编导：从真实工作到课程实施','以传播与策划专业的微电影编导课程为例，分四个环节说明典型工作任务的教学转化，以及知识、能力与育人目标的课程落实。')+caseIntro()+`<div class="step-nav" aria-label="示例讲解步骤">${CASESTEPS.map((v,i)=>`<button data-step="${i}" class="${state.step===i?'active':''}" aria-pressed="${state.step===i}"><b>${i+1}</b>${v.title}</button>`).join('')}</div><section class="step-explain"><h2>${state.step+1}. ${s.title}</h2><p>${s.desc}</p></section>`+graph(CASEGRAPHS[state.step<2?0:state.step-1])+`<div class="step-footer"><button data-case-prev ${state.step===0?'disabled':''}>← 上一步</button><span>示例 ${state.step+1} / 4 · 逻辑示意</span><button class="primary" data-case-next ${state.step===3?'disabled':''}>下一步 →</button></div><h2 class="section-title">教学转化的关键关系</h2>`+notes([['典型工作任务的教学转化','典型工作任务经教育选择与教学整合形成项目载体，并配置课程目标、教学支持、过程反馈和评价标准。'],['知识支撑与能力达成','知识掌握为职业行动提供支撑，能力达成须结合情境中的任务表现和学习证据评价；育人要求贯穿专业教学活动。']])+footnote();
+ if(state.step<2){document.querySelectorAll('.graph-node').forEach(el=>el.classList.toggle('dim',!s.nodes.includes(el.dataset.node)));document.querySelectorAll('[data-edge-id]').forEach(el=>el.classList.toggle('dim',!s.edges.includes(el.dataset.edgeId)));document.querySelectorAll('[data-label-id]').forEach(el=>el.classList.toggle('dim',!s.edges.includes(el.dataset.labelId)));}
+}
+function sourceUrl(value){try{const url=new URL(value);return ['https:','http:'].includes(url.protocol)?url.href:'';}catch(_){return '';}}
+function sourceLink(r,print=false){const url=sourceUrl(r.url);return url?`<a class="source-link" href="${escapeText(url)}" target="_blank" rel="noopener noreferrer">${print?escapeText(url):'查看来源页面 ↗'}</a>`:'<span class="source-link">来源地址待补充</span>';}
+function referenceCard(r,print=false){return `<article class="reference-card" id="${print?'print-':''}source-${escapeText(r.id)}" tabindex="-1"><div class="reference-top"><span class="reference-id">${escapeText(r.id)}</span><span class="reading-level">${escapeText(r.level)}</span></div><h3>${escapeText(r.title)}</h3><p class="reference-meta">${escapeText(r.authors)}<br>${escapeText(r.publication)}</p><dl class="reference-detail"><dt>支持的观点</dt><dd>${escapeText(r.finding)}</dd><dt>本项目采用</dt><dd>${escapeText(r.use)}</dd><dt>使用边界</dt><dd>${escapeText(r.limit)}</dd></dl>${sourceLink(r,print)}</article>`;}
+function revisionCards(print=false){return `<div class="revision-list">${revisions().map((r,i)=>`<section class="revision-card"><div class="revision-title"><span>${String(i+1).padStart(2,'0')}</span><h3>${escapeText(r.title)}</h3></div><dl><dt>原有不足</dt><dd>${escapeText(r.before)}</dd><dt>本轮修订</dt><dd>${escapeText(r.after)}</dd></dl>${print?`<p class="minor">相关依据：${(r.evidence||[]).map(escapeText).join('、')}</p>`:sourceTags(r.evidence)}</section>`).join('')}</div>`;}
+function renderResearch(){
+ document.getElementById('main').innerHTML=header(viewEyebrow('research'),'从文献依据，到本项目建模','区分文献直接支持的观点、我们采用的建模方式，以及仍需行业和教学验证的部分。')+'<div class="intro-band"><strong>六图是本项目的综合建模方案，不是国家统一的“六图标准”。</strong><p>仅按实际可访问内容标注阅读层级。公开题录或摘要不等于已阅读全文；文献支持方法，也不直接证明微电影与AI短剧示例中的每条关系。</p></div>'+`<div class="research-summary"><span><b>${references().length}</b> 条已整理依据</span><span><b>${revisions().length}</b> 项逻辑修订</span><span>核对日期 · 2026.12.02</span></div>`+'<h2 class="section-title">逻辑修订记录</h2>'+revisionCards()+'<h2 class="section-title">文献与资料 · 阅读范围透明</h2>'+`<div class="reference-list">${references().map(r=>referenceCard(r)).join('')}</div>`+'<h2 class="section-title">文献证据使用原则</h2>'+notes([['先核对论断，再引用','论断只覆盖实际读到的摘要或正文范围。需要更具体的推论时，补读全文、核对原段落并登记。'],['学术依据与行业证据共同建设','论文支撑结构和方法；具体领域的岗位、流程与标准还需招聘、访谈、作品及实际交付证据核验。']])+footnote();
+}
+function showSource(id){if(!references().some(r=>r.id===id))return;navigate('research');const target=document.getElementById('source-'+id);if(target){target.scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});target.focus({preventScroll:true});}}
+function renderInspector(){
+ const host=document.getElementById('inspector');
+ if(state.view==='research'&&!state.edge){host.innerHTML='<div class="label">文献与修订 / 阅读说明</div><span class="tag">证据范围透明</span><h2>观点与采用方式分开</h2><p>先看阅读层级，再判断文献能支持多具体的结论。页面中的节点和连线是本项目的综合设计。</p><section class="inspector-section"><h3>题录／摘要</h3><p>核实文献身份和摘要中的观点；不能据此宣称已阅读全文或掌握全部论证。</p></section><section class="inspector-section"><h3>正文相关段落</h3><p>以实际读到的正文为准，引用时保留段落位置；未读部分继续保留边界。</p></section><section class="inspector-section"><h3>行业实例仍需核验</h3><p>学术方法不能替代企业访谈、岗位分析和真实作品证据。微电影及AI短剧示例均用于教学设计讨论。</p></section><button class="inspector-link" data-view="build"><strong>查看建立方法</strong><span>建立逻辑 →</span></button>';return;}
+ if(state.edge){const e=E[state.edge];host.innerHTML=`<div class="label">关系说明 / ${e.id.toUpperCase()}</div><div class="relation-endpoint-tags">${groupBadge(N[e.from].group)}<span aria-hidden="true">→</span>${groupBadge(N[e.to].group)}</div><span class="tag">${escapeText(relationKind(e))}</span><h2>${N[e.from].title}<br><span style="font-size:12px;font-weight:400;color:#888">↓ ${e.label}</span><br>${N[e.to].title}</h2><span class="cardinality">${e.card}</span><p>${e.explain}</p>${exampleBlock(e,N[e.to].group)}<section class="inspector-section"><h3>关系应携带的信息</h3><p>适用情境、要求水平（如适用）、来源依据、核验状态与版本。</p></section><section class="inspector-section"><h3>关联节点</h3>${[e.from,e.to].map(id=>`<button class="inspector-link" data-node="${id}"><strong>${N[id].title}</strong><span>查看 →</span></button>`).join('')}</section>`;return;}
+ const n=N[state.selected]||N.foundation,related=Object.values(E).filter(e=>e.from===n.id||e.to===n.id);
+ host.innerHTML=`<div class="label" style="${groupStyle(n.group)}">${groupBadge(n.group)}<span>节点说明</span></div><div class="meta"><span class="tag">${n.sub}</span><span class="tag">${n.id}</span></div><h2>${n.title}</h2><p>${n.definition}</p>${exampleBlock(n,n.group)}<section class="inspector-section"><h3>概念边界</h3><p class="warning">${n.boundary}</p></section>`+(related.length?`<section class="inspector-section"><h3>关联关系 · ${related.length}</h3>${related.map(e=>`<button class="inspector-link" data-edge="${e.id}"><strong>${e.from===n.id?'→':'←'} ${e.label}</strong><span>${N[e.from===n.id?e.to:e.from].title}</span></button>`).join('')}</section>`:'<section class="inspector-section"><h3>建议阅读顺序</h3><button class="inspector-link" data-view="industry"><strong>01 行业情境</strong><span>行业图谱 →</span></button><button class="inspector-link" data-view="jobs"><strong>02 工作要求</strong><span>岗位图谱 →</span></button><button class="inspector-link" data-view="build"><strong>03 建设方法</strong><span>建立逻辑 →</span></button><button class="inspector-link" data-view="example"><strong>04 课程案例</strong><span>微电影编导 →</span></button></section>');
+}
+function syncSelection(){document.querySelectorAll('.graph-node,.case-item').forEach(el=>{const chosen=!state.edge&&el.dataset.node===state.selected;el.classList.toggle('selected',chosen);el.setAttribute('aria-pressed',String(chosen));});document.querySelectorAll('.relation-chip,.bridge-card').forEach(el=>el.classList.toggle('selected',el.dataset.edge===state.edge));document.querySelectorAll('.edge-line').forEach(el=>el.classList.toggle('active',el.dataset.edgeId===state.edge));}
+function revealInspector(){if(window.innerWidth<=980)document.getElementById('inspector').scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});}
+function selectNode(id){if(!N[id])return;state.selected=id;state.edge=null;syncSelection();renderInspector();revealInspector();}
+function selectEdge(id){if(!E[id])return;state.edge=id;syncSelection();renderInspector();revealInspector();}
+function closeMenu(){document.getElementById('shell').classList.remove('nav-open');document.getElementById('menu').setAttribute('aria-expanded','false');}
+function navigate(view){if(!NAV.some(n=>n[0]===view))return;state.view=view;state.edge=null;state.selected=VIEWS[view]?.defaultNode||(view==='example'?CASESTEPS[state.step].focus:'foundation');renderView();closeMenu();document.getElementById('main').scrollTop=0;document.getElementById('workbody').scrollTop=0;document.getElementById('inspector').scrollTop=0;try{history.replaceState(null,'','#'+view);}catch(_){/* Local file browsers may restrict history; navigation remains usable. */}}
+function caseStep(i){if(i<0||i>3)return;state.step=i;state.selected=CASESTEPS[i].focus;state.edge=null;renderCase();renderInspector();document.getElementById('main').scrollTop=0;document.getElementById('workbody').scrollTop=0;}
+document.addEventListener('click',ev=>{const t=ev.target.closest('button,[data-edge]');if(!t)return;if(t.dataset.source){showSource(t.dataset.source);return;}if(t.dataset.view){navigate(t.dataset.view);return;}if(t.dataset.node){selectNode(t.dataset.node);return;}if(t.dataset.edge){selectEdge(t.dataset.edge);return;}if(t.dataset.step!==undefined){caseStep(Number(t.dataset.step));return;}if(t.hasAttribute('data-case-prev'))caseStep(state.step-1);if(t.hasAttribute('data-case-next'))caseStep(state.step+1);});
+document.getElementById('menu').innerHTML=icon('menu');document.getElementById('menu').addEventListener('click',()=>{const open=document.getElementById('shell').classList.toggle('nav-open');document.getElementById('menu').setAttribute('aria-expanded',String(open));});
+document.getElementById('backdrop').addEventListener('click',closeMenu);document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
+document.getElementById('logic-button').innerHTML=icon('build')+'<span class="text-label">建立逻辑</span>';document.getElementById('logic-button').addEventListener('click',()=>navigate('build'));
+document.getElementById('print-button').innerHTML=icon('print')+'<span class="text-label">打印说明</span>';document.getElementById('print-button').addEventListener('click',()=>window.print());
+const printedViews=['industry','jobs','program','ability','knowledge','ideology'].map(key=>N[VIEWS[key]?.defaultNode]).filter(Boolean);
+document.getElementById('print-page').innerHTML=`<h1>弥帧上课 · 六图逻辑框架</h1><p>共享对象与关系，六种关联视角。逻辑修订 V0.4 · 2026-12-02</p><p>六图为本项目综合建模建议，不是国家统一六图标准。文献支持方法与结构，微电影及AI短剧示例仍需行业与专业组核验。</p>${caseIntro()}${legend()}<p class="minor">${escapeText(demoCase().colorNote)} 黑白打印时请按图谱名称与关系文字阅读。</p><h2>一、六类图谱的功能定位</h2><table><thead><tr><th>图谱</th><th>职责</th><th>概念边界</th></tr></thead><tbody>${printedViews.map(n=>`<tr><td>${n.title}</td><td>${n.definition}</td><td>${n.boundary}</td></tr>`).join('')}</tbody></table>${['overview','industry','jobs','program','ability','knowledge','ideology'].map(key=>viewCase(key,true)).join('')}${courseComparison(true)}<h2>二、跨图关联与关系语义</h2>${relationLegend()}<table><thead><tr><th>起点 → 关系 → 终点</th><th>数量关系</th><th>含义</th></tr></thead><tbody>${BRIDGES.map(id=>{const e=E[id];return `<tr><td>${N[e.from].title} → ${e.label} → ${N[e.to].title}</td><td>${e.card}<br>${escapeText(relationKind(e))}</td><td>${e.explain}</td></tr>`;}).join('')}</tbody></table><h2>三、图谱的建立逻辑</h2><p>${LOGIC_TEXT}</p>${BUILD.map((b,i)=>`<section><h2>${i+1}. ${b.title}</h2><p><strong>输入：</strong>${b.input}</p><p><strong>方法：</strong>${b.action}</p><p><strong>产出：</strong>${b.output}</p><p class="minor">${b.guard}</p>${b.sources?.length?`<p class="minor">相关依据：${b.sources.map(escapeText).join('、')}</p>`:''}</section>`).join('')}<h2>四、微电影编导课程 · 工作到教学示例</h2>${CASESTEPS.map((s,i)=>`<p><strong>${i+1}. ${s.title}：</strong>${s.desc}</p>`).join('')}<h2>五、本轮逻辑修订</h2>${revisionCards(true)}<h2>六、文献与实际阅读范围</h2><p>公开题录、摘要、正文分别标明；未访问的全文不作精读声明，设计采用方式与原文结论分开记录。</p>${references().map(r=>referenceCard(r,true)).join('')}<p class="minor">本页没有接通云端、Obsidian或AI服务；不代表正式人才培养方案或全行业调研成果。</p>`;
+const initial=location.hash.slice(1);if(NAV.some(v=>v[0]===initial))state.view=initial;state.selected=VIEWS[state.view]?.defaultNode||(state.view==='example'?CASESTEPS[0].focus:'foundation');renderView();
+</script>
+</body></html>
