@@ -32,7 +32,7 @@
 </style></head>
 <body>
 <div class="shell" id="shell">
-<aside class="sidebar" aria-label="框架导航"><div class="brand"><span class="brand-mark" aria-hidden="true">弥</span><strong>弥帧上课</strong></div><div class="nav-scroll"><div class="nav-section">逻辑演示</div><nav id="nav" aria-label="图谱视图"></nav></div><div class="sidebar-note"><strong>传播与策划 · 微电影编导</strong><p>课程开发依据与跨图关联。</p><small>逻辑修订 V0.4 · 2026.12.02</small></div></aside>
+<aside class="sidebar" aria-label="框架导航"><div class="brand"><span class="brand-mark" aria-hidden="true">弥</span><strong>弥帧上课</strong></div><div class="nav-scroll"><div class="nav-section">逻辑演示</div><nav id="nav" aria-label="图谱视图"></nav></div><div class="sidebar-note"><strong>传播与策划 · 微电影编导</strong><p>课程开发依据与跨图关联。</p><small>结构修订 V0.5 · 2026.12.12</small></div></aside>
 <button class="backdrop" id="backdrop" aria-label="关闭导航"></button>
 <section class="workspace"><header class="topbar"><div class="breadcrumb"><button id="menu" class="mobile-menu" aria-label="展开导航" aria-expanded="false"></button><span class="crumb-root">知识工作区 /</span><strong id="crumb">六图总览</strong></div><div class="toolbar"><button id="logic-button" aria-label="查看图谱建立逻辑"></button><button id="print-button" aria-label="打印完整文字说明" title="打印完整文字说明"></button></div></header><div class="workbody" id="workbody"><main id="main" class="main" tabindex="-1"></main><aside id="inspector" class="inspector" aria-label="节点与关系说明" aria-live="polite"></aside></div></section>
 </div><article class="print-page" id="print-page"></article><script>'use strict';
@@ -40,47 +40,49 @@
 const GROUP = {
   "job": {
     "name": "岗位图谱",
-    "tone": "#1D4ED8",
-    "tint": "#EFF6FF",
+    "tone": "#15803D",
+    "tint": "#F0FDF4",
     "role": "工作与任务"
   },
   "program": {
     "name": "专业图谱",
-    "tone": "#6D28D9",
-    "tint": "#F5F3FF",
+    "tone": "#1E3A8A",
+    "tint": "#EFF6FF",
     "role": "培养与课程"
   },
   "ability": {
     "name": "能力图谱",
-    "tone": "#047857",
-    "tint": "#ECFDF5",
+    "tone": "#991B1B",
+    "tint": "#FEF2F2",
     "role": "能力与进阶"
   },
   "knowledge": {
     "name": "知识图谱",
-    "tone": "#0E7490",
-    "tint": "#ECFEFF",
+    "tone": "#2563EB",
+    "tint": "#EFF6FF",
     "role": "知识与内容"
   },
   "shared": {
-    "name": "共享支撑",
-    "tone": "#475569",
-    "tint": "#F1F5F9",
-    "role": "来源与证据"
+    "name": "辅助／共享节点",
+    "tone": "#64748B",
+    "tint": "#E5E7EB",
+    "role": "依据、标准与证据"
   },
   "industry": {
     "name": "行业图谱",
-    "tone": "#B45309",
-    "tint": "#FFF7ED",
+    "tone": "#14532D",
+    "tint": "#ECFDF5",
     "role": "情境与需求"
   },
   "ideology": {
     "name": "课程思政图谱",
-    "tone": "#BE185D",
-    "tint": "#FDF2F8",
+    "tone": "#60A5FA",
+    "tint": "#EFF6FF",
     "role": "价值与育人"
   }
 };
+
+const GRAPH_ROOT_IDS = new Set(["sector", "jobs", "program", "ability", "knowledge", "ideology"]);
 
 const N = {
   "jobs": {
@@ -413,6 +415,61 @@ const N = {
     "courseLabel": "共享节点，多图复用",
     "courseExample": "同一构图知识节点，被《视听语言》《微电影编导》、镜头设计能力及影像表达责任教学活动共同引用，不复制成多份知识。"
   },
+  "disciplineBase": {
+    "id": "disciplineBase",
+    "title": "学科理论与专业实践",
+    "sub": "知识体系与实践积累的独立依据",
+    "group": "shared",
+    "definition": "综合学科理论、专业方法、实践知识与经验知识，为专业培养和知识体系建设提供独立依据。",
+    "example": "视听语言、影视叙事、传播理论与真实创作经验共同构成课程内容依据。",
+    "boundary": "不能把全部知识都从岗位技能反推；基础理论、迁移知识和专业实践经验需要独立论证。",
+    "courseLabel": "传播学＋影视叙事＋视听实践",
+    "courseExample": "《视听语言》的设置既服务职业能力，也来自影像表达理论和专业实践积累。"
+  },
+  "nationalEducation": {
+    "id": "nationalEducation",
+    "title": "国家育人要求",
+    "sub": "立德树人与人才培养的规范依据",
+    "group": "shared",
+    "definition": "依据国家教育方针、职业教育政策和适用专业教学要求，明确人才培养与课程育人的基本方向。",
+    "example": "立德树人、德技并修、职业精神与社会责任进入专业培养和课程实施。",
+    "boundary": "国家育人要求不能由招聘信息替代，也不能简化为附加标签。",
+    "courseLabel": "立德树人、德技并修",
+    "courseExample": "微电影创作中的文化表达、媒介责任与协作履职应进入课程目标和评价设计。"
+  },
+  "taskWorkflow": {
+    "id": "taskWorkflow",
+    "title": "典型工作任务与工作流程",
+    "sub": "从工作成果到流程环节的分析",
+    "group": "shared",
+    "definition": "在明确工作领域和岗位情境后，分析具有代表性的工作任务、工作成果、质量要求及其流程、环节、分支和返工。",
+    "example": "完成主题微电影交付，并展开调研、策划、分镜、摄制、审片、修订和交接流程。",
+    "boundary": "工作流程不是教学顺序；典型工作任务进入课程前仍需教育选择与教学化改造。",
+    "courseLabel": "主题微电影创作交付流程",
+    "courseExample": "把真实委托中的创作交付任务分析清楚，再转化为可支持、可反馈和可评价的教学项目。"
+  },
+  "courseStandard": {
+    "id": "courseStandard",
+    "title": "课程标准",
+    "sub": "课程定位、目标、内容、实施与评价依据",
+    "group": "shared",
+    "definition": "依据专业人才培养方案，综合选取本课程承担的能力、知识和育人要求，明确课程目标、内容组织、实施条件与评价要求。",
+    "example": "《微电影编导》课程标准同时说明视听叙事能力、相关知识基础和负责任影像表达要求。",
+    "boundary": "课程标准是课程实施的规范性载体，不属于第七张基础图谱，也不等同于课程页面目录。",
+    "courseLabel": "《微电影编导》课程标准",
+    "courseExample": "明确本课程承担哪些专业指标、达到什么水平、用哪些项目和证据判断。"
+  },
+  "courseTarget": {
+    "id": "courseTarget",
+    "title": "课程目标",
+    "sub": "可教学、可观察、可评价的预期学习成果",
+    "group": "shared",
+    "definition": "把课程标准选取的能力、知识和育人要求转化为学生完成课程后应达到的具体学习成果，并明确条件、表现和评价证据。",
+    "example": "能依据受众与传播目标完成一段视听叙事，解释知识运用和创作取舍，并对表达责任作出说明。",
+    "boundary": "课程目标不是能力、知识和思政节点的简单相加，也不等于学生已经达成的结果。",
+    "courseLabel": "视听叙事＋知识运用＋专业责任",
+    "courseExample": "目标向下组织教学项目、章节、活动和评价，学生实际达成仍由学习证据判断。"
+  },
   "k05": {
     "id": "k05",
     "title": "构图与视觉注意",
@@ -733,6 +790,186 @@ const E = {
     "explain": "依据课程定位，将知识点配置为课程内容并确定教学范围、深度和学习要求；知识节点身份和学科结构保持独立。",
     "example": "视听语言与分镜课程共享构图知识。",
     "courseExample": "《视听语言》系统学习轴线、景别和声画关系；《微电影编导》在分镜与摄制任务中综合运用同一知识节点。",
+    "kind": "mapping"
+  },
+  "g01": {
+    "id": "g01",
+    "from": "disciplineBase",
+    "to": "program",
+    "label": "提供专业基础",
+    "card": "多对多",
+    "explain": "学科理论、专业方法和实践积累参与专业培养定位、培养规格与课程体系论证。",
+    "courseExample": "传播理论、影视叙事与视听实践共同支撑传播与策划专业的培养要求。",
+    "kind": "basis"
+  },
+  "g02": {
+    "id": "g02",
+    "from": "disciplineBase",
+    "to": "knowledge",
+    "label": "形成知识体系依据",
+    "card": "多对多",
+    "explain": "知识图谱以学科理论为重要主干，并吸收可解释的专业实践知识和经验知识。",
+    "courseExample": "视听语言知识体系不只从岗位动作反推，还依据影像表达理论与专业实践组织。",
+    "kind": "basis"
+  },
+  "g03": {
+    "id": "g03",
+    "from": "sector",
+    "to": "domain",
+    "label": "界定工作领域",
+    "card": "一对多／多对多",
+    "explain": "依据行业生态、产品服务和价值活动划定具体工作领域，并注明服务对象、业务活动和情境边界。",
+    "courseExample": "从文化传播相关产业情境中界定公共文化主题影像内容生产领域。",
+    "kind": "basis"
+  },
+  "g04": {
+    "id": "g04",
+    "from": "sector",
+    "to": "program",
+    "label": "提供专业定位依据",
+    "card": "多对多",
+    "explain": "产业发展和区域需求为专业定位提供依据之一，仍须综合教育要求、学校定位和学生发展。",
+    "courseExample": "内容生产与传播服务需求参与传播与策划专业定位，但不直接决定全部课程。",
+    "kind": "basis"
+  },
+  "g05": {
+    "id": "g05",
+    "from": "domain",
+    "to": "jobs",
+    "label": "确定岗位研究范围",
+    "card": "一对多",
+    "explain": "在特定工作领域、组织分工和技术条件下识别多个相关岗位及岗位画像。",
+    "courseExample": "公共文化主题影像领域中可研究编导、摄影、声音、剪辑和运营等岗位。",
+    "kind": "basis"
+  },
+  "g06": {
+    "id": "g06",
+    "from": "jobs",
+    "to": "taskWorkflow",
+    "label": "分析真实工作",
+    "card": "多对多",
+    "explain": "从多个岗位的职责与协作中提取典型工作任务，并展开相应工作流程、成果和质量要求。",
+    "courseExample": "围绕编导及协作岗位分析主题微电影从需求到交付的完整工作。",
+    "kind": "basis"
+  },
+  "g07": {
+    "id": "g07",
+    "from": "jobs",
+    "to": "program",
+    "label": "职业面向与培养依据",
+    "card": "多对多",
+    "explain": "岗位图谱提供职业面向和工作要求，专业图谱进行教育选择、整合和培养转化；二者同层关联但职责不同。",
+    "courseExample": "传播与策划专业面向多个内容岗位，《微电影编导》只承担其中部分培养责任。",
+    "kind": "basis"
+  },
+  "g08": {
+    "id": "g08",
+    "from": "nationalEducation",
+    "to": "program",
+    "label": "纳入人才培养要求",
+    "card": "多对多",
+    "explain": "国家育人要求与适用教育标准进入专业培养目标、培养规格和课程体系。",
+    "courseExample": "德技并修、职业精神和持续发展要求由专业人才培养方案统筹落实。",
+    "kind": "basis"
+  },
+  "g09": {
+    "id": "g09",
+    "from": "nationalEducation",
+    "to": "ideology",
+    "label": "提出育人依据",
+    "card": "多对多",
+    "explain": "课程思政图谱依据国家育人要求、专业特点和课程内容组织价值塑造与专业教学融合。",
+    "courseExample": "媒介责任、文化表达和职业精神进入微电影课程育人目标。",
+    "kind": "basis"
+  },
+  "g10": {
+    "id": "g10",
+    "from": "taskWorkflow",
+    "to": "ability",
+    "label": "提炼能力要求",
+    "card": "多对多",
+    "explain": "从典型任务、流程环节、工作成果和质量标准提炼综合职业能力、技能及表现要求。",
+    "courseExample": "从主题微电影交付任务提炼受众分析、视听叙事、创作协同和反思修订能力。",
+    "kind": "basis"
+  },
+  "g11": {
+    "id": "g11",
+    "from": "program",
+    "to": "ability",
+    "label": "确定能力培养责任",
+    "card": "多对多",
+    "explain": "专业图谱将职业能力要求转化为培养规格、指标点和课程分工，并确定培养进阶。",
+    "courseExample": "多门课程分层培养视听叙事、策划表达和项目协同能力。",
+    "kind": "mapping"
+  },
+  "g12": {
+    "id": "g12",
+    "from": "program",
+    "to": "knowledge",
+    "label": "明确专业知识基础",
+    "card": "多对多",
+    "explain": "专业培养要求直接连接知识图谱，用于论证共同知识基础、课程设置和课程衔接。",
+    "courseExample": "根据视听知识结构论证《视听语言》及其与《微电影编导》的衔接。",
+    "kind": "mapping"
+  },
+  "g13": {
+    "id": "g13",
+    "from": "program",
+    "to": "ideology",
+    "label": "统筹专业育人要求",
+    "card": "多对多",
+    "explain": "专业培养目标统筹课程育人要求，并分解到课程、活动与评价。",
+    "courseExample": "传播与策划专业将文化理解、媒介责任和职业精神落实到影像课程。",
+    "kind": "mapping"
+  },
+  "g14": {
+    "id": "g14",
+    "from": "knowledge",
+    "to": "ability",
+    "label": "提供知识支撑",
+    "card": "多对多",
+    "explain": "知识为职业行动、判断和迁移提供依据，但知识掌握本身不直接等于能力达成。",
+    "courseExample": "构图、轴线和叙事知识支撑镜头设计与现场判断。",
+    "kind": "support"
+  },
+  "g15": {
+    "id": "g15",
+    "from": "ability",
+    "to": "courseStandard",
+    "label": "选取能力目标",
+    "card": "多对多",
+    "explain": "课程标准从能力图谱选取本课程承担的能力要求、表现条件和目标水平。",
+    "courseExample": "微电影编导课程承担综合视听叙事和创作协同的部分培养责任。",
+    "kind": "mapping"
+  },
+  "g16": {
+    "id": "g16",
+    "from": "knowledge",
+    "to": "courseStandard",
+    "label": "选取知识目标",
+    "card": "多对多",
+    "explain": "课程标准从知识图谱选取必要知识内容，并明确范围、深度和运用要求。",
+    "courseExample": "课程选取人物动机、构图、轴线、光线和蒙太奇等相关知识。",
+    "kind": "mapping"
+  },
+  "g17": {
+    "id": "g17",
+    "from": "ideology",
+    "to": "courseStandard",
+    "label": "选取育人目标",
+    "card": "多对多",
+    "explain": "课程标准从课程思政图谱选取与专业内容自然融合的育人目标、融入点和表现证据。",
+    "courseExample": "将负责任的影像表达、协作履职和文化理解落实到创作活动。",
+    "kind": "mapping"
+  },
+  "g18": {
+    "id": "g18",
+    "from": "courseStandard",
+    "to": "courseTarget",
+    "label": "形成课程目标",
+    "card": "一对多／多对多",
+    "explain": "课程标准将能力、知识和育人要求整合为可教学、可观察、可评价的课程目标，并继续对齐教学与评价。",
+    "courseExample": "形成视听叙事、知识运用、创作解释和专业责任等相互关联的课程目标。",
     "kind": "mapping"
   },
   "j1": {
@@ -1595,6 +1832,40 @@ const E = {
   }
 };
 
+const LATEST_AI_EDGE_EXAMPLES = {
+  g01: "AI短剧方向同样需要以影视叙事、传播理论和生成影像实践共同论证专业培养基础。",
+  g02: "AI短剧知识体系同时吸收视听理论、生成方法和制作经验，不从软件按钮反推完整知识结构。",
+  g03: "从影视传媒产业情境中界定AI叙事短剧制作工作领域，并标明产品、活动和组织边界。",
+  g04: "区域数字内容产业与学校定位共同影响AI短剧相关培养方向。",
+  g05: "在AI叙事短剧制作领域中研究编导、资产设计、生成镜头、剪辑和运营等岗位。",
+  g06: "从多个AI短剧岗位的职责协作中分析样片从策划到交付的典型任务与流程。",
+  g07: "AI短剧相关岗位为专业培养提供职业面向，但专业课程不与岗位名称机械一一对应。",
+  g08: "德技并修、内容安全、职业责任和持续发展要求进入AI短剧人才培养方案。",
+  g09: "在AI短剧教学中围绕生成内容表达、素材来源、人物呈现和团队责任组织课程育人。",
+  g10: "从AI短剧镜头制作和迭代流程中提炼生成控制、审美判断、质检和协作能力。",
+  g11: "专业课程群分层培养AI短剧策划、生成制作、后期整合与项目协同能力。",
+  g12: "专业图谱连接生成影像原理、影视叙事、视听语言和数字制作等知识基础。",
+  g13: "专业培养统筹AI生成内容中的文化表达、媒介责任和职业规范。",
+  g14: "构图、光线、轴线和生成机制知识共同支撑AI短剧镜头判断与修订。",
+  g15: "AI短剧课程标准选取可控镜头生成、候选比较和版本交付等能力要求。",
+  g16: "AI短剧课程标准选取生成原理、提示结构、视听语言和后期流程等知识内容。",
+  g17: "AI短剧课程标准选取内容表达责任、素材来源说明与协作履职等育人要求。",
+  g18: "AI短剧课程目标将生成制作能力、相关知识和负责任表达整合为可评价的学习成果。"
+};
+for (const [id, example] of Object.entries(LATEST_AI_EDGE_EXAMPLES)) E[id].example = example;
+
+E.g19 = {
+  id: "g19",
+  from: "foundation",
+  to: "courseStandard",
+  label: "共享对象、关系与版本",
+  card: "一对多／多对多",
+  explain: "统一知识库为课程标准引用的图谱节点、来源、资源、审核状态和版本提供共享存储与追溯机制。",
+  courseExample: "《微电影编导》课程标准引用稳定的能力、知识和育人节点，不在课程文件中复制出另一套同义对象。",
+  example: "AI短剧课程标准同样引用统一节点ID，并保留来源、审核和版本记录。",
+  kind: "support"
+};
+
 const BRIDGES = [
   "o8",
   "o5",
@@ -1688,181 +1959,227 @@ const NAV = [
 
 const VIEWS = {
   "overview": {
-    "title": "六图协同：课程开发依据与教学实施",
-    "eyebrow": "00 / 体系总览",
-    "desc": "行业与岗位提供职业情境；知识、能力和课程思政分别支撑课程开发；专业图谱统筹人才培养，并通过学习成果达成评价持续改进。",
-    "figure": "课程开发依据 → 专业统筹 → 教学映射 → 评价反馈",
+    "title": "六大图谱结构与课程标准关系",
+    "eyebrow": "00 / 修订05总览",
+    "desc": "行业图谱经工作领域连接岗位图谱；岗位图谱与专业图谱同层对应；能力图谱承接真实工作分析并连接知识、育人要求与课程标准。",
+    "figure": "六图互联：职业需求、人才培养与课程实施",
     "size": [
       1100,
-      1040
+      1360
     ],
     "nodes": [
       [
-        "sector",
+        "disciplineBase",
         40,
         30,
-        240,
-        90
+        250,
+        88
+      ],
+      [
+        "sector",
+        425,
+        30,
+        250,
+        88
+      ],
+      [
+        "nationalEducation",
+        810,
+        30,
+        250,
+        88
+      ],
+      [
+        "domain",
+        425,
+        170,
+        250,
+        88
       ],
       [
         "jobs",
-        760,
-        30,
-        240,
-        90
+        180,
+        330,
+        250,
+        100
       ],
       [
         "program",
-        400,
-        270,
-        240,
-        90
+        670,
+        330,
+        250,
+        100
+      ],
+      [
+        "taskWorkflow",
+        180,
+        510,
+        250,
+        100
       ],
       [
         "ability",
-        40,
-        570,
-        240,
-        90
+        425,
+        690,
+        250,
+        105
       ],
       [
         "knowledge",
-        400,
-        570,
-        240,
-        90
+        110,
+        870,
+        250,
+        100
       ],
       [
         "ideology",
-        760,
-        570,
-        240,
-        90
+        740,
+        870,
+        250,
+        100
       ],
       [
-        "evidence",
-        400,
-        850,
-        240,
-        90
+        "courseStandard",
+        425,
+        1050,
+        250,
+        100
       ],
       [
-        "attainment",
-        760,
-        850,
-        240,
-        90
+        "courseTarget",
+        425,
+        1220,
+        250,
+        100
       ]
     ],
     "edges": [
       [
-        "o6",
-        "M280 75 H752",
-        520,
-        60
+        "g01",
+        "M165 118 V290 H735 V322",
+        420,
+        276
       ],
       [
-        "o7",
-        "M160 120 V210 H470 V262",
-        310,
-        196
+        "g02",
+        "M90 118 V820 H235 V862",
+        82,
+        474
       ],
       [
-        "o4",
-        "M880 120 V210 H570 V262",
-        734,
-        196
+        "g03",
+        "M550 118 V162",
+        615,
+        145
       ],
       [
-        "o1",
-        "M760 100 H720 V185 H15 V615 H32",
-        162,
-        148
+        "g04",
+        "M630 118 V145 H720 V300 H795 V322",
+        753,
+        286
       ],
       [
-        "o9",
-        "M140 570 V405 H425 V368",
-        241,
-        391
+        "g05",
+        "M500 258 V290 H305 V322",
+        402,
+        278
       ],
       [
-        "o2",
-        "M455 360 V460 H180 V562",
-        279,
-        446
+        "g06",
+        "M305 430 V502",
+        385,
+        470
       ],
       [
-        "o8",
-        "M495 570 V368",
-        396,
-        510
+        "g07",
+        "M430 380 H662",
+        545,
+        366
       ],
       [
-        "o5",
-        "M545 360 V562",
-        654,
-        534
+        "g08",
+        "M935 118 V280 H845 V322",
+        918,
+        268
       ],
       [
-        "o10",
-        "M900 570 V405 H615 V368",
-        817,
-        391
+        "g09",
+        "M1010 118 V820 H865 V862",
+        1017,
+        474
       ],
       [
-        "o11",
-        "M585 360 V460 H860 V562",
-        774,
-        446
+        "g10",
+        "M305 610 V640 H500 V682",
+        403,
+        628
       ],
       [
-        "o3",
-        "M400 615 H288",
-        340,
-        602
+        "g11",
+        "M795 430 V620 H550 V682",
+        724,
+        607
       ],
       [
-        "o12",
-        "M640 615 H752",
-        700,
-        602
+        "g12",
+        "M720 430 V820 H235 V862",
+        474,
+        808
       ],
       [
-        "o13",
-        "M880 660 V745 H160 V668",
-        520,
-        731
+        "g13",
+        "M870 430 V820 H865 V862",
+        932,
+        642
       ],
       [
-        "f1",
-        "M640 895 H752",
-        700,
-        882
+        "g14",
+        "M235 870 V825 H500 V803",
+        368,
+        813
       ],
       [
-        "f3",
-        "M1000 895 H1060 V315 H648",
-        944,
-        301
+        "g15",
+        "M550 795 V1042",
+        631,
+        934
+      ],
+      [
+        "g16",
+        "M235 970 V1010 H500 V1042",
+        351,
+        998
+      ],
+      [
+        "g17",
+        "M865 970 V1010 H600 V1042",
+        748,
+        998
+      ],
+      [
+        "g18",
+        "M550 1150 V1212",
+        635,
+        1185
       ]
     ],
-    "defaultNode": "foundation",
-    "takeaway": "三类课程开发依据具有不同功能：知识奠定内容基础，能力界定行动要求，课程思政组织育人融合；专业图谱统筹课程体系。",
+    "defaultNode": "ability",
+    "takeaway": "能力图谱是职业任务分析与课程开发之间的关键枢纽；知识图谱和课程思政图谱同时具有独立来源，并与能力要求共同进入课程标准。",
     "notes": [
       [
-        "两类方向，分别命名",
-        "知识／能力／课程思政→专业表示课程开发依据；专业→三图表示课程内容配置、能力培养与育人实施。不是同义双箭头。"
+        "同层并列表示对应，不表示同一概念",
+        "岗位图谱与专业图谱在图面同高，通过职业面向和培养依据建立多对多关系；岗位分析真实工作，专业图谱统筹人才培养。"
       ],
       [
-        "标准与结果分离",
-        "能力图谱描述要求；学习证据经评价标准解释后形成达成判断，反馈至课程改进。虚线表示评价反馈。"
+        "能力居核心，但不是唯一来源",
+        "典型工作任务与工作流程向下提炼能力要求；知识图谱向上支撑能力。基础理论、专业实践和国家育人要求仍保留独立进入路径。"
       ],
       [
-        "视图关系与实体关系",
-        "总览仅概括六类视角的职责，不代表建设顺序或包含层级。具体关系通过共享课程、任务、知识及证据ID关联。"
+        "课程标准承担三类要求的课程化整合",
+        "课程标准分别选取能力、知识和育人要求，形成可观察、可评价的课程目标；课程目标再向下组织项目、章节、活动与评价。"
       ]
     ],
-    "caption": "六图为本项目建模方案。节点颜色区分类别，虚线区分评价反馈；数量关系、适用情境与来源见关系说明。",
+    "caption": "图1 六大图谱结构与课程教学实施关系。上方连接上游、下方连接下游、左右连接同层；箭头表示关系语义。六图为本项目建模方案，不是国家统一的“六图标准”。",
     "sources": [
       "R05",
       "R07",
@@ -3244,6 +3561,17 @@ const REFERENCES = [
 
 const REVISIONS = [
   {
+    "title": "统一修订05的六图结构与连线规则",
+    "before": "旧总览未显示工作领域、课程标准和课程目标，岗位与专业未同层，能力位置与最终确认结构不一致。",
+    "after": "行业经工作领域连接岗位；岗位与专业同高并列；能力位于任务流程之后和知识上方；非六图节点灰底；课程标准分别承接能力、知识与育人要求。上方连接上游、下方连接下游、左右连接同层。",
+    "evidence": [
+      "R05",
+      "R07",
+      "R10",
+      "R12"
+    ]
+  },
+  {
     "title": "知识、能力与育人三类课程开发依据",
     "before": "专业与知识仅以“课程组织与运用”关联，遗漏知识结构对课程设置的基础性作用。",
     "after": "保留三类依据到专业的直接关系，并分别记录课程内容配置、能力培养进阶和育人实施的反向映射；并列支撑不等同。",
@@ -3337,7 +3665,7 @@ const DEMO_CASE = {
   "title": "《转角书屋》社区阅读主题微电影",
   "brief": "教学假设：面向社区青年，为公共阅读空间创作3–5分钟叙事微电影。用一个人物从门外犹豫到走进书屋的故事，串起调研、策划、分镜、摄制、修订与评价。",
   "boundary": "本案例用于说明图谱逻辑，时长、岗位分工、课程组合和指标均为教学设计建议；《微电影编导》只支撑该专业部分培养要求，不代表某校已审定的人才培养方案。",
-  "colorNote": "颜色表示对象类别：行业橙＝情境与需求，岗位蓝＝工作与任务，专业紫＝培养与课程，能力绿＝能力与进阶，知识青＝知识与内容，思政玫红＝价值与育人，共享灰＝来源、证据与评价反馈。跨图复用保持原色；颜色不表示达标、优先级或审核状态。"
+  "colorNote": "六大图谱使用突出色：行业、岗位为不同深度绿色，能力为深红色，专业、知识、课程思政为不同深度蓝色；工作领域、任务流程、课程标准等非图谱节点统一灰底。颜色不表示达标、优先级或审核状态。"
 };
 
 const VIEW_CASES = {
@@ -3524,7 +3852,7 @@ const VIEW_CASES = {
         "text": "能力图谱提出标准，学生表现由证据评价；二者分别记录，避免将目标当作结果。"
       }
     ],
-    "takeaway": "能力绿表示表现与要求，不表示已经达标；达标需要具体评价记录。"
+    "takeaway": "能力深红表示其枢纽作用和表现要求，不表示已经达标；达标需要具体评价记录。"
   },
   "knowledge": {
     "title": "知识图：为什么这样设计镜头？",
@@ -3630,7 +3958,7 @@ ICONS.ideology='<path d="M12 21s-8-4.7-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20
 ICONS.research='<path d="M3 4h12v16H3zM6 8h6M6 12h4"/><circle cx="17" cy="15" r="4"/><path d="m20 18 3 3"/>';
 const state={view:'overview',selected:'foundation',edge:null,step:0};
 function viewEyebrow(view,label){const i=NAV.findIndex(n=>n[0]===view);return `${String(i).padStart(2,'0')} / ${label||NAV[i]?.[1]||''}`;}
-function header(eyebrow,title,desc){return `<div class="page-header"><div class="eyebrow">${eyebrow}</div><div class="title-row"><h1>${title}</h1><span class="tag">逻辑修订 V0.4</span></div><p>${desc}</p></div>`;}
+function header(eyebrow,title,desc){return `<div class="page-header"><div class="eyebrow">${eyebrow}</div><div class="title-row"><h1>${title}</h1><span class="tag">结构修订 V0.5</span></div><p>${desc}</p></div>`;}
 function escapeText(value){return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function references(){return typeof REFERENCES==='undefined'?[]:REFERENCES;}
 function revisions(){return typeof REVISIONS==='undefined'?[]:REVISIONS;}
@@ -3638,6 +3966,7 @@ function sourceTags(ids){const items=(ids||[]).map(id=>references().find(r=>r.id
 function notes(items){return `<div class="note-grid">${items.map((n,i)=>`<section class="note-card"><div class="no">${String(i+1).padStart(2,'0')}</div><h3>${n[0]}</h3><p>${n[1]}</p></section>`).join('')}</div>`;}
 function demoCase(){return typeof DEMO_CASE==='undefined'?{program:'传播与策划专业',course:'微电影编导课程',title:'《转角书屋》',brief:'以社区阅读主题微电影为教学案例，观察行业、岗位、专业、能力、知识与课程思政的关联机制。',boundary:'本案例为教学设计示意；微电影编导课程仅支撑专业培养要求的一部分，不代表已审定的人才培养方案或正式课程标准。',colorNote:'颜色表示对象类别与职责，不表示掌握水平、达标结果或审核状态。'}:DEMO_CASE;}
 function groupStyle(key){const g=GROUP[key]||GROUP.shared;return `--tone:${g.tone};--tint:${g.tint||'#F6F6F6'}`;}
+function nodeVisualGroup(id){return GRAPH_ROOT_IDS.has(id)?N[id].group:'shared';}
 function groupBadge(key){const g=GROUP[key]||GROUP.shared;return `<span class="group-badge" style="${groupStyle(key)}"><i aria-hidden="true"></i>${escapeText(g.name)}</span>`;}
 function caseIntro(){const c=demoCase();return `<section class="case-intro" aria-label="贯穿教学案例"><div class="case-context"><span>贯穿案例</span><strong>${escapeText(c.program)}<span class="case-context-arrow">→</span>${escapeText(c.course)}</strong></div><h2>${escapeText(c.title)}</h2><p>${escapeText(c.brief)}</p><p class="case-boundary">${escapeText(c.boundary)}</p></section>`;}
 function viewCase(key,print=false){const c=typeof VIEW_CASES==='undefined'?null:VIEW_CASES[key];if(!c)return '';return `<section class="view-case" data-case-view="${escapeText(key)}"><div class="case-heading"><span class="eyebrow">专业与课程案例</span><h2>${escapeText(c.title)}</h2><p>${escapeText(c.lead)}</p></div><div class="case-grid">${c.items.map(item=>{const n=N[item.node];if(!n)return '';const tag=print?'article':'button';const chosen=!print&&!state.edge&&state.selected===item.node;return `<${tag} class="case-item ${chosen?'selected':''}" ${print?'':`data-node="${escapeText(item.node)}" aria-pressed="${chosen}"`} style="${groupStyle(n.group)}">${groupBadge(n.group)}<strong>${escapeText(item.label)}</strong><p>${escapeText(item.text)}</p>${print?'':`<span class="case-action">查看「${escapeText(n.title)}」<span aria-hidden="true">↗</span></span>`}</${tag}>`;}).join('')}</div><p class="case-takeaway"><strong>图谱功能：</strong>${escapeText(c.takeaway)}</p></section>`;}
@@ -3654,7 +3983,7 @@ function courseComparison(print=false){
  return `<section class="course-comparison" data-course-comparison="${print?'print':'screen'}" aria-label="专业基础课程与专业课程对照"><div class="case-heading"><span class="eyebrow">课程开发依据与教学实施</span><h2>视听语言与微电影编导：课程功能与内容组织</h2><p>知识结构、能力规格与育人要求共同支撑课程开发；不同课程的功能定位和内容组织主线有所侧重。</p></div><div class="course-comparison-grid">${items.map(c=>`<article class="course-comparison-card"><header><span class="tag">${escapeText(c.type)}</span><h3>${escapeText(c.course)}</h3></header><dl>${fields.map(([field,label,group])=>`<div class="comparison-field" style="${groupStyle(group)}"><dt>${label}</dt><dd>${escapeText(c[field])}</dd></div>`).join('')}</dl></article>`).join('')}</div><p class="case-takeaway">本表为教学设计示例；课程分类、目标与衔接关系须经专业人才培养方案和课程标准论证。课程对象与知识节点共享标识，避免重复建库。</p></section>`;
 }
 function graph(v){
- const nodes=v.nodes.map(([id,x,y,w=176,h=70])=>{const n=N[id],chosen=state.selected===id&&!state.edge;return `<button class="graph-node ${chosen?'selected':''}" data-node="${id}" data-group="${n.group}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${groupStyle(n.group)}" aria-label="查看${escapeText(n.title)}说明${n.courseLabel?'，案例：'+escapeText(n.courseLabel):''}" aria-pressed="${chosen}" title="${escapeText(n.sub)}${n.courseLabel?' · '+escapeText(n.courseLabel):''}"><span class="node-title"><i aria-hidden="true"></i>${n.title}</span><small ${n.courseLabel?'class="node-case-label"':''}>${n.courseLabel?'例：'+escapeText(n.courseLabel):n.sub}</small></button>`;}).join('');
+ const nodes=v.nodes.map(([id,x,y,w=176,h=70])=>{const n=N[id],chosen=state.selected===id&&!state.edge,visualGroup=nodeVisualGroup(id);return `<button class="graph-node ${chosen?'selected':''}" data-node="${id}" data-group="${n.group}" data-visual-group="${visualGroup}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${groupStyle(visualGroup)}" aria-label="查看${escapeText(n.title)}说明${n.courseLabel?'，案例：'+escapeText(n.courseLabel):''}" aria-pressed="${chosen}" title="${escapeText(n.sub)}${n.courseLabel?' · '+escapeText(n.courseLabel):''}"><span class="node-title"><i aria-hidden="true"></i>${n.title}</span><small ${n.courseLabel?'class="node-case-label"':''}>${n.courseLabel?'例：'+escapeText(n.courseLabel):n.sub}</small></button>`;}).join('');
  const paths=v.edges.map(([id,d,x,y])=>`<path class="edge-line ${E[id].kind==='feedback'?'feedback':''} ${state.edge===id?'active':''}" data-edge-kind="${escapeText(E[id].kind||'support')}" data-edge-id="${id}" d="${d}"/><path class="edge-hit" data-edge="${id}" d="${d}"/><text class="edge-label" data-label-id="${id}" x="${x}" y="${y}" text-anchor="middle">${E[id].label}</text>`).join('');
  return `<section class="figure-card"><div class="figure-head"><strong>${v.figure}</strong>${legend()}${relationLegend()}</div><div class="diagram-scroll" tabindex="0" role="region" aria-label="关系示意图，可横向滚动"><div class="diagram" style="width:${v.size[0]}px;height:${v.size[1]}px"><svg class="edges" width="${v.size[0]}" height="${v.size[1]}" aria-hidden="true"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#888"/></marker></defs>${paths}</svg>${nodes}</div></div><div class="figure-caption"><span class="color-explainer">${escapeText(demoCase().colorNote)} 粗框表示当前选中，箭头表示关系方向。</span>${v.caption||'点击节点或下方关系查看说明；窄屏可在图内横向滚动。'}</div><div class="relation-list" aria-label="可点击关系列表">${v.edges.map(([id],i)=>`<button class="relation-chip ${E[id].kind==='feedback'?'feedback':''} ${state.edge===id?'selected':''}" data-edge="${id}"><span class="rel-number">${i+1}</span>${N[E[id].from].title} → ${E[id].label} → ${N[E[id].to].title}</button>`).join('')}</div></section>`;
 }
@@ -3682,7 +4011,7 @@ function sourceLink(r,print=false){const url=sourceUrl(r.url);return url?`<a cla
 function referenceCard(r,print=false){return `<article class="reference-card" id="${print?'print-':''}source-${escapeText(r.id)}" tabindex="-1"><div class="reference-top"><span class="reference-id">${escapeText(r.id)}</span><span class="reading-level">${escapeText(r.level)}</span></div><h3>${escapeText(r.title)}</h3><p class="reference-meta">${escapeText(r.authors)}<br>${escapeText(r.publication)}</p><dl class="reference-detail"><dt>支持的观点</dt><dd>${escapeText(r.finding)}</dd><dt>本项目采用</dt><dd>${escapeText(r.use)}</dd><dt>使用边界</dt><dd>${escapeText(r.limit)}</dd></dl>${sourceLink(r,print)}</article>`;}
 function revisionCards(print=false){return `<div class="revision-list">${revisions().map((r,i)=>`<section class="revision-card"><div class="revision-title"><span>${String(i+1).padStart(2,'0')}</span><h3>${escapeText(r.title)}</h3></div><dl><dt>原有不足</dt><dd>${escapeText(r.before)}</dd><dt>本轮修订</dt><dd>${escapeText(r.after)}</dd></dl>${print?`<p class="minor">相关依据：${(r.evidence||[]).map(escapeText).join('、')}</p>`:sourceTags(r.evidence)}</section>`).join('')}</div>`;}
 function renderResearch(){
- document.getElementById('main').innerHTML=header(viewEyebrow('research'),'从文献依据，到本项目建模','区分文献直接支持的观点、我们采用的建模方式，以及仍需行业和教学验证的部分。')+'<div class="intro-band"><strong>六图是本项目的综合建模方案，不是国家统一的“六图标准”。</strong><p>仅按实际可访问内容标注阅读层级。公开题录或摘要不等于已阅读全文；文献支持方法，也不直接证明微电影与AI短剧示例中的每条关系。</p></div>'+`<div class="research-summary"><span><b>${references().length}</b> 条已整理依据</span><span><b>${revisions().length}</b> 项逻辑修订</span><span>核对日期 · 2026.12.02</span></div>`+'<h2 class="section-title">逻辑修订记录</h2>'+revisionCards()+'<h2 class="section-title">文献与资料 · 阅读范围透明</h2>'+`<div class="reference-list">${references().map(r=>referenceCard(r)).join('')}</div>`+'<h2 class="section-title">文献证据使用原则</h2>'+notes([['先核对论断，再引用','论断只覆盖实际读到的摘要或正文范围。需要更具体的推论时，补读全文、核对原段落并登记。'],['学术依据与行业证据共同建设','论文支撑结构和方法；具体领域的岗位、流程与标准还需招聘、访谈、作品及实际交付证据核验。']])+footnote();
+ document.getElementById('main').innerHTML=header(viewEyebrow('research'),'从文献依据，到本项目建模','区分文献直接支持的观点、我们采用的建模方式，以及仍需行业和教学验证的部分。')+'<div class="intro-band"><strong>六图是本项目的综合建模方案，不是国家统一的“六图标准”。</strong><p>仅按实际可访问内容标注阅读层级。公开题录或摘要不等于已阅读全文；文献支持方法，也不直接证明微电影与AI短剧示例中的每条关系。</p></div>'+`<div class="research-summary"><span><b>${references().length}</b> 条已整理依据</span><span><b>${revisions().length}</b> 项逻辑修订</span><span>依据核对 · 2026.12.04</span><span>结构修订 · 2026.12.12</span></div>`+'<h2 class="section-title">逻辑修订记录</h2>'+revisionCards()+'<h2 class="section-title">文献与资料 · 阅读范围透明</h2>'+`<div class="reference-list">${references().map(r=>referenceCard(r)).join('')}</div>`+'<h2 class="section-title">文献证据使用原则</h2>'+notes([['先核对论断，再引用','论断只覆盖实际读到的摘要或正文范围。需要更具体的推论时，补读全文、核对原段落并登记。'],['学术依据与行业证据共同建设','论文支撑结构和方法；具体领域的岗位、流程与标准还需招聘、访谈、作品及实际交付证据核验。']])+footnote();
 }
 function showSource(id){if(!references().some(r=>r.id===id))return;navigate('research');const target=document.getElementById('source-'+id);if(target){target.scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});target.focus({preventScroll:true});}}
 function renderInspector(){
@@ -3705,7 +4034,7 @@ document.getElementById('backdrop').addEventListener('click',closeMenu);document
 document.getElementById('logic-button').innerHTML=icon('build')+'<span class="text-label">建立逻辑</span>';document.getElementById('logic-button').addEventListener('click',()=>navigate('build'));
 document.getElementById('print-button').innerHTML=icon('print')+'<span class="text-label">打印说明</span>';document.getElementById('print-button').addEventListener('click',()=>window.print());
 const printedViews=['industry','jobs','program','ability','knowledge','ideology'].map(key=>N[VIEWS[key]?.defaultNode]).filter(Boolean);
-document.getElementById('print-page').innerHTML=`<h1>弥帧上课 · 六图逻辑框架</h1><p>共享对象与关系，六种关联视角。逻辑修订 V0.4 · 2026-12-02</p><p>六图为本项目综合建模建议，不是国家统一六图标准。文献支持方法与结构，微电影及AI短剧示例仍需行业与专业组核验。</p>${caseIntro()}${legend()}<p class="minor">${escapeText(demoCase().colorNote)} 黑白打印时请按图谱名称与关系文字阅读。</p><h2>一、六类图谱的功能定位</h2><table><thead><tr><th>图谱</th><th>职责</th><th>概念边界</th></tr></thead><tbody>${printedViews.map(n=>`<tr><td>${n.title}</td><td>${n.definition}</td><td>${n.boundary}</td></tr>`).join('')}</tbody></table>${['overview','industry','jobs','program','ability','knowledge','ideology'].map(key=>viewCase(key,true)).join('')}${courseComparison(true)}<h2>二、跨图关联与关系语义</h2>${relationLegend()}<table><thead><tr><th>起点 → 关系 → 终点</th><th>数量关系</th><th>含义</th></tr></thead><tbody>${BRIDGES.map(id=>{const e=E[id];return `<tr><td>${N[e.from].title} → ${e.label} → ${N[e.to].title}</td><td>${e.card}<br>${escapeText(relationKind(e))}</td><td>${e.explain}</td></tr>`;}).join('')}</tbody></table><h2>三、图谱的建立逻辑</h2><p>${LOGIC_TEXT}</p>${BUILD.map((b,i)=>`<section><h2>${i+1}. ${b.title}</h2><p><strong>输入：</strong>${b.input}</p><p><strong>方法：</strong>${b.action}</p><p><strong>产出：</strong>${b.output}</p><p class="minor">${b.guard}</p>${b.sources?.length?`<p class="minor">相关依据：${b.sources.map(escapeText).join('、')}</p>`:''}</section>`).join('')}<h2>四、微电影编导课程 · 工作到教学示例</h2>${CASESTEPS.map((s,i)=>`<p><strong>${i+1}. ${s.title}：</strong>${s.desc}</p>`).join('')}<h2>五、本轮逻辑修订</h2>${revisionCards(true)}<h2>六、文献与实际阅读范围</h2><p>公开题录、摘要、正文分别标明；未访问的全文不作精读声明，设计采用方式与原文结论分开记录。</p>${references().map(r=>referenceCard(r,true)).join('')}<p class="minor">本页没有接通云端、Obsidian或AI服务；不代表正式人才培养方案或全行业调研成果。</p>`;
+document.getElementById('print-page').innerHTML=`<h1>弥帧上课 · 六图逻辑框架</h1><p>共享对象与关系，六种关联视角。结构修订 V0.5 · 2026-12-12</p><p>六图为本项目综合建模建议，不是国家统一六图标准。文献支持方法与结构，微电影及AI短剧示例仍需行业与专业组核验。</p>${caseIntro()}${legend()}<p class="minor">${escapeText(demoCase().colorNote)} 黑白打印时请按图谱名称与关系文字阅读。</p><h2>一、六类图谱的功能定位</h2><table><thead><tr><th>图谱</th><th>职责</th><th>概念边界</th></tr></thead><tbody>${printedViews.map(n=>`<tr><td>${n.title}</td><td>${n.definition}</td><td>${n.boundary}</td></tr>`).join('')}</tbody></table>${['overview','industry','jobs','program','ability','knowledge','ideology'].map(key=>viewCase(key,true)).join('')}${courseComparison(true)}<h2>二、跨图关联与关系语义</h2>${relationLegend()}<table><thead><tr><th>起点 → 关系 → 终点</th><th>数量关系</th><th>含义</th></tr></thead><tbody>${BRIDGES.map(id=>{const e=E[id];return `<tr><td>${N[e.from].title} → ${e.label} → ${N[e.to].title}</td><td>${e.card}<br>${escapeText(relationKind(e))}</td><td>${e.explain}</td></tr>`;}).join('')}</tbody></table><h2>三、图谱的建立逻辑</h2><p>${LOGIC_TEXT}</p>${BUILD.map((b,i)=>`<section><h2>${i+1}. ${b.title}</h2><p><strong>输入：</strong>${b.input}</p><p><strong>方法：</strong>${b.action}</p><p><strong>产出：</strong>${b.output}</p><p class="minor">${b.guard}</p>${b.sources?.length?`<p class="minor">相关依据：${b.sources.map(escapeText).join('、')}</p>`:''}</section>`).join('')}<h2>四、微电影编导课程 · 工作到教学示例</h2>${CASESTEPS.map((s,i)=>`<p><strong>${i+1}. ${s.title}：</strong>${s.desc}</p>`).join('')}<h2>五、本轮逻辑修订</h2>${revisionCards(true)}<h2>六、文献与实际阅读范围</h2><p>公开题录、摘要、正文分别标明；未访问的全文不作精读声明，设计采用方式与原文结论分开记录。</p>${references().map(r=>referenceCard(r,true)).join('')}<p class="minor">本页没有接通云端、Obsidian或AI服务；不代表正式人才培养方案或全行业调研成果。</p>`;
 const initial=location.hash.slice(1);if(NAV.some(v=>v[0]===initial))state.view=initial;state.selected=VIEWS[state.view]?.defaultNode||(state.view==='example'?CASESTEPS[0].focus:'foundation');renderView();
 </script>
 </body></html>
